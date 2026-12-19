@@ -1,0 +1,1280 @@
+# ============================================================================
+# Fake Stream phrases.   Format:
+#   [event lang]       section (lang = ru | en | any)
+#   text               normal phrase
+#   h|text  hype   t|text  toxic   f|text  funny   s|text  swear (only with Swearuk ON)
+#   [don:event lang]   donation texts          [list:name any]  word list used as {name}
+# Placeholders: {p} death %  {att} attempt  {best} best %  {ch} channel  {n} number  {raid} raid size
+# ============================================================================
+
+[list:emote any]
+KEKW
+LUL
+OMEGALUL
+Pog
+PogChamp
+monkaS
+Sadge
+PepeHands
+Kappa
+5Head
+COPIUM
+EZ
+BibleThump
+:(
+:D
+xD
+F
+
+[list:laugh ru]
+ахахах
+АХАХАХ
+хахах
+лол
+кек
+пхпхпх
+
+[list:laugh en]
+lmao
+LOL
+haha
+ahahah
+lmfao
+bruh
+
+# ---------------------------------------------------------------- generic / calm
+[generic ru]
+ну такое
+{emote}
+норм
+вау
+h|красава
+f|я тут просто посидеть
+[generic en]
+nice
+{emote}
+ok
+wow
+h|let's go
+f|just here for the vibes
+
+[menu ru]
+привет всем
+ну что, во что сегодня играем?
+{emote}
+первый
+кто тут уже давно сидит?
+звук норм?
+хаю хаю с ютуба
+h|ура, стрим начался!
+h|сегодня точно пройдём
+f|а где мой кофе?
+f|стример, ты живой?
+t|опять этот лвл...
+t|уже скучно, давай что-то посложнее
+s|ну чё, погнали уже нахрен
+[menu en]
+hello everyone
+what are we playing today?
+{emote}
+first
+who's been here since the start?
+sound ok?
+hi from youtube
+h|stream is live!
+h|today is the day
+f|where's my coffee?
+f|streamer, are you alive?
+t|this level again...
+t|boring, play something harder
+s|come on, let's fucking go
+
+[idle_calm ru]
+норм идёт
+{emote}
+музыка огонь
+а что за уровень?
+кто автор?
+чат, как дела?
+h|красиво играет
+h|чисто идёт
+f|а я тут чипсы ем
+f|у меня кот уселся на клавиатуру
+t|слишком медленно
+t|мог бы и быстрее
+s|да это ваще изи, бля
+[idle_calm en]
+looking clean
+{emote}
+music is fire
+what level is this?
+who's the creator?
+chat how are you?
+h|smooth gameplay
+h|clean run so far
+f|I'm eating chips here
+f|my cat sat on my keyboard
+t|too slow
+t|you could play faster
+s|this is so fucking easy
+
+[mention ru]
+{ch} привет!
+{ch} ты лучший
+{ch} ну давай
+{ch} не сливай пожалуйста
+h|{ch} мы с тобой!
+f|{ch} можно я скажу маме что я в чате?
+t|{ch} играй лучше
+[mention en]
+{ch} hi!
+{ch} you're the best
+{ch} come on
+{ch} please don't die
+h|{ch} we believe in you!
+f|{ch} can I tell my mom I'm in chat?
+t|{ch} play better
+
+# ---------------------------------------------------------------- level start / respawn
+[level_start ru]
+го го го
+начали!
+h|{emote} {emote}
+h|сегодня проходим
+удачи!
+ну, поехали
+f|ставлю на 3 попытки
+t|слив на 20% как обычно
+s|ну погнали, нахрен
+[level_start en]
+let's go
+here we go!
+h|{emote} {emote}
+h|today we beat it
+good luck!
+alright, starting
+f|betting on 3 attempts
+t|dies at 20% as usual
+s|alright let's fucking go
+
+[respawn ru]
+давай заново
+ещё раз
+{emote}
+h|в этот раз точно
+f|попытка {att}, но кто считает
+t|опять...
+[respawn en]
+again
+one more time
+{emote}
+h|this time for sure
+f|attempt {att}, but who's counting
+t|again...
+
+# ---------------------------------------------------------------- difficulty flavour
+[diff_easy ru]
+изи
+это же для детей
+h|пройдёт с закрытыми глазами
+f|мой дед бы прошёл
+t|слишком просто
+[diff_easy en]
+ez
+this is for kids
+h|can do it blindfolded
+f|my grandma could do it
+t|way too easy
+[diff_normal ru]
+нормальная сложность
+h|ровно идёт
+не спеши
+t|ну это не сложно
+[diff_normal en]
+normal difficulty
+h|smooth
+take your time
+t|that's not hard
+[diff_hard ru]
+тут уже посложнее
+h|держись!
+осторожно на ритме
+f|у меня потеют руки
+t|тут многие сливаются
+[diff_hard en]
+getting harder here
+h|hold on!
+careful with the timing
+f|my hands are sweating
+t|a lot of people die here
+[diff_harder ru]
+жестковато
+h|давай, ты можешь
+монитор не разбей
+f|мышка уже плачет
+t|это не для тебя
+[diff_harder en]
+pretty rough
+h|you can do it
+don't break the monitor
+f|my mouse is crying
+t|this isn't for you
+[diff_insane ru]
+инсейн, серьёзно?
+h|вот это уровень!
+тут надо быть спокойным
+f|мне уже страшно
+t|ты не пройдёшь
+s|пиздец какой сложный
+[diff_insane en]
+insane, seriously?
+h|what a level!
+you need to stay calm
+f|I'm already scared
+t|you won't beat it
+s|this shit is hard as fuck
+[diff_demon ru]
+ДЕМОН!
+h|легенда!
+{emote}
+f|мама, я в чате у демона
+t|демоны не для тебя
+s|ебать, демон
+[diff_demon en]
+DEMON!
+h|legend!
+{emote}
+f|mom I'm in a demon's chat
+t|demons aren't for you
+s|holy fuck, a demon
+[diff_extreme ru]
+ЭКСТРИМ ДЕМОН?!
+h|нереально, держись!
+{emote}
+f|я просто принесу попкорн
+t|на это уйдут недели
+s|это пиздец, а не уровень
+[diff_extreme en]
+EXTREME DEMON?!
+h|unreal, hang in there!
+{emote}
+f|just bringing popcorn
+t|this takes weeks
+s|this is fucking insane
+
+# ---------------------------------------------------------------- progress flavour
+[p_low ru]
+пока норм
+{emote}
+h|хороший старт
+f|разминка
+t|тут и новичок пройдёт
+[p_low en]
+fine so far
+{emote}
+h|good start
+f|warming up
+t|even a newbie passes this
+[p_mid ru]
+половина пути
+h|держим темп
+{emote}
+f|не дыши
+t|сейчас сольёт
+[p_mid en]
+halfway there
+h|keep the pace
+{emote}
+f|don't breathe
+t|he's gonna die now
+[p_high ru]
+ТОЛЬКО НЕ СЛИВАЙ
+h|ДАВАЙ ДАВАЙ ДАВАЙ
+monkaS
+f|я не дышу
+{p}%!!!
+t|сейчас сольёт, я чувствую
+s|блять не облажайся
+[p_high en]
+DON'T DIE NOW
+h|COME ON COME ON
+monkaS
+f|I'm not breathing
+{p}%!!!
+t|he's gonna choke I can feel it
+s|don't fuck it up
+
+# ---------------------------------------------------------------- deaths
+[death_early ru]
+ауч
+{emote}
+рано
+f|разминка засчитана
+t|на {p}%? серьёзно?
+s|ну это пиздец
+[death_early en]
+ouch
+{emote}
+too early
+f|warmup counted
+t|at {p}%? seriously?
+s|that's just fucking sad
+
+[death_low ru]
+бывает
+{emote}
+F
+давай ещё
+f|это была тренировка
+t|слабо
+s|блин, ну как так
+[death_low en]
+it happens
+{emote}
+F
+try again
+f|that was practice
+t|weak
+s|damn, how
+
+[death_50 ru]
+да ладно!
+{p}% это уже что-то
+h|почти!
+{emote}
+F
+f|я почти вскочил с кресла
+t|ну и слив
+s|ну блядь
+[death_50 en]
+no way!
+{p}% is something
+h|so close!
+{emote}
+F
+f|I almost jumped out of my chair
+t|what a choke
+s|oh for fuck's sake
+
+[death_70 ru]
+НЕЕЕЕТ
+{p}%!!!
+{emote} {emote}
+h|ты уже близко!
+F
+f|моё сердце...
+t|как можно было сдохнуть тут
+s|ну нахрен, я не могу
+[death_70 en]
+NOOOOO
+{p}%!!!
+{emote} {emote}
+h|you're so close!
+F
+f|my heart...
+t|how do you die here
+s|oh fuck off, I can't
+
+[death_90 ru]
+НЕЕЕЕЕЕЕЕТ
+ААААААА
+F F F F F
+{p}%?!?!?!
+БЛИИИН
+ПОЧЕМУ
+{emote}{emote}{emote}
+h|ТАК БЛИЗКО
+f|я ухожу в монастырь
+t|ну это просто смешно
+s|ПИЗДЕЦ НАХРЕН
+s|ЕБАНЫЙ РОТ
+[death_90 en]
+NOOOOOOO
+AAAAAAA
+F F F F F
+{p}%?!?!?!
+WHYYYY
+{emote}{emote}{emote}
+h|SO CLOSE
+f|I'm joining a monastery
+t|this is just funny
+s|FUCKING HELL
+s|WHAT THE FUCK
+
+[death_same ru]
+опять на этом же месте
+там ловушка?
+t|ты не учишься
+f|это просто судьба
+{emote}
+[death_same en]
+same spot again
+is there a trap?
+t|you don't learn
+f|this is just fate
+{emote}
+
+[near_best ru]
+почти рекорд!
+h|чуть-чуть до рекорда
+рекорд рядом
+{emote}
+F
+[near_best en]
+almost a record!
+h|just a bit more to the record
+record is close
+{emote}
+F
+
+[new_best ru]
+НОВЫЙ РЕКОРД!
+{p}% НОВЫЙ РЕКОРД
+h|ЕСТЬ ПРОГРЕСС!
+h|{emote} {emote} {emote}
+f|рекорд, но всё равно F
+t|ну наконец-то
+[new_best en]
+NEW RECORD!
+{p}% NEW BEST
+h|PROGRESS!
+h|{emote} {emote} {emote}
+f|record, but still F
+t|finally
+
+[long_fail ru]
+сколько можно?
+{att} попытка...
+{emote}
+h|не сдавайся!
+f|может, пора спать?
+t|может, сменишь уровень?
+s|ну нахрен этот уровень
+[long_fail en]
+how long can this go on?
+attempt {att}...
+{emote}
+h|don't give up!
+f|maybe it's time to sleep?
+t|maybe change the level?
+s|fuck this level
+
+# ---------------------------------------------------------------- win
+[win ru]
+ЕСТЬ!!!
+ПРОШЁЛ!!!
+GG
+GGGGG
+ВОТ ЭТО ДА
+h|ЛЕГЕНДА
+h|{emote} {emote} {emote} {emote}
+f|я плачу
+t|наконец, а то я устал ждать
+s|ПИЗДАТО
+s|ЕБАТЬ, ПРОШЁЛ
+[win en]
+LET'S GOOOO
+BEATEN!!!
+GG
+GGGGG
+WOW
+h|LEGEND
+h|{emote} {emote} {emote} {emote}
+f|I'm crying
+t|finally, I was tired of waiting
+s|FUCKING AWESOME
+s|HOLY SHIT HE DID IT
+
+[win_first ru]
+С ПЕРВОЙ ПОПЫТКИ?!
+ТАЛАНТ
+h|ты бог
+[win_first en]
+FIRST TRY?!
+TALENT
+h|you're a god
+
+[win_many ru]
+после стольких попыток!
+h|упорство победило
+GG, ты заслужил
+{emote}
+f|я начал смотреть, когда мне было 12
+[win_many en]
+after so many attempts!
+h|persistence wins
+GG, you earned it
+{emote}
+f|I started watching when I was 12
+
+# ---------------------------------------------------------------- practice / pause / exit / checkpoint
+[practice_on ru]
+практика?
+ну тренируйся
+{emote}
+t|слабак, практика
+[practice_on en]
+practice mode?
+ok, train
+{emote}
+t|weak, practice
+
+[practice_off ru]
+выходим из практики
+h|в бой!
+{emote}
+[practice_off en]
+leaving practice
+h|time for the real run!
+{emote}
+
+[checkpoint ru]
+чекпоинт
+ставь ещё
+{emote}
+t|чекпоинтами пользуешься...
+[checkpoint en]
+checkpoint
+place another
+{emote}
+t|using checkpoints...
+
+[pause ru]
+ты чего, пауза?
+вода?
+{emote}
+f|можно я схожу за чаем
+[pause en]
+what, pause?
+water break?
+{emote}
+f|can I go grab some tea
+
+[exit ru]
+уже уходим?
+пока
+{emote}
+t|слился
+[exit en]
+leaving already?
+bye
+{emote}
+t|rage quit
+
+[exit_late ru]
+ЧТО? ТЫ ВЫШЕЛ НА {p}%?
+ну это жестоко
+F
+{emote} {emote}
+t|слабак
+s|ну пиздец
+[exit_late en]
+WHAT? YOU QUIT AT {p}%?
+that's cruel
+F
+{emote} {emote}
+t|weakling
+s|oh for fuck's sake
+
+# ---------------------------------------------------------------- portals / changes
+[mode_cube ru]
+куб
+обратно в куб
+{emote}
+[mode_cube en]
+cube
+back to cube
+{emote}
+[mode_ship ru]
+корабль!
+осторожно на корабле
+h|давай, корабль
+[mode_ship en]
+ship!
+careful in the ship
+h|come on, ship
+[mode_ball ru]
+шарик
+шар, ну давай
+{emote}
+[mode_ball en]
+ball
+ball time
+{emote}
+[mode_ufo ru]
+нло
+нло, не умирай
+{emote}
+[mode_ufo en]
+ufo
+ufo, don't die
+{emote}
+[mode_wave ru]
+волна!
+ВОЛНА
+monkaS
+t|волна — это твой слив
+[mode_wave en]
+wave!
+WAVE
+monkaS
+t|wave is where he dies
+[mode_robot ru]
+робот
+робот, давай
+{emote}
+[mode_robot en]
+robot
+robot, come on
+{emote}
+[mode_spider ru]
+паук
+паук, внимание
+{emote}
+[mode_spider en]
+spider
+spider, careful
+{emote}
+[mode_swing ru]
+свинг
+свинг...
+monkaS
+[mode_swing en]
+swing
+swing...
+monkaS
+[size_mini ru]
+мини!
+стал маленьким
+{emote}
+[size_mini en]
+mini!
+got tiny
+{emote}
+[size_big ru]
+опять большой
+большой снова
+[size_big en]
+big again
+normal size
+[gravity ru]
+гравитация!
+вверх ногами
+{emote}
+[gravity en]
+gravity!
+upside down
+{emote}
+[dual ru]
+дуал!
+два куба?
+monkaS
+[dual en]
+dual!
+two of them?
+monkaS
+[dual_on ru]
+дуал!
+два куба?
+monkaS
+[dual_on en]
+dual!
+two of them?
+monkaS
+[dual_off ru]
+дуал закончился
+фух
+[dual_off en]
+dual is over
+phew
+[speed_up ru]
+ускорение!
+быстро!
+monkaS
+h|летим!
+[speed_up en]
+speed up!
+fast!
+monkaS
+h|let's fly!
+[speed_down ru]
+помедленнее стало
+фух, медленнее
+[speed_down en]
+slower now
+phew, slower
+
+# ---------------------------------------------------------------- raid / donations reaction
+[raid ru]
+РЕЙД!
+{raid} человек зашли!
+привет рейду!
+h|добро пожаловать!
+{emote} {emote}
+[raid en]
+RAID!
+{raid} viewers incoming!
+hi raid!
+h|welcome!
+{emote} {emote}
+
+[donate_react ru]
+спасибо за донат!
+{emote}
+h|лучший донатер!
+f|а мне не донатят
+{laugh}
+[donate_react en]
+thanks for the donation!
+{emote}
+h|best donator!
+f|nobody donates to me
+{laugh}
+
+# ============================================================================ donations
+[don:random ru]
+Привет! Просто хотел поддержать
+Играй как играешь, ты классный
+Спасибо за стрим, огонь
+Привет маме!
+Передай привет коту
+Как дела вообще?
+[don:random en]
+Hi! Just wanted to support
+Play however you want, you're cool
+Thanks for the stream, fire
+Say hi to my mom!
+Say hi to your cat
+How's it going?
+
+[don:level_start ru]
+Удачи на уровне!
+Надеюсь, сегодня пройдёшь
+Ставлю на победу
+Поехали!
+[don:level_start en]
+Good luck on this level!
+Hope you beat it today
+Betting on a win
+Let's go!
+
+[don:death_early ru]
+Это только разминка, не парься
+Ничего, бывает
+Держись!
+[don:death_early en]
+It's just a warmup, don't worry
+It's fine, it happens
+Hang in there!
+
+[don:death_70 ru]
+Так близко, держись!
+Не сдавайся, почти получилось
+Это на успокоительное
+[don:death_70 en]
+So close, hang in there!
+Don't give up, almost had it
+This is for your nerves
+
+[don:death_90 ru]
+Это на новый монитор
+На успокоительное, держись
+Мои соболезнования
+Мы все видели этот слив
+Ты не виноват, это уровень
+Сохрани клавиатуру!
+[don:death_90 en]
+This is for a new monitor
+For your nerves, hang in there
+My condolences
+We all saw that choke
+It's not your fault, it's the level
+Save your keyboard!
+
+[don:death_same ru]
+Там точно что-то есть
+Попробуй по-другому
+[don:death_same en]
+There's definitely something there
+Try it differently
+
+[don:near_best ru]
+Почти рекорд, давай!
+Чуть-чуть до рекорда
+[don:near_best en]
+Almost a record, come on!
+Just a bit to the record
+
+[don:new_best ru]
+Поздравляю с новым рекордом!
+Ты растёшь, так держать
+Вот это прогресс!
+[don:new_best en]
+Congrats on the new record!
+You're improving, keep it up
+That's some progress!
+
+[don:long_fail ru]
+Может, пора сделать перерыв?
+Не сдавайся, ты упорный
+Это на чай
+[don:long_fail en]
+Maybe time for a break?
+Don't give up, you're persistent
+This is for tea
+
+[don:win ru]
+ПОЗДРАВЛЯЮ С ПОБЕДОЙ!
+Лучший стример!
+Ты это сделал!
+Это за эмоции
+[don:win en]
+CONGRATS ON THE WIN!
+Best streamer!
+You did it!
+This is for the emotions
+
+[don:win_many ru]
+Столько попыток и всё равно прошёл. Уважение
+Упорство вознаграждено
+[don:win_many en]
+So many attempts and you still beat it. Respect
+Persistence rewarded
+
+[don:practice ru]
+Тренируйся, не торопись
+Практика — путь к победе
+[don:practice en]
+Train, don't rush
+Practice is the way to victory
+
+[don:pause ru]
+Пока ты на паузе, вот тебе на чай
+[don:pause en]
+While you're paused, here's money for tea
+
+# ============================================================================
+# EXTRA PHRASES (sections with the same name are merged with the ones above)
+# ============================================================================
+
+[mode_cube ru]
+куб, классика
+вернулись к кубику
+кубик на месте
+h|кубик, не подведи
+f|кубик: ну наконец-то отдых
+спокойно, это просто куб
+[mode_cube en]
+back to cube
+cube, the classic
+easy part, it's just a cube
+h|cube time!
+f|cube: finally some rest
+[mode_ship ru]
+корабль, держись
+кораблик пошёл
+f|кораблик, не врежься
+h|давай, летим ровно
+ну здравствуй, корабль
+только не касайся потолка
+[mode_ship en]
+ship time
+don't touch the ceiling
+h|fly steady, you got this
+f|tiny boat, big problems
+here comes the ship
+[mode_ball ru]
+шарик покатился
+шар, это больно
+f|шарик, ты чего вертишься
+h|шар, поехали
+не перепутай гравитацию
+[mode_ball en]
+ball part
+the ball is evil
+f|spinning ball goes brrr
+h|ball, let's go
+don't flip too early
+[mode_ufo ru]
+нло! жми аккуратно
+нло это страдание
+f|привет, пришельцы
+h|НЛО, не подведи
+тапай тапай тапай
+[mode_ufo en]
+ufo part, tap carefully
+ufo is pain
+f|aliens are here
+h|ufo, don't fail me
+tap tap tap
+[mode_wave ru]
+ВОЛНА
+волна, не дыши
+t|сейчас сольётся на волне
+f|волна: шаг влево, шаг вправо
+h|держи волну ровно
+сейчас будет тесно
+[mode_wave en]
+WAVE
+wave, don't breathe
+t|he's gonna die in the wave
+f|wave: one wrong move and it's over
+h|keep the wave steady
+it gets tight here
+[mode_robot ru]
+робот, ну поехали
+робот прыгает, это хорошо
+f|робот.exe запущен
+h|держи прыжок, робот
+[mode_robot en]
+robot time
+hold the jump
+f|robot.exe is running
+h|robot go go go
+[mode_spider ru]
+паук, ну и телепорты
+паучок пошёл по стенам
+f|паук: я вообще-то ниндзя
+h|паук, не подведи
+[mode_spider en]
+spider, here come the teleports
+spider-cube lets goooo
+f|spider: I'm basically a ninja
+h|spider, don't fail
+[mode_swing ru]
+свинг, ну держись
+качели начались
+f|качели, а не уровень
+h|держи ритм на свинге
+[mode_swing en]
+swing copter
+swing time, hold on
+f|a playground, not a level
+h|keep the rhythm
+[size_big ru]
+большой снова
+вырос
+обратно в нормальный размер
+[size_big en]
+normal size again
+we're big again
+back to normal size
+[size_mini ru]
+мини! теперь тесно
+ой, стал маленьким
+f|мини-кубик, большие проблемы
+h|мини-режим, давай
+[size_mini en]
+mini time, it's tight now
+tiny mode
+f|tiny cube, big problems
+h|mini mode, go go
+[dual_on ru]
+два игрока, ужас
+дуал пошёл, держись
+f|теперь страдаем вдвойне
+h|держи обоих
+следи за двумя!
+[dual_on en]
+dual mode, oh no
+double the pain
+f|now we suffer twice
+h|hold both of them
+watch both icons!
+[dual_off ru]
+дуал закончился
+вздох облегчения
+один остался, красота
+[dual_off en]
+dual ended
+sigh of relief
+just one again, nice
+[speed_up ru]
+ускорение!
+стало быстрее
+h|скорость на максимум
+t|сейчас сольётся на скорости
+[speed_up en]
+speed up!
+it's getting faster
+h|max speed let's go
+t|he'll die on this speed
+[speed_down ru]
+помедленнее, спасибо
+скорость упала, отдыхаем
+вздохнули
+[speed_down en]
+slower, thank god
+speed dropped, rest time
+we can breathe now
+[gravity ru]
+гравитация поменялась
+вверх ногами пошли
+f|где верх, где низ
+не путай стороны
+[gravity en]
+gravity flipped
+upside down time
+f|where's up, where's down
+don't mix the sides
+[practice_on ru]
+практика, правильное решение
+в практику идём, учим
+f|практика: режим стыдливого стримера
+h|давай по чекпоинтам
+[practice_on en]
+practice mode, smart move
+learning the level
+f|practice: shame mode activated
+h|let's go by checkpoints
+[practice_off ru]
+пора идти честно
+выход из практики, давай на чистый
+h|пора проходить по-настоящему
+[practice_off en]
+time to go legit
+out of practice, clean run
+h|time for the real thing
+[checkpoint ru]
+чекпоинт поставил
+сохранился, умно
+f|чекпоинт: моя жизнь
+[checkpoint en]
+checkpoint placed
+saved, smart
+f|checkpoint: my whole life
+[respawn ru]
+ну, ещё раз
+снова
+го го го
+новая попытка {att}
+[respawn en]
+here we go again
+again
+go go go
+attempt {att}
+[win_first ru]
+С ПЕРВОЙ ПОПЫТКИ??
+вот это да, с первого раза
+h|ЛЕГЕНДА, С ПЕРВОГО РАЗА
+t|ага, конечно, сторонний тренер был
+f|уровень: я ещё не успел начаться
+[win_first en]
+FIRST TRY??
+first try, wow
+h|LEGEND, FIRST TRY
+t|sure, with no practice at all
+f|level: I haven't even started yet
+[win_many ru]
+{att} попыток, но он сделал это!
+после {att} попыток, ЛЕГЕНДА
+h|ТЕРПЕНИЕ ПОБЕДИЛО, {att} ПОПЫТОК
+f|{att} попыток и одно лицо ладонью
+{att} попыток, я плачу
+[win_many en]
+{att} attempts, but he did it!
+after {att} attempts, LEGEND
+h|PATIENCE WINS, {att} ATTEMPTS
+f|{att} attempts and one facepalm
+{att} attempts, I'm crying
+[long_fail ru]
+{att} попыток, держись
+это слишком долго, отдохни
+f|уровень: нам нужно поговорить
+t|сколько можно, {att} раз!
+h|не сдавайся, ещё чуть-чуть
+[long_fail en]
+{att} attempts, hang in there
+this is too long, take a break
+f|level: we need to talk
+t|how long, {att} times!
+h|don't give up, almost there
+[death_same ru]
+опять на {p}%
+{p}% снова, это мистика
+f|{p}%: моё место силы
+t|опять на том же самом
+[death_same en]
+{p}% again
+{p}% once more, it's cursed
+f|{p}%: his comfort spot
+t|the same spot again
+[near_best ru]
+чуть-чуть до рекорда!
+рекорд {best}%, давай
+h|ещё чуть-чуть, жми
+[near_best en]
+so close to the record!
+record is {best}%, go
+h|just a bit more, push
+[new_best ru]
+НОВЫЙ РЕКОРД {p}%
+рекорд! {p}%
+h|ЛУЧШИЙ РЕЗУЛЬТАТ, ДАВАЙ
+f|{p}% — это новая точка страданий
+[new_best en]
+NEW RECORD {p}%
+record! {p}%
+h|BEST RUN, LET'S GO
+f|{p}% is the new place of pain
+[death_90 ru]
+НЕЕЕЕЕЕЕЕЕТ
+{p}%, ПОЧЕМУ
+ААААААААА
+f|{p}% и ни шагу дальше
+t|и как это можно сливать на {p}
+h|это было так близко
+s|блядь, {p}%, ну как
+[death_90 en]
+NOOOOOO
+{p}%, WHY
+AAAAAAAAA
+f|{p}% and not one step further
+t|how can you die on {p}
+h|that was so close
+s|fuck, {p}%, how
+[pause ru]
+пауза, отдых
+пауза, попей воды
+пауза, подумай
+[pause en]
+paused, take a rest
+drink some water
+paused, think about it
+[exit ru]
+выход, ну ладно
+выходит, ладно
+пока-пока уровень
+[exit en]
+leaving, okay
+see you later level
+bye bye level
+[exit_late ru]
+ВЫШЕЛ НА {p}%??
+после такого выход, ну как
+f|выход после {p}%, да вы шутите
+[exit_late en]
+QUIT AT {p}%??
+quit after that, really?
+f|quit after {p}%, you're kidding
+[idle_calm ru]
+норм уровень
+звук нормальный
+как дела сегодня
+давно не виделись
+вот это уровень
+{laugh}
+[idle_calm en]
+nice level
+sound is fine
+how's everyone
+long time no see
+this level is something
+{laugh}
+[menu ru]
+вернулись в меню, ждём
+что будем играть дальше
+давайте что-нибудь тяжёлое
+[menu en]
+back to menu, waiting
+what do we play next
+something hard please
+
+[don:level_start ru]
+Удачи на уровне!
+Пройди это, я в тебя верю
+На удачу
+[don:level_start en]
+Good luck on the level!
+Beat it, I believe in you
+For luck
+[don:death_90 ru]
+Держи на успокоительное
+Это на новый монитор, не бей клавиатуру
+Сохрани нервы
+[don:death_90 en]
+For some calm pills
+For a new monitor, don't smash the keyboard
+Save your nerves
+[don:death_70 ru]
+Ничего, дальше получится
+Не сдавайся, вот тебе на энергетик
+[don:death_70 en]
+It will work next time
+Don't give up, energy drink on me
+[don:death_early ru]
+Разминка закончилась?
+Не расстраивайся, это только начало
+[don:death_early en]
+Warm-up is over?
+Don't be sad, it's only the start
+[don:new_best ru]
+ЗА РЕКОРД! держи
+Новый рекорд, красавчик
+Продолжай в том же духе
+[don:new_best en]
+FOR THE RECORD! here you go
+New record, nice
+Keep it up
+[don:near_best ru]
+Так близко! Держи на удачу
+Ещё чуть-чуть до рекорда
+[don:near_best en]
+So close! For luck
+Just a bit more to the record
+[don:death_same ru]
+Опять на том же месте, держи на печеньки
+Это место проклято, вот тебе на оберег
+[don:death_same en]
+Same place again, here are some cookies
+That spot is cursed, here's an amulet
+[don:long_fail ru]
+Столько попыток, это уважение
+Не сдавайся, держись
+Держи на кофе, отдохни
+[don:long_fail en]
+So many attempts, respect
+Don't give up, hang in there
+Here's coffee, take a rest
+[don:win ru]
+ПОЗДРАВЛЯЮ С ПРОХОЖДЕНИЕМ!
+Красавчик! Держи за победу
+Привет маме, ты лучший
+Ты лучший стример на свете
+[don:win en]
+CONGRATS ON THE WIN!
+Nice one! Here's for the victory
+Say hi to my mom, you're the best
+Best streamer ever
+[don:win_many ru]
+После стольких попыток это достойно уважения
+Терпение победило, держи
+[don:win_many en]
+After so many attempts this deserves respect
+Patience wins, here you go
+[don:practice ru]
+Практика — это нормально, держи
+Давай по чекпоинтам, удачи
+[don:practice en]
+Practice is okay, here you go
+Go by checkpoints, good luck
+[don:pause ru]
+На паузе тоже можно подумать
+Пока ты отдыхаешь, вот на чай
+[don:pause en]
+You can think while paused too
+While you rest, money for tea
+[don:random ru]
+Привет! Смотрю с самого начала
+Привет маме и всему чату
+Можешь пройти уровень в пол без практики?
+Расскажи что-нибудь интересное
+Ты делаешь день лучше, спасибо
+Просто донат за контент
+[don:random en]
+Hi! Watching since the start
+Hi to my mom and the whole chat
+Can you beat the level with no practice?
+Tell us something interesting
+You make my day better, thanks
+Just a donation for the content

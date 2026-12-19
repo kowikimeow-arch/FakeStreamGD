@@ -1,0 +1,364 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091"
+	},
+	"version": "v1.0.0",
+	"id": "kbit.fakestream",
+	"name": "Fake Stream",
+	"developer": "kbit",
+	"description": "Fake streamer interface: Twitch-style chat, viewers, webcam, heart rate and donations.",
+	"tags": [
+		"interface",
+		"customization"
+	],
+	"resources": {
+		"files": [
+			"resources/phrases.txt"
+		]
+	},
+	"settings": {
+		"t-general": {
+			"type": "title",
+			"name": "General"
+		},
+		"enabled": {
+			"type": "bool",
+			"name": "Enabled",
+			"default": true,
+			"description": "Master switch. PC: Ctrl+H toggles the overlay. Mobile: FS button in the main menu. The overlay is always hidden in the level editor."
+		},
+		"language": {
+			"type": "string",
+			"name": "Chat language",
+			"default": "Both",
+			"one-of": [
+				"Russian",
+				"English",
+				"Both"
+			],
+			"description": "Language of chat messages and donations. Both = mixed, like a real stream."
+		},
+		"mood": {
+			"type": "string",
+			"name": "Chat mood",
+			"default": "Mixed",
+			"one-of": [
+				"Mixed",
+				"Kind",
+				"Toxic",
+				"Funny"
+			],
+			"description": "Mixed = friendly + trolling. Kind = only friendly and hype. Toxic = mostly salty. Funny = jokes and memes."
+		},
+		"swearuk": {
+			"type": "bool",
+			"name": "swearuk",
+			"default": false,
+			"description": "Joke name of the profanity switch. ON = chat and donations may contain swear words (RU/EN). OFF = every rude phrase is filtered out completely. Off by default."
+		},
+		"channel_name": {
+			"type": "string",
+			"name": "Channel name",
+			"default": "",
+			"description": "Shown above the chat. Asked in a popup on the first launch; you can change it here or from the FS menu button."
+		},
+		"hide_in_menus": {
+			"type": "bool",
+			"name": "Hide in menus",
+			"default": false,
+			"description": "Hide the overlay outside of levels."
+		},
+		"hide_in_pause": {
+			"type": "bool",
+			"name": "Hide in pause menu",
+			"default": false
+		},
+		"hide_in_practice": {
+			"type": "bool",
+			"name": "Hide in practice mode",
+			"default": false
+		},
+		"performance_mode": {
+			"type": "bool",
+			"name": "Performance mode",
+			"default": false,
+			"description": "Fewer messages and no smooth scrolling. Recommended for weak phones."
+		},
+		"t-chat": {
+			"type": "title",
+			"name": "Chat"
+		},
+		"enable_chat": {
+			"type": "bool",
+			"name": "Chat",
+			"default": true
+		},
+		"chat_max_msgs": {
+			"type": "int",
+			"name": "Visible messages",
+			"default": 9,
+			"min": 4,
+			"max": 14,
+			"control": {
+				"slider": true
+			}
+		},
+		"chat_speed": {
+			"type": "float",
+			"name": "Chat speed",
+			"default": 1.0,
+			"min": 0.3,
+			"max": 3.0,
+			"control": {
+				"slider": true
+			},
+			"description": "How fast ambient messages appear."
+		},
+		"chat_bg_opacity": {
+			"type": "int",
+			"name": "Background opacity (%)",
+			"default": 45,
+			"min": 0,
+			"max": 100,
+			"control": {
+				"slider": true
+			}
+		},
+		"chat_font_scale": {
+			"type": "float",
+			"name": "Text size",
+			"default": 1.0,
+			"min": 0.7,
+			"max": 1.6,
+			"control": {
+				"slider": true
+			}
+		},
+		"chat_spam_chance": {
+			"type": "int",
+			"name": "Spam wave chance (%)",
+			"default": 35,
+			"min": 0,
+			"max": 100,
+			"control": {
+				"slider": true
+			},
+			"description": "Chance that many viewers paste the same phrase after a big moment (death at 90%+, win)."
+		},
+		"chat_caps_chance": {
+			"type": "int",
+			"name": "CAPS chance (%)",
+			"default": 8,
+			"min": 0,
+			"max": 100,
+			"control": {
+				"slider": true
+			}
+		},
+		"chat_mention_chance": {
+			"type": "int",
+			"name": "Mention chance (%)",
+			"default": 12,
+			"min": 0,
+			"max": 100,
+			"control": {
+				"slider": true
+			},
+			"description": "How often viewers address you / the channel directly."
+		},
+		"chat_badges": {
+			"type": "bool",
+			"name": "Badges (mod / sub / VIP)",
+			"default": true
+		},
+		"t-viewers": {
+			"type": "title",
+			"name": "Viewers"
+		},
+		"enable_viewers": {
+			"type": "bool",
+			"name": "Viewer counter",
+			"default": true
+		},
+		"viewers_base": {
+			"type": "int",
+			"name": "Base viewers",
+			"default": 2500,
+			"min": 1,
+			"max": 1000000,
+			"control": {
+				"input": true
+			},
+			"description": "Starting audience. Grows with difficulty and progress, jumps on raids."
+		},
+		"raids": {
+			"type": "bool",
+			"name": "Raids",
+			"default": true,
+			"description": "Sudden viewer jumps with the chat greeting the raiders."
+		},
+		"t-channel": {
+			"type": "title",
+			"name": "Channel plate"
+		},
+		"enable_channel": {
+			"type": "bool",
+			"name": "Channel name plate",
+			"default": true
+		},
+		"show_subs": {
+			"type": "bool",
+			"name": "Show followers",
+			"default": true
+		},
+		"subs_count": {
+			"type": "int",
+			"name": "Followers",
+			"default": 12400,
+			"min": 0,
+			"max": 100000000,
+			"control": {
+				"input": true
+			}
+		},
+		"t-cam": {
+			"type": "title",
+			"name": "Webcam"
+		},
+		"enable_webcam": {
+			"type": "bool",
+			"name": "Webcam",
+			"default": true
+		},
+		"cam_room": {
+			"type": "bool",
+			"name": "Room (chair + desk)",
+			"default": true,
+			"description": "OFF = plain dark background."
+		},
+		"cam_dark": {
+			"type": "float",
+			"name": "Room brightness",
+			"default": 0.55,
+			"min": 0.2,
+			"max": 1.0,
+			"control": {
+				"slider": true
+			},
+			"description": "Lower = darker room."
+		},
+		"cam_sway": {
+			"type": "float",
+			"name": "Click sway",
+			"default": 1.0,
+			"min": 0.0,
+			"max": 3.0,
+			"control": {
+				"slider": true
+			},
+			"description": "How much the cube sways on every click. Tiny by default."
+		},
+		"cam_shake": {
+			"type": "bool",
+			"name": "Tremble at 95%+",
+			"default": true
+		},
+		"cam_frame": {
+			"type": "float",
+			"name": "Frame thickness",
+			"default": 3.0,
+			"min": 0.0,
+			"max": 8.0,
+			"control": {
+				"slider": true
+			}
+		},
+		"cam_frame_color": {
+			"type": "color",
+			"name": "Frame color",
+			"default": "#FFFFFF"
+		},
+		"t-pulse": {
+			"type": "title",
+			"name": "Heart rate"
+		},
+		"enable_pulse": {
+			"type": "bool",
+			"name": "Heart rate",
+			"default": true
+		},
+		"pulse_min": {
+			"type": "int",
+			"name": "Min BPM",
+			"default": 60,
+			"min": 40,
+			"max": 100,
+			"control": {
+				"slider": true
+			}
+		},
+		"pulse_max": {
+			"type": "int",
+			"name": "Max BPM",
+			"default": 185,
+			"min": 120,
+			"max": 230,
+			"control": {
+				"slider": true
+			}
+		},
+		"t-don": {
+			"type": "title",
+			"name": "Donations"
+		},
+		"enable_donations": {
+			"type": "bool",
+			"name": "Donations",
+			"default": true
+		},
+		"donate_rate": {
+			"type": "float",
+			"name": "Frequency",
+			"default": 1.0,
+			"min": 0.0,
+			"max": 3.0,
+			"control": {
+				"slider": true
+			},
+			"description": "Multiplier of donation chance. 1.0 = rare, tied to events."
+		},
+		"donate_cooldown": {
+			"type": "int",
+			"name": "Minimum seconds between donations",
+			"default": 40,
+			"min": 5,
+			"max": 600,
+			"control": {
+				"slider": true
+			}
+		},
+		"donate_duration": {
+			"type": "float",
+			"name": "Display time (sec)",
+			"default": 5.0,
+			"min": 2.0,
+			"max": 12.0,
+			"control": {
+				"slider": true
+			}
+		},
+		"currency": {
+			"type": "string",
+			"name": "Currency",
+			"default": "Mixed",
+			"one-of": [
+				"Mixed",
+				"RUB",
+				"USD",
+				"EUR"
+			]
+		}
+	}
+}
