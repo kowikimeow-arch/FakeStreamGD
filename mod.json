@@ -15,7 +15,8 @@
 	],
 	"resources": {
 		"files": [
-			"resources/phrases.txt"
+			"resources/phrases.txt",
+			"resources/levels.txt"
 		]
 	},
 	"settings": {
@@ -85,6 +86,24 @@
 			"name": "Performance mode",
 			"default": false,
 			"description": "Fewer messages and no smooth scrolling. Recommended for weak phones."
+		},
+		"level_db": {
+			"type": "bool",
+			"name": "Level database",
+			"default": true,
+			"description": "Chat recognizes famous levels (Bloodbath, Sonic Wave, Clubstep...) and talks about them. Add your own in custom_phrases.txt."
+		},
+		"milestones": {
+			"type": "bool",
+			"name": "Milestone comments",
+			"default": true,
+			"description": "Chat reacts to death / time / click milestones, comebacks, first attempts and veteran levels."
+		},
+		"afk_comments": {
+			"type": "bool",
+			"name": "AFK comments",
+			"default": true,
+			"description": "Chat notices when you stop clicking for a long time."
 		},
 		"t-chat": {
 			"type": "title",
@@ -302,9 +321,9 @@
 		"pulse_max": {
 			"type": "int",
 			"name": "Max BPM",
-			"default": 185,
+			"default": 200,
 			"min": 120,
-			"max": 230,
+			"max": 250,
 			"control": {
 				"slider": true
 			}

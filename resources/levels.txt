@@ -1,0 +1,4032 @@
+# ============================================================================
+# LEVEL DATABASE. Chat recognises these levels by name and talks about them.
+# [alias:key any] : one level name per line (case / spaces / punctuation ignored)
+# [lvl:key ru|en] : phrases (h| hype, f| funny, t| toxic)
+# Add your own in custom_phrases.txt with the same format.
+# ============================================================================
+
+[alias:stereomadness any]
+Stereo Madness
+[lvl:stereomadness ru]
+Stereo Madness, с чего всё начиналось
+классика, первый уровень
+h|помним этот трек до сих пор
+f|кто ещё помнит эти шипы
+[lvl:stereomadness en]
+Stereo Madness, where it all started
+the classic first level
+h|that soundtrack never gets old
+f|every GD player started here
+
+[alias:backontrack any]
+Back on Track
+[lvl:backontrack ru]
+Back on Track, ностальгия
+второй уровень, но сколько воспоминаний
+f|этот уровень лучше, чем кажется
+[lvl:backontrack en]
+Back on Track, nostalgia
+level 2, so many memories
+f|this one hits different
+
+[alias:polargeist any]
+Polargeist
+[lvl:polargeist ru]
+Polargeist, легенда
+этот трек невозможно забыть
+h|поляргейст, поехали
+f|кубы и шарики, классика
+[lvl:polargeist en]
+Polargeist, legend
+you can't forget this soundtrack
+h|polargeist let's go
+f|cubes and balls, the classic
+
+[alias:dryout any]
+Dry Out
+[lvl:dryout ru]
+Dry Out, помним
+этот уровень о терпении
+f|дрей аут и драма
+[lvl:dryout en]
+Dry Out, I remember it
+this level is about patience
+f|dry out and drama
+
+[alias:baseafterbase any]
+Base After Base
+[lvl:baseafterbase ru]
+Base After Base, классика
+одна база за другой
+h|трек просто огонь
+[lvl:baseafterbase en]
+Base After Base, the classic
+one base after another
+h|the soundtrack is fire
+
+[alias:cantletgo any]
+Can't Let Go
+Cant Let Go
+[lvl:cantletgo ru]
+Can't Let Go, не отпускай
+этот уровень цепляет
+h|давай, не отпускай
+[lvl:cantletgo en]
+Can't Let Go, hold on
+this level hooks you
+h|don't let go now
+
+[alias:jumper any]
+Jumper
+[lvl:jumper ru]
+Jumper, прыжки и страдания
+этот ритм надо знать
+f|прыгун из прыгунов
+[lvl:jumper en]
+Jumper, jumps and suffering
+you need to know this rhythm
+f|jumper jumps
+
+[alias:timemachine any]
+Time Machine
+[lvl:timemachine ru]
+Time Machine, машина времени
+возвращаемся в прошлое
+h|этот трек просто топ
+[lvl:timemachine en]
+Time Machine, back to the past
+time travel in a level
+h|this track is top tier
+
+[alias:cycles any]
+Cycles
+[lvl:cycles ru]
+Cycles, цикл страданий
+вечный цикл попыток
+f|циклы, циклы, циклы
+[lvl:cycles en]
+Cycles, a cycle of suffering
+the eternal cycle of attempts
+f|cycles, cycles, cycles
+
+[alias:xstep any]
+xStep
+[lvl:xstep ru]
+xStep, классика
+шаг, ещё шаг
+h|хStep, давай
+[lvl:xstep en]
+xStep, the classic
+step, one more step
+h|xStep let's go
+
+[alias:clutterfunk any]
+Clutterfunk
+[lvl:clutterfunk ru]
+Clutterfunk, фанк пошёл
+этот ритм невозможно не любить
+f|фанк и страдания
+[lvl:clutterfunk en]
+Clutterfunk, the funk begins
+you can't not love this rhythm
+f|funk and pain
+
+[alias:theoryofeverything any]
+Theory of Everything
+Theory of Everything 1
+ToE
+[lvl:theoryofeverything ru]
+Theory of Everything, теория всего
+ToE, классика
+h|теория всего, поехали
+[lvl:theoryofeverything en]
+Theory of Everything, the classic
+ToE let's go
+h|theory of everything, go go
+
+[alias:electroman any]
+Electroman Adventures
+[lvl:electroman ru]
+Electroman Adventures, приключения электромена
+этот уровень мигает
+f|электромен спасёт мир
+[lvl:electroman en]
+Electroman Adventures, the electric adventure
+this level is flashy
+f|electroman will save the world
+
+[alias:clubstep any]
+Clubstep
+[lvl:clubstep ru]
+Clubstep! первый настоящий демон
+этот уровень ломал руки всем
+h|КЛАБСТЕП, ЛЕГЕНДА
+f|клабстеп, привет, моя старая боль
+каждый помнит свою первую попытку на клабстепе
+[lvl:clubstep en]
+Clubstep! the first real demon
+this level broke everyone's hands
+h|CLUBSTEP, LEGEND
+f|clubstep, hello old pain
+everyone remembers their first clubstep attempt
+
+[alias:electrodynamix any]
+Electrodynamix
+[lvl:electrodynamix ru]
+Electrodynamix, электро-классика
+звук просто бомба
+h|электродинамикс, ну давай
+[lvl:electrodynamix en]
+Electrodynamix, electro classic
+the sound is a bomb
+h|electrodynamix, let's go
+
+[alias:hexagonforce any]
+Hexagon Force
+[lvl:hexagonforce ru]
+Hexagon Force, шестиугольники пошли
+этот трек знают все
+h|хексагон форс, давай
+[lvl:hexagonforce en]
+Hexagon Force, hexagons everywhere
+everyone knows this track
+h|hexagon force, go
+
+[alias:blastprocessing any]
+Blast Processing
+[lvl:blastprocessing ru]
+Blast Processing, скорость!
+это быстро
+h|блаааст процессинг
+[lvl:blastprocessing en]
+Blast Processing, speed!
+this is fast
+h|blast processing
+
+[alias:toe2 any]
+Theory of Everything 2
+ToE2
+ToE 2
+[lvl:toe2 ru]
+ToE 2, ну держись
+теория всего 2, это серьёзно
+h|ТоЕ 2, ПОЕХАЛИ
+f|ТоЕ 2 и новые шрамы на пальцах
+[lvl:toe2 en]
+ToE 2, hold on
+theory of everything 2, it's serious
+h|ToE 2 LET'S GOOO
+f|ToE 2 and new scars on my fingers
+
+[alias:geometricaldominator any]
+Geometrical Dominator
+[lvl:geometricaldominator ru]
+Geometrical Dominator, доминатор
+этот трек шикарный
+h|доминатор, давай
+f|геометрия решает
+[lvl:geometricaldominator en]
+Geometrical Dominator, the dominator
+this track is gorgeous
+h|dominator, go
+f|geometry rules
+
+[alias:deadlocked any]
+Deadlocked
+[lvl:deadlocked ru]
+Deadlocked, ну и классика
+этот уровень знают все
+h|дедлокед, давай
+[lvl:deadlocked en]
+Deadlocked, what a classic
+everyone knows this level
+h|deadlocked go go
+
+[alias:fingerdash any]
+Fingerdash
+[lvl:fingerdash ru]
+Fingerdash, пальцы, держитесь
+пальцам сегодня будет больно
+f|фингер даш: пальцам конец
+[lvl:fingerdash en]
+Fingerdash, hold on fingers
+fingers will hurt today
+f|fingerdash: fingers are done
+
+[alias:bloodbath any]
+Bloodbath
+[lvl:bloodbath ru]
+BLOODBATH!!! вот это легенда
+кровавая баня, ну держись
+h|БЛАДБАТ, ГОТОВЫ?
+f|кто-то хочет пройти бладбат? мы все хотим
+этот уровень — монумент в истории игры
+t|это сложнее, чем кажется, не лезь
+[lvl:bloodbath en]
+BLOODBATH!!! what a legend
+bloodbath, hold on tight
+h|BLOODBATH, READY?
+f|who wants to beat bloodbath? we all do
+this level is a monument in the game's history
+t|harder than it looks, don't try
+
+[alias:bloodlust any]
+Bloodlust
+[lvl:bloodlust ru]
+Bloodlust, жажда крови
+этот уровень — страх и ужас
+h|БЛАДЛАСТ, ДАВАЙ
+f|жажда прохождения сильнее
+[lvl:bloodlust en]
+Bloodlust, thirst for blood
+this level is fear and horror
+h|BLOODLUST, GO
+f|thirst for victory is stronger
+
+[alias:sonicwave any]
+Sonic Wave
+[lvl:sonicwave ru]
+Sonic Wave, волна жизни
+волна, соник и страдания
+h|СОНИК ВЕЙВ, ДАВАЙ
+f|соник бежит быстрее, чем твоя нервная система
+t|эта волна тебя съест
+[lvl:sonicwave en]
+Sonic Wave, the wave of life
+wave, sonic and suffering
+h|SONIC WAVE, LET'S GO
+f|sonic runs faster than your nervous system
+t|this wave will eat you
+
+[alias:tidalwave any]
+Tidal Wave
+[lvl:tidalwave ru]
+Tidal Wave, ну и волна
+приливная волна, держись
+h|ТАЙДАЛ ВЕЙВ, ПОЕХАЛИ
+f|только не потеряйся в волнах
+волны — это боль, но красивая
+[lvl:tidalwave en]
+Tidal Wave, what a wave
+tidal wave, hang on
+h|TIDAL WAVE, GO
+f|just don't get lost in the waves
+waves are pain, but pretty pain
+
+[alias:acheron any]
+Acheron
+[lvl:acheron ru]
+Acheron, ну и страх
+этот уровень выглядит как ад
+h|АХЕРОН, ДАВАЙ
+f|привет, Ахерон, мы пришли
+[lvl:acheron en]
+Acheron, oh boy
+this level looks like hell
+h|ACHERON, GO
+f|hello Acheron, we've arrived
+
+[alias:silentclubstep any]
+Silent Clubstep
+[lvl:silentclubstep ru]
+Silent Clubstep, тише, это страшно
+этот уровень пробирает до костей
+h|САЙЛЕНТ КЛАБСТЕП, ГОТОВЫ?
+f|даже тишина тут страшнее
+[lvl:silentclubstep en]
+Silent Clubstep, quiet but scary
+this level gives you chills
+h|SILENT CLUBSTEP, READY?
+f|even the silence is scarier here
+
+[alias:kenos any]
+Kenos
+[lvl:kenos ru]
+Kenos, этот уровень легенда
+кенос — это очень сложно
+h|КЕНОС, ДАВАЙ
+f|кенос и тонны нервов
+[lvl:kenos en]
+Kenos, this level is a legend
+kenos is really hard
+h|KENOS, GO
+f|kenos and tons of nerves
+
+[alias:avernus any]
+Avernus
+[lvl:avernus ru]
+Avernus, ну поехали
+аверн, чистое страдание
+h|АВЕРНУС, ЖМИ
+f|аверн: бесплатный инфаркт
+[lvl:avernus en]
+Avernus, here we go
+avernus, pure suffering
+h|AVERNUS, PUSH
+f|avernus: free heart attack
+
+[alias:slaughterhouse any]
+Slaughterhouse
+[lvl:slaughterhouse ru]
+Slaughterhouse, ну и название
+бойня, держись
+h|СЛОТЕРХАУС, ДАВАЙ
+f|бойня и твои нервы
+[lvl:slaughterhouse en]
+Slaughterhouse, what a name
+slaughter, hang in there
+h|SLAUGHTERHOUSE, GO
+f|slaughter and your nerves
+
+[alias:thinkingspace2 any]
+Thinking Space II
+Thinking Space 2
+[lvl:thinkingspace2 ru]
+Thinking Space II, мозги кипят
+уровень для людей с крепкими нервами
+h|ТИНКИНГ СПЕЙС, ДАВАЙ
+[lvl:thinkingspace2 en]
+Thinking Space II, my brain is boiling
+a level for people with strong nerves
+h|THINKING SPACE, GO
+
+[alias:sakupencircles any]
+Sakupen Circles
+[lvl:sakupencircles ru]
+Sakupen Circles, круги ада
+сакупен — это легенда
+h|САКУПЕН, ПОЕХАЛИ
+f|круги, круги и ещё круги
+[lvl:sakupencircles en]
+Sakupen Circles, circles of hell
+sakupen is a legend
+h|SAKUPEN, GO
+f|circles, circles and more circles
+
+[alias:zodiac any]
+Zodiac
+[lvl:zodiac ru]
+Zodiac, зодиак пошёл
+красивый уровень, но больно
+h|ЗОДИАК, ДАВАЙ
+[lvl:zodiac en]
+Zodiac, the zodiac begins
+a beautiful level, but painful
+h|ZODIAC, GO
+
+[alias:ninecircles any]
+Nine Circles
+[lvl:ninecircles ru]
+Nine Circles, девять кругов
+этот уровень — классика демонов
+h|НАЙН СЁКЛС, ДАВАЙ
+f|девять кругов страдания
+[lvl:ninecircles en]
+Nine Circles, nine circles
+this level is a demon classic
+h|NINE CIRCLES, GO
+f|nine circles of suffering
+
+[alias:cataclysm any]
+Cataclysm
+[lvl:cataclysm ru]
+Cataclysm, старая школа
+катаклизм — это настоящая легенда
+h|КАТАКЛИЗМ, ПОЕХАЛИ
+f|катаклизм и твои нервы
+[lvl:cataclysm en]
+Cataclysm, old school
+cataclysm is a true legend
+h|CATACLYSM, GO
+f|cataclysm and your nerves
+
+[alias:windylandscape any]
+Windy Landscape
+[lvl:windylandscape ru]
+Windy Landscape, ну и ветер
+пейзаж красивый, шипы острые
+h|ВИНДИ ЛЭНДСКЕЙП, ДАВАЙ
+[lvl:windylandscape en]
+Windy Landscape, what a wind
+pretty landscape, sharp spikes
+h|WINDY LANDSCAPE, GO
+
+[alias:yatagarasu any]
+Yatagarasu
+[lvl:yatagarasu ru]
+Yatagarasu, это очень долго
+ятагарасу — марафон
+h|ЯТАГАРАСУ, ДАВАЙ
+[lvl:yatagarasu en]
+Yatagarasu, that's very long
+yatagarasu is a marathon
+h|YATAGARASU, GO
+
+[alias:limbo any]
+Limbo
+[lvl:limbo ru]
+Limbo, лимб — это страшно
+промежуток между жизнью и смертью
+h|ЛИМБО, ДАВАЙ
+[lvl:limbo en]
+Limbo, limbo is scary
+the space between life and death
+h|LIMBO, GO
+
+[alias:trueffet any]
+Trueffet
+[lvl:trueffet ru]
+Trueffet, красота и страдание
+труфет — это сложно
+h|ТРУФЕТ, ПОЕХАЛИ
+[lvl:trueffet en]
+Trueffet, beauty and suffering
+trueffet is hard
+h|TRUEFFET, GO
+
+[alias:erebus any]
+Erebus
+[lvl:erebus ru]
+Erebus, тьма сгущается
+эребус пугает
+h|ЭРЕБУС, ДАВАЙ
+[lvl:erebus en]
+Erebus, darkness gathers
+erebus is scary
+h|EREBUS, GO
+
+[alias:edgeofdestiny any]
+Edge of Destiny
+[lvl:edgeofdestiny ru]
+Edge of Destiny, на грани судьбы
+этот уровень — испытание
+h|EDGE OF DESTINY, ДАВАЙ
+[lvl:edgeofdestiny en]
+Edge of Destiny, on the edge of fate
+this level is a trial
+h|EDGE OF DESTINY, GO
+
+[alias:artifice any]
+Artifice
+[lvl:artifice ru]
+Artifice, искусственная красота
+артифис — это сложно, но красиво
+h|АРТИФИС, ДАВАЙ
+[lvl:artifice en]
+Artifice, artificial beauty
+artifice is hard but pretty
+h|ARTIFICE, GO
+
+[alias:firework any]
+Firework
+[lvl:firework ru]
+Firework, фейерверк страданий
+красиво, но сложно
+h|ФАЕРВОРК, ПОЕХАЛИ
+[lvl:firework en]
+Firework, fireworks of suffering
+pretty but hard
+h|FIREWORK, GO
+
+[alias:abyssofdarkness any]
+Abyss of Darkness
+[lvl:abyssofdarkness ru]
+Abyss of Darkness, бездна тьмы
+осторожно, там темно
+h|БЕЗДНА ТЬМЫ, ДАВАЙ
+[lvl:abyssofdarkness en]
+Abyss of Darkness, the abyss
+careful, it's dark in there
+h|ABYSS OF DARKNESS, GO
+
+[alias:lightningroad any]
+The Lightning Road
+Lightning Road
+[lvl:lightningroad ru]
+The Lightning Road, молния!
+быстро как молния
+h|ЛАЙТНИНГ РОУД, ДАВАЙ
+[lvl:lightningroad en]
+The Lightning Road, lightning!
+fast as lightning
+h|LIGHTNING ROAD, GO
+
+[alias:problematic any]
+Problematic
+[lvl:problematic ru]
+Problematic, проблемный уровень
+проблем будет много
+f|проблематик: у нас проблемы
+[lvl:problematic en]
+Problematic, a problematic level
+there will be many problems
+f|problematic: we have problems
+
+[alias:nockem any]
+Nock Em
+[lvl:nockem ru]
+Nock Em, нокаут!
+нок эм — классика
+h|НОК ЭМ, ДАВАЙ
+[lvl:nockem en]
+Nock Em, knockout!
+nock em is a classic
+h|NOCK EM, GO
+
+[alias:powertrip any]
+Power Trip
+[lvl:powertrip ru]
+Power Trip, поехали
+пауэр трип — это забавно
+h|ПАУЭР ТРИП, ПОЕХАЛИ
+[lvl:powertrip en]
+Power Trip, here we go
+power trip is fun
+h|POWER TRIP, GO
+
+[alias:holdme any]
+Hold Me
+[lvl:holdme ru]
+Hold Me, обними
+этот уровень держит
+f|холд ми, держи меня
+[lvl:holdme en]
+Hold Me, hold me
+this level holds you tight
+f|hold me, hold me tight
+
+[alias:ultimatedestruction any]
+Ultimate Destruction
+[lvl:ultimatedestruction ru]
+Ultimate Destruction, полное разрушение
+ультимейт дестрактион, держись
+h|АЛЬТИМЕЙТ ДЕСТРАКШН, ДАВАЙ
+[lvl:ultimatedestruction en]
+Ultimate Destruction, total destruction
+ultimate destruction, hang on
+h|ULTIMATE DESTRUCTION, GO
+
+[alias:thenightmare any]
+The Nightmare
+Nightmare
+[lvl:thenightmare ru]
+The Nightmare, кошмар
+кошмар наяву
+h|НАЙТМЭР, ДАВАЙ
+f|кошмар и твои нервы
+[lvl:thenightmare en]
+The Nightmare, a nightmare
+a nightmare for real
+h|NIGHTMARE, GO
+f|nightmare and your nerves
+
+[alias:skeletalshenanigans any]
+Skeletal Shenanigans
+[lvl:skeletalshenanigans ru]
+Skeletal Shenanigans, скелеты пошли
+скелеты и шутки
+f|скелет в шкафу, скелет на экране
+[lvl:skeletalshenanigans en]
+Skeletal Shenanigans, skeletons are here
+skeletons and jokes
+f|skeleton in the closet, skeleton on screen
+
+[alias:supersonic any]
+Supersonic
+[lvl:supersonic ru]
+Supersonic, сверхзвуковая скорость
+быстро!
+h|СУПЕРСОНИК, ПОЕХАЛИ
+[lvl:supersonic en]
+Supersonic, supersonic speed
+so fast!
+h|SUPERSONIC, GO
+
+[alias:poocube any]
+Poocube
+[lvl:poocube ru]
+Poocube, ну и название
+легенда мемов
+f|пукуб — это что-то
+[lvl:poocube en]
+Poocube, what a name
+meme legend
+f|poocube is something else
+
+[alias:stayinsideme any]
+Stay Inside Me
+[lvl:stayinsideme ru]
+Stay Inside Me, не отпускай
+этот уровень цепляет
+h|СТЕЙ ИНСАЙД МИ, ДАВАЙ
+[lvl:stayinsideme en]
+Stay Inside Me, don't let go
+this level hooks you
+h|STAY INSIDE ME, GO
+
+[alias:cosmiccyclone any]
+Cosmic Cyclone
+[lvl:cosmiccyclone ru]
+Cosmic Cyclone, космос!
+космический циклон, держись
+h|КОСМИК САЙКЛОН, ДАВАЙ
+[lvl:cosmiccyclone en]
+Cosmic Cyclone, space!
+cosmic cyclone, hang on
+h|COSMIC CYCLONE, GO
+
+[alias:aeonair any]
+Aeon Air
+[lvl:aeonair ru]
+Aeon Air, воздух вечности
+красивая атмосфера
+h|ЭОН ЭЙР, ДАВАЙ
+[lvl:aeonair en]
+Aeon Air, the air of eternity
+beautiful atmosphere
+h|AEON AIR, GO
+
+[alias:tartarus any]
+Tartarus
+[lvl:tartarus ru]
+Tartarus, тартар — это ад
+осторожно, глубоко
+h|ТАРТАРУС, ДАВАЙ
+[lvl:tartarus en]
+Tartarus, tartarus is hell
+careful, it's deep
+h|TARTARUS, GO
+
+[alias:acropolis any]
+Acropolis
+[lvl:acropolis ru]
+Acropolis, акрополь пошёл
+древняя красота
+h|АКРОПОЛИС, ДАВАЙ
+[lvl:acropolis en]
+Acropolis, the acropolis begins
+ancient beauty
+h|ACROPOLIS, GO
+
+[alias:crescendo any]
+Crescendo
+[lvl:crescendo ru]
+Crescendo, крещендо
+музыка нарастает
+h|КРЕШЕНДО, ДАВАЙ
+[lvl:crescendo en]
+Crescendo, the crescendo
+the music builds up
+h|CRESCENDO, GO
+
+[alias:fairydust any]
+Fairydust
+[lvl:fairydust ru]
+Fairydust, волшебная пыль
+красиво и больно
+h|ФЭРИДАСТ, ДАВАЙ
+[lvl:fairydust en]
+Fairydust, fairy dust
+pretty and painful
+h|FAIRYDUST, GO
+
+[alias:platinumadventure any]
+Platinum Adventure
+[lvl:platinumadventure ru]
+Platinum Adventure, платиновое приключение
+приключение начинается
+h|ПЛАТИНУМ АДВЕНЧЕР, ДАВАЙ
+[lvl:platinumadventure en]
+Platinum Adventure, the platinum adventure
+the adventure begins
+h|PLATINUM ADVENTURE, GO
+
+# ---- wiki-based additions (generated)
+[alias:xgrief any]
+GRIEF
+[lvl:xgrief ru]
+GRIEF, вот это уровень
+это GRIEF, ну держись
+f|GRIEF это как экзамен, только больнее
+GRIEF, топовый демон
+h|GRIEF, давай, ты можешь
+помним GRIEF, уважаем GRIEF
+[lvl:xgrief en]
+f|GRIEF: let's not die at the first second
+f|GRIEF: can't be faster, but we believe
+calm down, it's just GRIEF
+GRIEF, a top demon
+GRIEF looks scary
+GRIEF!!! a true demonlist legend
+
+[alias:xartemis13 any]
+Artemis 13
+[lvl:xartemis13 ru]
+h|Artemis 13, давай, ты можешь
+помним Artemis 13, уважаем Artemis 13
+Artemis 13 это не уровень, а испытание
+f|после Artemis 13 любой уровень покажется лёгким
+кто-нибудь вообще проходил Artemis 13?
+Artemis 13, топовый демон
+[lvl:xartemis13 en]
+f|Artemis 13: let's not die at the first second
+we remember Artemis 13, we respect Artemis 13
+Artemis 13, a top demon
+f|Artemis 13: can't be faster, but we believe
+has anyone even beaten Artemis 13?
+Artemis 13, what a level
+
+[alias:xflamewall any]
+Flamewall
+[lvl:xflamewall ru]
+Flamewall, топовый демон
+Flamewall выглядит страшно
+s|блин, Flamewall, ну и жесть
+помним Flamewall, уважаем Flamewall
+Flamewall, вот это уровень
+кто-нибудь вообще проходил Flamewall?
+[lvl:xflamewall en]
+Flamewall isn't a level, it's a trial
+Flamewall? good luck, you'll need it
+calm down, it's just Flamewall
+h|Flamewall, READY?
+has anyone even beaten Flamewall?
+f|Flamewall is like an exam, only more painful
+
+[alias:xgreenbullet any]
+Green Bullet
+[lvl:xgreenbullet ru]
+t|Green Bullet это не для слабых нервов
+кто-нибудь вообще проходил Green Bullet?
+h|Green Bullet, давай, ты можешь
+h|Green Bullet, ГОТОВЫ?
+s|блин, Green Bullet, ну и жесть
+Green Bullet? удачи, она понадобится
+[lvl:xgreenbullet en]
+Green Bullet, what a level
+Green Bullet? good luck, you'll need it
+h|Green Bullet, READY?
+h|Green Bullet, come on, you can do it
+f|Green Bullet: can't be faster, but we believe
+f|Green Bullet and my nerves are old enemies
+
+[alias:xorbit any]
+ORBIT
+[lvl:xorbit ru]
+помним ORBIT, уважаем ORBIT
+t|ORBIT это не для слабых нервов
+ORBIT, вот это уровень
+это ORBIT, ну держись
+s|блин, ORBIT, ну и жесть
+ORBIT выглядит страшно
+[lvl:xorbit en]
+ORBIT, a top demon
+h|ORBIT, come on, you can do it
+f|ORBIT: let's not die at the first second
+ORBIT, what a level
+h|LEGENDARY ORBIT, LET'S GO
+calm down, it's just ORBIT
+
+[alias:xantarcticlights any]
+Antarctic Lights
+[lvl:xantarcticlights ru]
+спокойно, это просто Antarctic Lights
+s|блин, Antarctic Lights, ну и жесть
+Antarctic Lights? удачи, она понадобится
+h|Antarctic Lights, давай, ты можешь
+h|ЛЕГЕНДАРНЫЙ Antarctic Lights, ПОЕХАЛИ
+это Antarctic Lights, ну держись
+[lvl:xantarcticlights en]
+s|damn, Antarctic Lights, what a mess
+h|Antarctic Lights, come on, you can do it
+Antarctic Lights, a top demon
+h|Antarctic Lights, READY?
+Antarctic Lights? good luck, you'll need it
+it's Antarctic Lights, hang on
+
+[alias:xnullscapes any]
+Nullscapes
+[lvl:xnullscapes ru]
+f|Nullscapes это как экзамен, только больнее
+спокойно, это просто Nullscapes
+Nullscapes!!! это же легенда демонлиста
+Nullscapes? удачи, она понадобится
+Nullscapes это не уровень, а испытание
+h|Nullscapes, давай, ты можешь
+[lvl:xnullscapes en]
+f|after Nullscapes every level will feel easy
+f|Nullscapes: can't be faster, but we believe
+s|damn, Nullscapes, what a mess
+Nullscapes, a top demon
+Nullscapes looks scary
+f|Nullscapes is like an exam, only more painful
+
+[alias:xboobawamba any]
+BOOBAWAMBA
+[lvl:xboobawamba ru]
+h|BOOBAWAMBA, ГОТОВЫ?
+это BOOBAWAMBA, ну держись
+кто-нибудь вообще проходил BOOBAWAMBA?
+f|BOOBAWAMBA это как экзамен, только больнее
+h|ЛЕГЕНДАРНЫЙ BOOBAWAMBA, ПОЕХАЛИ
+BOOBAWAMBA? удачи, она понадобится
+[lvl:xboobawamba en]
+s|damn, BOOBAWAMBA, what a mess
+h|BOOBAWAMBA, come on, you can do it
+t|BOOBAWAMBA isn't for weak nerves
+BOOBAWAMBA? good luck, you'll need it
+f|BOOBAWAMBA is like an exam, only more painful
+f|BOOBAWAMBA and my nerves are old enemies
+
+[alias:xeveryend any]
+Every End
+[lvl:xeveryend ru]
+f|Every End и мои нервы давние враги
+это Every End, ну держись
+помним Every End, уважаем Every End
+f|после Every End любой уровень покажется лёгким
+f|Every End: давай не будем умирать на первой секунде
+t|Every End это не для слабых нервов
+[lvl:xeveryend en]
+f|Every End is like an exam, only more painful
+has anyone even beaten Every End?
+it's Every End, hang on
+h|Every End, come on, you can do it
+t|Every End isn't for weak nerves
+h|LEGENDARY Every End, LET'S GO
+
+[alias:xsubsumingvortex any]
+Subsuming Vortex
+[lvl:xsubsumingvortex ru]
+Subsuming Vortex это не уровень, а испытание
+Subsuming Vortex, вот это уровень
+это Subsuming Vortex, ну держись
+h|ЛЕГЕНДАРНЫЙ Subsuming Vortex, ПОЕХАЛИ
+Subsuming Vortex, топовый демон
+кто-нибудь вообще проходил Subsuming Vortex?
+[lvl:xsubsumingvortex en]
+f|Subsuming Vortex: let's not die at the first second
+f|Subsuming Vortex is like an exam, only more painful
+Subsuming Vortex isn't a level, it's a trial
+f|after Subsuming Vortex every level will feel easy
+h|LEGENDARY Subsuming Vortex, LET'S GO
+Subsuming Vortex, a top demon
+
+[alias:xultraparacosm any]
+Ultra Paracosm
+[lvl:xultraparacosm ru]
+s|блин, Ultra Paracosm, ну и жесть
+f|Ultra Paracosm это как экзамен, только больнее
+Ultra Paracosm, топовый демон
+Ultra Paracosm выглядит страшно
+h|Ultra Paracosm, давай, ты можешь
+f|Ultra Paracosm: быстрее не получится, но мы верим
+[lvl:xultraparacosm en]
+Ultra Paracosm? good luck, you'll need it
+t|Ultra Paracosm isn't for weak nerves
+f|Ultra Paracosm: can't be faster, but we believe
+Ultra Paracosm, what a level
+Ultra Paracosm, a top demon
+s|damn, Ultra Paracosm, what a mess
+
+[alias:xandromeda any]
+andromeda
+[lvl:xandromeda ru]
+andromeda!!! это же легенда демонлиста
+andromeda это не уровень, а испытание
+это andromeda, ну держись
+f|andromeda: быстрее не получится, но мы верим
+спокойно, это просто andromeda
+h|andromeda, ГОТОВЫ?
+[lvl:xandromeda en]
+andromeda!!! a true demonlist legend
+h|andromeda, come on, you can do it
+andromeda looks scary
+f|andromeda is like an exam, only more painful
+it's andromeda, hang on
+andromeda, what a level
+
+[alias:xazureflare any]
+Azure Flare
+[lvl:xazureflare ru]
+f|Azure Flare и мои нервы давние враги
+спокойно, это просто Azure Flare
+Azure Flare это не уровень, а испытание
+s|блин, Azure Flare, ну и жесть
+f|Azure Flare: быстрее не получится, но мы верим
+Azure Flare, топовый демон
+[lvl:xazureflare en]
+s|damn, Azure Flare, what a mess
+Azure Flare? good luck, you'll need it
+f|after Azure Flare every level will feel easy
+f|Azure Flare: let's not die at the first second
+h|Azure Flare, READY?
+Azure Flare, a top demon
+
+[alias:xanathema any]
+Anathema
+[lvl:xanathema ru]
+это Anathema, ну держись
+f|Anathema: быстрее не получится, но мы верим
+Anathema, вот это уровень
+f|Anathema и мои нервы давние враги
+s|блин, Anathema, ну и жесть
+помним Anathema, уважаем Anathema
+[lvl:xanathema en]
+t|Anathema isn't for weak nerves
+h|LEGENDARY Anathema, LET'S GO
+Anathema!!! a true demonlist legend
+Anathema looks scary
+calm down, it's just Anathema
+h|Anathema, come on, you can do it
+
+[alias:xaquamarine any]
+Aquamarine
+[lvl:xaquamarine ru]
+f|Aquamarine: давай не будем умирать на первой секунде
+Aquamarine!!! это же легенда демонлиста
+h|ЛЕГЕНДАРНЫЙ Aquamarine, ПОЕХАЛИ
+h|Aquamarine, ГОТОВЫ?
+h|Aquamarine, давай, ты можешь
+спокойно, это просто Aquamarine
+[lvl:xaquamarine en]
+f|Aquamarine and my nerves are old enemies
+h|LEGENDARY Aquamarine, LET'S GO
+calm down, it's just Aquamarine
+t|Aquamarine isn't for weak nerves
+f|Aquamarine: let's not die at the first second
+f|Aquamarine is like an exam, only more painful
+
+[alias:xspectre any]
+Spectre
+[lvl:xspectre ru]
+кто-нибудь вообще проходил Spectre?
+f|Spectre: давай не будем умирать на первой секунде
+Spectre это не уровень, а испытание
+h|ЛЕГЕНДАРНЫЙ Spectre, ПОЕХАЛИ
+Spectre, вот это уровень
+s|блин, Spectre, ну и жесть
+[lvl:xspectre en]
+has anyone even beaten Spectre?
+Spectre looks scary
+f|after Spectre every level will feel easy
+f|Spectre is like an exam, only more painful
+f|Spectre: let's not die at the first second
+f|Spectre: can't be faster, but we believe
+
+[alias:xforestofspikes any]
+Forest of Spikes
+[lvl:xforestofspikes ru]
+h|ЛЕГЕНДАРНЫЙ Forest of Spikes, ПОЕХАЛИ
+s|блин, Forest of Spikes, ну и жесть
+спокойно, это просто Forest of Spikes
+Forest of Spikes!!! это же легенда демонлиста
+f|после Forest of Spikes любой уровень покажется лёгким
+f|Forest of Spikes это как экзамен, только больнее
+[lvl:xforestofspikes en]
+f|Forest of Spikes and my nerves are old enemies
+s|damn, Forest of Spikes, what a mess
+f|after Forest of Spikes every level will feel easy
+Forest of Spikes looks scary
+calm down, it's just Forest of Spikes
+has anyone even beaten Forest of Spikes?
+
+[alias:xdefeatedcircles any]
+Defeated Circles
+[lvl:xdefeatedcircles ru]
+спокойно, это просто Defeated Circles
+f|после Defeated Circles любой уровень покажется лёгким
+h|Defeated Circles, давай, ты можешь
+кто-нибудь вообще проходил Defeated Circles?
+f|Defeated Circles: быстрее не получится, но мы верим
+s|блин, Defeated Circles, ну и жесть
+[lvl:xdefeatedcircles en]
+s|damn, Defeated Circles, what a mess
+Defeated Circles looks scary
+Defeated Circles, what a level
+Defeated Circles isn't a level, it's a trial
+f|after Defeated Circles every level will feel easy
+h|Defeated Circles, READY?
+
+[alias:xmetropolis any]
+Metropolis
+[lvl:xmetropolis ru]
+f|после Metropolis любой уровень покажется лёгким
+Metropolis!!! это же легенда демонлиста
+s|блин, Metropolis, ну и жесть
+спокойно, это просто Metropolis
+h|Metropolis, давай, ты можешь
+помним Metropolis, уважаем Metropolis
+[lvl:xmetropolis en]
+f|Metropolis: can't be faster, but we believe
+f|Metropolis is like an exam, only more painful
+Metropolis looks scary
+s|damn, Metropolis, what a mess
+t|Metropolis isn't for weak nerves
+f|Metropolis: let's not die at the first second
+
+[alias:xmenace any]
+Menace
+[lvl:xmenace ru]
+Menace, вот это уровень
+h|Menace, давай, ты можешь
+f|Menace это как экзамен, только больнее
+Menace? удачи, она понадобится
+f|Menace: давай не будем умирать на первой секунде
+спокойно, это просто Menace
+[lvl:xmenace en]
+h|Menace, come on, you can do it
+t|Menace isn't for weak nerves
+Menace isn't a level, it's a trial
+it's Menace, hang on
+Menace!!! a true demonlist legend
+f|after Menace every level will feel easy
+
+[alias:xtunnelofdespair any]
+Tunnel of Despair
+[lvl:xtunnelofdespair ru]
+Tunnel of Despair это не уровень, а испытание
+Tunnel of Despair? удачи, она понадобится
+это Tunnel of Despair, ну держись
+s|блин, Tunnel of Despair, ну и жесть
+спокойно, это просто Tunnel of Despair
+h|Tunnel of Despair, давай, ты можешь
+[lvl:xtunnelofdespair en]
+f|Tunnel of Despair: let's not die at the first second
+f|after Tunnel of Despair every level will feel easy
+it's Tunnel of Despair, hang on
+Tunnel of Despair!!! a true demonlist legend
+h|LEGENDARY Tunnel of Despair, LET'S GO
+f|Tunnel of Despair is like an exam, only more painful
+
+[alias:xskrtskrtskrtskrt any]
+SKRTSKRTSKRTSKRT
+[lvl:xskrtskrtskrtskrt ru]
+f|SKRTSKRTSKRTSKRT: быстрее не получится, но мы верим
+h|ЛЕГЕНДАРНЫЙ SKRTSKRTSKRTSKRT, ПОЕХАЛИ
+это SKRTSKRTSKRTSKRT, ну держись
+помним SKRTSKRTSKRTSKRT, уважаем SKRTSKRTSKRTSKRT
+SKRTSKRTSKRTSKRT выглядит страшно
+SKRTSKRTSKRTSKRT это не уровень, а испытание
+[lvl:xskrtskrtskrtskrt en]
+SKRTSKRTSKRTSKRT looks scary
+SKRTSKRTSKRTSKRT!!! a true demonlist legend
+f|SKRTSKRTSKRTSKRT and my nerves are old enemies
+f|after SKRTSKRTSKRTSKRT every level will feel easy
+h|SKRTSKRTSKRTSKRT, READY?
+f|SKRTSKRTSKRTSKRT: let's not die at the first second
+
+[alias:xfiberglass any]
+Fiberglass
+[lvl:xfiberglass ru]
+кто-нибудь вообще проходил Fiberglass?
+Fiberglass это не уровень, а испытание
+Fiberglass, вот это уровень
+f|Fiberglass и мои нервы давние враги
+помним Fiberglass, уважаем Fiberglass
+s|блин, Fiberglass, ну и жесть
+[lvl:xfiberglass en]
+it's Fiberglass, hang on
+Fiberglass, a top demon
+calm down, it's just Fiberglass
+Fiberglass? good luck, you'll need it
+we remember Fiberglass, we respect Fiberglass
+s|damn, Fiberglass, what a mess
+
+[alias:xkyouki any]
+Kyouki
+[lvl:xkyouki ru]
+h|ЛЕГЕНДАРНЫЙ Kyouki, ПОЕХАЛИ
+это Kyouki, ну держись
+f|Kyouki: давай не будем умирать на первой секунде
+Kyouki это не уровень, а испытание
+Kyouki!!! это же легенда демонлиста
+помним Kyouki, уважаем Kyouki
+[lvl:xkyouki en]
+Kyouki? good luck, you'll need it
+t|Kyouki isn't for weak nerves
+Kyouki!!! a true demonlist legend
+it's Kyouki, hang on
+Kyouki isn't a level, it's a trial
+h|Kyouki, come on, you can do it
+
+[alias:xsubterminalpoint any]
+Subterminal Point
+[lvl:xsubterminalpoint ru]
+f|Subterminal Point: давай не будем умирать на первой секунде
+Subterminal Point, топовый демон
+кто-нибудь вообще проходил Subterminal Point?
+Subterminal Point выглядит страшно
+f|Subterminal Point и мои нервы давние враги
+Subterminal Point!!! это же легенда демонлиста
+[lvl:xsubterminalpoint en]
+f|Subterminal Point: can't be faster, but we believe
+h|LEGENDARY Subterminal Point, LET'S GO
+Subterminal Point? good luck, you'll need it
+Subterminal Point!!! a true demonlist legend
+h|Subterminal Point, come on, you can do it
+has anyone even beaten Subterminal Point?
+
+[alias:xkocmoc any]
+KOCMOC
+[lvl:xkocmoc ru]
+KOCMOC, вот это уровень
+h|ЛЕГЕНДАРНЫЙ KOCMOC, ПОЕХАЛИ
+KOCMOC это не уровень, а испытание
+KOCMOC выглядит страшно
+f|KOCMOC и мои нервы давние враги
+кто-нибудь вообще проходил KOCMOC?
+[lvl:xkocmoc en]
+h|LEGENDARY KOCMOC, LET'S GO
+f|KOCMOC: let's not die at the first second
+s|damn, KOCMOC, what a mess
+f|after KOCMOC every level will feel easy
+has anyone even beaten KOCMOC?
+calm down, it's just KOCMOC
+
+[alias:xdeimos any]
+Deimos
+[lvl:xdeimos ru]
+h|ЛЕГЕНДАРНЫЙ Deimos, ПОЕХАЛИ
+f|Deimos и мои нервы давние враги
+f|Deimos: давай не будем умирать на первой секунде
+Deimos выглядит страшно
+Deimos? удачи, она понадобится
+h|Deimos, давай, ты можешь
+[lvl:xdeimos en]
+we remember Deimos, we respect Deimos
+f|Deimos: can't be faster, but we believe
+f|Deimos is like an exam, only more painful
+Deimos? good luck, you'll need it
+Deimos, what a level
+Deimos, a top demon
+
+[alias:xthelightningrod any]
+The Lightning Rod
+[lvl:xthelightningrod ru]
+кто-нибудь вообще проходил The Lightning Rod?
+помним The Lightning Rod, уважаем The Lightning Rod
+h|The Lightning Rod, давай, ты можешь
+The Lightning Rod выглядит страшно
+h|The Lightning Rod, ГОТОВЫ?
+f|The Lightning Rod это как экзамен, только больнее
+[lvl:xthelightningrod en]
+f|The Lightning Rod: can't be faster, but we believe
+it's The Lightning Rod, hang on
+calm down, it's just The Lightning Rod
+The Lightning Rod isn't a level, it's a trial
+f|The Lightning Rod and my nerves are old enemies
+The Lightning Rod? good luck, you'll need it
+
+[alias:xpoocubed any]
+poocubed
+[lvl:xpoocubed ru]
+это poocubed, ну держись
+poocubed? удачи, она понадобится
+кто-нибудь вообще проходил poocubed?
+f|poocubed: быстрее не получится, но мы верим
+f|poocubed это как экзамен, только больнее
+poocubed это не уровень, а испытание
+[lvl:xpoocubed en]
+s|damn, poocubed, what a mess
+t|poocubed isn't for weak nerves
+has anyone even beaten poocubed?
+poocubed isn't a level, it's a trial
+we remember poocubed, we respect poocubed
+f|poocubed and my nerves are old enemies
+
+[alias:xkosetsu any]
+KOSETSU
+[lvl:xkosetsu ru]
+f|KOSETSU это как экзамен, только больнее
+KOSETSU, вот это уровень
+помним KOSETSU, уважаем KOSETSU
+KOSETSU выглядит страшно
+спокойно, это просто KOSETSU
+t|KOSETSU это не для слабых нервов
+[lvl:xkosetsu en]
+h|KOSETSU, come on, you can do it
+calm down, it's just KOSETSU
+KOSETSU!!! a true demonlist legend
+KOSETSU, what a level
+KOSETSU? good luck, you'll need it
+has anyone even beaten KOSETSU?
+
+[alias:xsolarflare any]
+Solar Flare
+[lvl:xsolarflare ru]
+Solar Flare, вот это уровень
+h|Solar Flare, давай, ты можешь
+f|Solar Flare и мои нервы давние враги
+Solar Flare, топовый демон
+t|Solar Flare это не для слабых нервов
+Solar Flare выглядит страшно
+[lvl:xsolarflare en]
+h|Solar Flare, come on, you can do it
+f|Solar Flare and my nerves are old enemies
+Solar Flare!!! a true demonlist legend
+f|after Solar Flare every level will feel easy
+Solar Flare isn't a level, it's a trial
+Solar Flare, a top demon
+
+[alias:xbelladonna any]
+Belladonna
+[lvl:xbelladonna ru]
+f|после Belladonna любой уровень покажется лёгким
+кто-нибудь вообще проходил Belladonna?
+h|Belladonna, давай, ты можешь
+f|Belladonna и мои нервы давние враги
+f|Belladonna: быстрее не получится, но мы верим
+Belladonna это не уровень, а испытание
+[lvl:xbelladonna en]
+Belladonna!!! a true demonlist legend
+Belladonna, what a level
+f|Belladonna: let's not die at the first second
+we remember Belladonna, we respect Belladonna
+f|Belladonna and my nerves are old enemies
+h|Belladonna, READY?
+
+[alias:xthehallucination any]
+The Hallucination
+[lvl:xthehallucination ru]
+это The Hallucination, ну держись
+The Hallucination, топовый демон
+h|ЛЕГЕНДАРНЫЙ The Hallucination, ПОЕХАЛИ
+кто-нибудь вообще проходил The Hallucination?
+f|The Hallucination: быстрее не получится, но мы верим
+h|The Hallucination, давай, ты можешь
+[lvl:xthehallucination en]
+f|The Hallucination and my nerves are old enemies
+The Hallucination, a top demon
+t|The Hallucination isn't for weak nerves
+The Hallucination looks scary
+h|The Hallucination, READY?
+The Hallucination, what a level
+
+[alias:xcodependence any]
+Codependence
+[lvl:xcodependence ru]
+Codependence!!! это же легенда демонлиста
+f|после Codependence любой уровень покажется лёгким
+h|ЛЕГЕНДАРНЫЙ Codependence, ПОЕХАЛИ
+Codependence выглядит страшно
+s|блин, Codependence, ну и жесть
+f|Codependence: быстрее не получится, но мы верим
+[lvl:xcodependence en]
+Codependence? good luck, you'll need it
+f|Codependence: can't be faster, but we believe
+we remember Codependence, we respect Codependence
+s|damn, Codependence, what a mess
+f|Codependence is like an exam, only more painful
+f|Codependence and my nerves are old enemies
+
+[alias:xdeadlierclubstep any]
+Deadlier Clubstep
+[lvl:xdeadlierclubstep ru]
+Deadlier Clubstep? удачи, она понадобится
+t|Deadlier Clubstep это не для слабых нервов
+Deadlier Clubstep это не уровень, а испытание
+f|Deadlier Clubstep и мои нервы давние враги
+f|после Deadlier Clubstep любой уровень покажется лёгким
+Deadlier Clubstep!!! это же легенда демонлиста
+[lvl:xdeadlierclubstep en]
+f|Deadlier Clubstep and my nerves are old enemies
+calm down, it's just Deadlier Clubstep
+Deadlier Clubstep, what a level
+f|Deadlier Clubstep: let's not die at the first second
+has anyone even beaten Deadlier Clubstep?
+Deadlier Clubstep!!! a true demonlist legend
+
+[alias:xpsychopath any]
+Psychopath
+[lvl:xpsychopath ru]
+h|Psychopath, ГОТОВЫ?
+Psychopath выглядит страшно
+спокойно, это просто Psychopath
+t|Psychopath это не для слабых нервов
+Psychopath!!! это же легенда демонлиста
+h|ЛЕГЕНДАРНЫЙ Psychopath, ПОЕХАЛИ
+[lvl:xpsychopath en]
+f|Psychopath is like an exam, only more painful
+h|Psychopath, come on, you can do it
+s|damn, Psychopath, what a mess
+f|Psychopath and my nerves are old enemies
+Psychopath looks scary
+f|Psychopath: can't be faster, but we believe
+
+[alias:xtheyangire any]
+The Yangire
+[lvl:xtheyangire ru]
+h|ЛЕГЕНДАРНЫЙ The Yangire, ПОЕХАЛИ
+The Yangire!!! это же легенда демонлиста
+h|The Yangire, давай, ты можешь
+f|The Yangire и мои нервы давние враги
+f|The Yangire: давай не будем умирать на первой секунде
+s|блин, The Yangire, ну и жесть
+[lvl:xtheyangire en]
+f|The Yangire is like an exam, only more painful
+The Yangire isn't a level, it's a trial
+The Yangire, a top demon
+f|after The Yangire every level will feel easy
+The Yangire!!! a true demonlist legend
+it's The Yangire, hang on
+
+[alias:xsaryyxneverclear any]
+Saryyx Never Clear
+[lvl:xsaryyxneverclear ru]
+h|Saryyx Never Clear, ГОТОВЫ?
+кто-нибудь вообще проходил Saryyx Never Clear?
+h|Saryyx Never Clear, давай, ты можешь
+h|ЛЕГЕНДАРНЫЙ Saryyx Never Clear, ПОЕХАЛИ
+это Saryyx Never Clear, ну держись
+Saryyx Never Clear, вот это уровень
+[lvl:xsaryyxneverclear en]
+f|after Saryyx Never Clear every level will feel easy
+f|Saryyx Never Clear is like an exam, only more painful
+Saryyx Never Clear, what a level
+s|damn, Saryyx Never Clear, what a mess
+it's Saryyx Never Clear, hang on
+h|LEGENDARY Saryyx Never Clear, LET'S GO
+
+[alias:xsinistersilence any]
+Sinister Silence
+[lvl:xsinistersilence ru]
+Sinister Silence это не уровень, а испытание
+кто-нибудь вообще проходил Sinister Silence?
+h|Sinister Silence, давай, ты можешь
+Sinister Silence!!! это же легенда демонлиста
+Sinister Silence, топовый демон
+f|Sinister Silence: давай не будем умирать на первой секунде
+[lvl:xsinistersilence en]
+calm down, it's just Sinister Silence
+f|Sinister Silence: can't be faster, but we believe
+f|Sinister Silence is like an exam, only more painful
+Sinister Silence? good luck, you'll need it
+Sinister Silence, a top demon
+Sinister Silence, what a level
+
+[alias:xsonicwaveinfinity any]
+Sonic Wave Infinity
+[lvl:xsonicwaveinfinity ru]
+s|блин, Sonic Wave Infinity, ну и жесть
+f|Sonic Wave Infinity и мои нервы давние враги
+h|Sonic Wave Infinity, давай, ты можешь
+Sonic Wave Infinity это не уровень, а испытание
+кто-нибудь вообще проходил Sonic Wave Infinity?
+спокойно, это просто Sonic Wave Infinity
+[lvl:xsonicwaveinfinity en]
+Sonic Wave Infinity looks scary
+has anyone even beaten Sonic Wave Infinity?
+Sonic Wave Infinity? good luck, you'll need it
+s|damn, Sonic Wave Infinity, what a mess
+f|Sonic Wave Infinity is like an exam, only more painful
+Sonic Wave Infinity, a top demon
+
+[alias:xdamascus any]
+Damascus
+[lvl:xdamascus ru]
+s|блин, Damascus, ну и жесть
+h|Damascus, ГОТОВЫ?
+Damascus, топовый демон
+Damascus выглядит страшно
+h|Damascus, давай, ты можешь
+Damascus это не уровень, а испытание
+[lvl:xdamascus en]
+it's Damascus, hang on
+Damascus, what a level
+f|Damascus and my nerves are old enemies
+h|Damascus, READY?
+f|after Damascus every level will feel easy
+Damascus!!! a true demonlist legend
+
+[alias:xcheckedsteam any]
+Checked Steam
+[lvl:xcheckedsteam ru]
+h|ЛЕГЕНДАРНЫЙ Checked Steam, ПОЕХАЛИ
+Checked Steam? удачи, она понадобится
+f|Checked Steam и мои нервы давние враги
+f|Checked Steam это как экзамен, только больнее
+Checked Steam выглядит страшно
+Checked Steam это не уровень, а испытание
+[lvl:xcheckedsteam en]
+Checked Steam looks scary
+h|Checked Steam, come on, you can do it
+Checked Steam isn't a level, it's a trial
+it's Checked Steam, hang on
+f|Checked Steam and my nerves are old enemies
+t|Checked Steam isn't for weak nerves
+
+[alias:xwidestep any]
+Widestep
+[lvl:xwidestep ru]
+h|Widestep, ГОТОВЫ?
+это Widestep, ну держись
+кто-нибудь вообще проходил Widestep?
+f|Widestep и мои нервы давние враги
+помним Widestep, уважаем Widestep
+h|ЛЕГЕНДАРНЫЙ Widestep, ПОЕХАЛИ
+[lvl:xwidestep en]
+Widestep, what a level
+Widestep looks scary
+calm down, it's just Widestep
+we remember Widestep, we respect Widestep
+Widestep!!! a true demonlist legend
+f|Widestep is like an exam, only more painful
+
+[alias:xdryoutcopyable2 any]
+Dry Out Copyable 2
+[lvl:xdryoutcopyable2 ru]
+f|Dry Out Copyable 2: давай не будем умирать на первой секунде
+это Dry Out Copyable 2, ну держись
+t|Dry Out Copyable 2 это не для слабых нервов
+s|блин, Dry Out Copyable 2, ну и жесть
+помним Dry Out Copyable 2, уважаем Dry Out Copyable 2
+f|после Dry Out Copyable 2 любой уровень покажется лёгким
+[lvl:xdryoutcopyable2 en]
+h|Dry Out Copyable 2, READY?
+f|after Dry Out Copyable 2 every level will feel easy
+f|Dry Out Copyable 2 and my nerves are old enemies
+f|Dry Out Copyable 2: let's not die at the first second
+f|Dry Out Copyable 2 is like an exam, only more painful
+Dry Out Copyable 2, what a level
+
+[alias:xcrackheadcircles any]
+Crackhead Circles
+[lvl:xcrackheadcircles ru]
+кто-нибудь вообще проходил Crackhead Circles?
+h|Crackhead Circles, ГОТОВЫ?
+s|блин, Crackhead Circles, ну и жесть
+f|Crackhead Circles это как экзамен, только больнее
+f|Crackhead Circles: быстрее не получится, но мы верим
+h|Crackhead Circles, давай, ты можешь
+[lvl:xcrackheadcircles en]
+t|Crackhead Circles isn't for weak nerves
+h|Crackhead Circles, come on, you can do it
+Crackhead Circles looks scary
+h|LEGENDARY Crackhead Circles, LET'S GO
+s|damn, Crackhead Circles, what a mess
+f|Crackhead Circles and my nerves are old enemies
+
+[alias:xaxinie any]
+Axinie
+[lvl:xaxinie ru]
+кто-нибудь вообще проходил Axinie?
+Axinie? удачи, она понадобится
+Axinie, вот это уровень
+Axinie это не уровень, а испытание
+помним Axinie, уважаем Axinie
+h|Axinie, давай, ты можешь
+[lvl:xaxinie en]
+f|Axinie: let's not die at the first second
+Axinie looks scary
+has anyone even beaten Axinie?
+h|Axinie, come on, you can do it
+t|Axinie isn't for weak nerves
+s|damn, Axinie, what a mess
+
+[alias:xpromethean any]
+Promethean
+[lvl:xpromethean ru]
+f|Promethean: давай не будем умирать на первой секунде
+h|Promethean, давай, ты можешь
+Promethean, вот это уровень
+кто-нибудь вообще проходил Promethean?
+спокойно, это просто Promethean
+это Promethean, ну держись
+[lvl:xpromethean en]
+Promethean isn't a level, it's a trial
+Promethean looks scary
+Promethean!!! a true demonlist legend
+we remember Promethean, we respect Promethean
+f|Promethean is like an exam, only more painful
+f|after Promethean every level will feel easy
+
+[alias:xlotusflower any]
+Lotus Flower
+[lvl:xlotusflower ru]
+h|ЛЕГЕНДАРНЫЙ Lotus Flower, ПОЕХАЛИ
+Lotus Flower выглядит страшно
+f|Lotus Flower это как экзамен, только больнее
+f|Lotus Flower и мои нервы давние враги
+Lotus Flower, вот это уровень
+f|Lotus Flower: давай не будем умирать на первой секунде
+[lvl:xlotusflower en]
+Lotus Flower, a top demon
+s|damn, Lotus Flower, what a mess
+f|Lotus Flower and my nerves are old enemies
+calm down, it's just Lotus Flower
+it's Lotus Flower, hang on
+Lotus Flower, what a level
+
+[alias:xthinkingspace any]
+Thinking Space
+[lvl:xthinkingspace ru]
+h|ЛЕГЕНДАРНЫЙ Thinking Space, ПОЕХАЛИ
+f|после Thinking Space любой уровень покажется лёгким
+Thinking Space выглядит страшно
+h|Thinking Space, давай, ты можешь
+f|Thinking Space и мои нервы давние враги
+Thinking Space? удачи, она понадобится
+[lvl:xthinkingspace en]
+has anyone even beaten Thinking Space?
+f|Thinking Space is like an exam, only more painful
+Thinking Space isn't a level, it's a trial
+Thinking Space? good luck, you'll need it
+we remember Thinking Space, we respect Thinking Space
+it's Thinking Space, hang on
+
+[alias:xqoueo any]
+qoUEO
+[lvl:xqoueo ru]
+qoUEO!!! это же легенда демонлиста
+это qoUEO, ну держись
+qoUEO, топовый демон
+помним qoUEO, уважаем qoUEO
+s|блин, qoUEO, ну и жесть
+h|qoUEO, ГОТОВЫ?
+[lvl:xqoueo en]
+s|damn, qoUEO, what a mess
+qoUEO!!! a true demonlist legend
+h|qoUEO, come on, you can do it
+f|qoUEO is like an exam, only more painful
+qoUEO? good luck, you'll need it
+has anyone even beaten qoUEO?
+
+[alias:xsuperhatemeworld any]
+SUPERHATEMEWORLD
+[lvl:xsuperhatemeworld ru]
+кто-нибудь вообще проходил SUPERHATEMEWORLD?
+f|SUPERHATEMEWORLD: быстрее не получится, но мы верим
+f|после SUPERHATEMEWORLD любой уровень покажется лёгким
+это SUPERHATEMEWORLD, ну держись
+h|ЛЕГЕНДАРНЫЙ SUPERHATEMEWORLD, ПОЕХАЛИ
+f|SUPERHATEMEWORLD и мои нервы давние враги
+[lvl:xsuperhatemeworld en]
+f|SUPERHATEMEWORLD: can't be faster, but we believe
+SUPERHATEMEWORLD? good luck, you'll need it
+h|SUPERHATEMEWORLD, come on, you can do it
+SUPERHATEMEWORLD, a top demon
+SUPERHATEMEWORLD!!! a true demonlist legend
+f|SUPERHATEMEWORLD is like an exam, only more painful
+
+[alias:xcrimsonplanet any]
+Crimson Planet
+[lvl:xcrimsonplanet ru]
+h|Crimson Planet, ГОТОВЫ?
+h|ЛЕГЕНДАРНЫЙ Crimson Planet, ПОЕХАЛИ
+Crimson Planet выглядит страшно
+f|Crimson Planet это как экзамен, только больнее
+f|Crimson Planet и мои нервы давние враги
+f|Crimson Planet: быстрее не получится, но мы верим
+[lvl:xcrimsonplanet en]
+f|after Crimson Planet every level will feel easy
+Crimson Planet!!! a true demonlist legend
+Crimson Planet isn't a level, it's a trial
+h|Crimson Planet, READY?
+Crimson Planet? good luck, you'll need it
+it's Crimson Planet, hang on
+
+[alias:xconclusion any]
+ConClusion
+[lvl:xconclusion ru]
+ConClusion выглядит страшно
+s|блин, ConClusion, ну и жесть
+помним ConClusion, уважаем ConClusion
+h|ConClusion, давай, ты можешь
+f|ConClusion и мои нервы давние враги
+f|ConClusion: быстрее не получится, но мы верим
+[lvl:xconclusion en]
+we remember ConClusion, we respect ConClusion
+calm down, it's just ConClusion
+has anyone even beaten ConClusion?
+s|damn, ConClusion, what a mess
+ConClusion, a top demon
+ConClusion isn't a level, it's a trial
+
+[alias:xcoalescence any]
+Coalescence
+[lvl:xcoalescence ru]
+h|Coalescence, ГОТОВЫ?
+Coalescence выглядит страшно
+кто-нибудь вообще проходил Coalescence?
+Coalescence? удачи, она понадобится
+f|Coalescence: давай не будем умирать на первой секунде
+это Coalescence, ну держись
+[lvl:xcoalescence en]
+h|Coalescence, READY?
+f|Coalescence: can't be faster, but we believe
+s|damn, Coalescence, what a mess
+t|Coalescence isn't for weak nerves
+has anyone even beaten Coalescence?
+f|Coalescence: let's not die at the first second
+
+[alias:xcrystalcrusher any]
+Crystal Crusher
+[lvl:xcrystalcrusher ru]
+помним Crystal Crusher, уважаем Crystal Crusher
+Crystal Crusher, топовый демон
+это Crystal Crusher, ну держись
+f|Crystal Crusher это как экзамен, только больнее
+Crystal Crusher это не уровень, а испытание
+f|Crystal Crusher: быстрее не получится, но мы верим
+[lvl:xcrystalcrusher en]
+Crystal Crusher!!! a true demonlist legend
+it's Crystal Crusher, hang on
+we remember Crystal Crusher, we respect Crystal Crusher
+Crystal Crusher, a top demon
+h|LEGENDARY Crystal Crusher, LET'S GO
+h|Crystal Crusher, come on, you can do it
+
+[alias:xcimmerianshade any]
+Cimmerian Shade
+[lvl:xcimmerianshade ru]
+помним Cimmerian Shade, уважаем Cimmerian Shade
+f|Cimmerian Shade: быстрее не получится, но мы верим
+f|Cimmerian Shade: давай не будем умирать на первой секунде
+Cimmerian Shade выглядит страшно
+f|Cimmerian Shade это как экзамен, только больнее
+t|Cimmerian Shade это не для слабых нервов
+[lvl:xcimmerianshade en]
+h|Cimmerian Shade, READY?
+we remember Cimmerian Shade, we respect Cimmerian Shade
+h|Cimmerian Shade, come on, you can do it
+Cimmerian Shade, a top demon
+s|damn, Cimmerian Shade, what a mess
+f|Cimmerian Shade: can't be faster, but we believe
+
+[alias:xoblivion any]
+Oblivion
+[lvl:xoblivion ru]
+спокойно, это просто Oblivion
+f|Oblivion: давай не будем умирать на первой секунде
+Oblivion? удачи, она понадобится
+Oblivion выглядит страшно
+Oblivion, вот это уровень
+t|Oblivion это не для слабых нервов
+[lvl:xoblivion en]
+s|damn, Oblivion, what a mess
+Oblivion!!! a true demonlist legend
+we remember Oblivion, we respect Oblivion
+has anyone even beaten Oblivion?
+f|Oblivion is like an exam, only more painful
+Oblivion isn't a level, it's a trial
+
+[alias:xviprinufo any]
+Viprin UFO
+[lvl:xviprinufo ru]
+f|Viprin UFO это как экзамен, только больнее
+Viprin UFO, топовый демон
+Viprin UFO? удачи, она понадобится
+h|Viprin UFO, давай, ты можешь
+Viprin UFO это не уровень, а испытание
+это Viprin UFO, ну держись
+[lvl:xviprinufo en]
+Viprin UFO looks scary
+h|Viprin UFO, come on, you can do it
+Viprin UFO, what a level
+calm down, it's just Viprin UFO
+f|Viprin UFO and my nerves are old enemies
+t|Viprin UFO isn't for weak nerves
+
+[alias:xthegolden any]
+The Golden
+[lvl:xthegolden ru]
+f|после The Golden любой уровень покажется лёгким
+The Golden, топовый демон
+f|The Golden и мои нервы давние враги
+The Golden, вот это уровень
+f|The Golden: давай не будем умирать на первой секунде
+это The Golden, ну держись
+[lvl:xthegolden en]
+The Golden!!! a true demonlist legend
+h|The Golden, come on, you can do it
+f|after The Golden every level will feel easy
+has anyone even beaten The Golden?
+f|The Golden: can't be faster, but we believe
+h|LEGENDARY The Golden, LET'S GO
+
+[alias:xverdantlandscape any]
+Verdant Landscape
+[lvl:xverdantlandscape ru]
+кто-нибудь вообще проходил Verdant Landscape?
+Verdant Landscape, вот это уровень
+Verdant Landscape это не уровень, а испытание
+Verdant Landscape? удачи, она понадобится
+спокойно, это просто Verdant Landscape
+f|Verdant Landscape это как экзамен, только больнее
+[lvl:xverdantlandscape en]
+f|after Verdant Landscape every level will feel easy
+h|Verdant Landscape, come on, you can do it
+h|LEGENDARY Verdant Landscape, LET'S GO
+Verdant Landscape looks scary
+f|Verdant Landscape is like an exam, only more painful
+s|damn, Verdant Landscape, what a mess
+
+[alias:xatomiccannonmkiii any]
+Atomic Cannon Mk III
+[lvl:xatomiccannonmkiii ru]
+t|Atomic Cannon Mk III это не для слабых нервов
+кто-нибудь вообще проходил Atomic Cannon Mk III?
+помним Atomic Cannon Mk III, уважаем Atomic Cannon Mk III
+h|Atomic Cannon Mk III, давай, ты можешь
+Atomic Cannon Mk III, топовый демон
+Atomic Cannon Mk III это не уровень, а испытание
+[lvl:xatomiccannonmkiii en]
+f|Atomic Cannon Mk III: let's not die at the first second
+f|after Atomic Cannon Mk III every level will feel easy
+Atomic Cannon Mk III, what a level
+t|Atomic Cannon Mk III isn't for weak nerves
+we remember Atomic Cannon Mk III, we respect Atomic Cannon Mk III
+Atomic Cannon Mk III? good luck, you'll need it
+
+[alias:xshukketsu any]
+Shukketsu
+[lvl:xshukketsu ru]
+помним Shukketsu, уважаем Shukketsu
+Shukketsu? удачи, она понадобится
+кто-нибудь вообще проходил Shukketsu?
+f|Shukketsu: быстрее не получится, но мы верим
+h|Shukketsu, ГОТОВЫ?
+это Shukketsu, ну держись
+[lvl:xshukketsu en]
+f|Shukketsu and my nerves are old enemies
+Shukketsu isn't a level, it's a trial
+f|after Shukketsu every level will feel easy
+calm down, it's just Shukketsu
+f|Shukketsu: let's not die at the first second
+h|LEGENDARY Shukketsu, LET'S GO
+
+[alias:xterminalrampancy any]
+Terminal Rampancy
+[lvl:xterminalrampancy ru]
+f|Terminal Rampancy и мои нервы давние враги
+Terminal Rampancy выглядит страшно
+Terminal Rampancy? удачи, она понадобится
+кто-нибудь вообще проходил Terminal Rampancy?
+t|Terminal Rampancy это не для слабых нервов
+f|Terminal Rampancy: быстрее не получится, но мы верим
+[lvl:xterminalrampancy en]
+has anyone even beaten Terminal Rampancy?
+it's Terminal Rampancy, hang on
+h|Terminal Rampancy, READY?
+Terminal Rampancy looks scary
+Terminal Rampancy, what a level
+Terminal Rampancy, a top demon
+
+[alias:xaerialgleam any]
+Aerial Gleam
+[lvl:xaerialgleam ru]
+f|Aerial Gleam это как экзамен, только больнее
+f|Aerial Gleam и мои нервы давние враги
+кто-нибудь вообще проходил Aerial Gleam?
+h|ЛЕГЕНДАРНЫЙ Aerial Gleam, ПОЕХАЛИ
+f|Aerial Gleam: давай не будем умирать на первой секунде
+Aerial Gleam, вот это уровень
+[lvl:xaerialgleam en]
+f|Aerial Gleam: can't be faster, but we believe
+Aerial Gleam? good luck, you'll need it
+Aerial Gleam, a top demon
+f|after Aerial Gleam every level will feel easy
+Aerial Gleam!!! a true demonlist legend
+has anyone even beaten Aerial Gleam?
+
+[alias:xmaniacalchains any]
+Maniacal Chains
+[lvl:xmaniacalchains ru]
+h|ЛЕГЕНДАРНЫЙ Maniacal Chains, ПОЕХАЛИ
+t|Maniacal Chains это не для слабых нервов
+Maniacal Chains? удачи, она понадобится
+f|Maniacal Chains и мои нервы давние враги
+Maniacal Chains!!! это же легенда демонлиста
+Maniacal Chains, топовый демон
+[lvl:xmaniacalchains en]
+f|after Maniacal Chains every level will feel easy
+calm down, it's just Maniacal Chains
+Maniacal Chains looks scary
+Maniacal Chains, a top demon
+Maniacal Chains isn't a level, it's a trial
+t|Maniacal Chains isn't for weak nerves
+
+[alias:xthroughthegates any]
+Through the Gates
+[lvl:xthroughthegates ru]
+это Through the Gates, ну держись
+Through the Gates, топовый демон
+Through the Gates выглядит страшно
+f|Through the Gates и мои нервы давние враги
+Through the Gates это не уровень, а испытание
+h|Through the Gates, ГОТОВЫ?
+[lvl:xthroughthegates en]
+Through the Gates looks scary
+Through the Gates!!! a true demonlist legend
+Through the Gates, what a level
+we remember Through the Gates, we respect Through the Gates
+calm down, it's just Through the Gates
+h|Through the Gates, come on, you can do it
+
+[alias:xapocalyptictrilogy any]
+Apocalyptic Trilogy
+[lvl:xapocalyptictrilogy ru]
+f|после Apocalyptic Trilogy любой уровень покажется лёгким
+h|Apocalyptic Trilogy, ГОТОВЫ?
+h|Apocalyptic Trilogy, давай, ты можешь
+Apocalyptic Trilogy выглядит страшно
+Apocalyptic Trilogy, топовый демон
+f|Apocalyptic Trilogy это как экзамен, только больнее
+[lvl:xapocalyptictrilogy en]
+s|damn, Apocalyptic Trilogy, what a mess
+f|Apocalyptic Trilogy: let's not die at the first second
+f|after Apocalyptic Trilogy every level will feel easy
+h|Apocalyptic Trilogy, come on, you can do it
+we remember Apocalyptic Trilogy, we respect Apocalyptic Trilogy
+Apocalyptic Trilogy, a top demon
+
+[alias:xpinnacleoflife any]
+Pinnacle of Life
+[lvl:xpinnacleoflife ru]
+f|Pinnacle of Life это как экзамен, только больнее
+f|Pinnacle of Life: давай не будем умирать на первой секунде
+это Pinnacle of Life, ну держись
+h|Pinnacle of Life, давай, ты можешь
+t|Pinnacle of Life это не для слабых нервов
+Pinnacle of Life выглядит страшно
+[lvl:xpinnacleoflife en]
+f|Pinnacle of Life and my nerves are old enemies
+we remember Pinnacle of Life, we respect Pinnacle of Life
+h|Pinnacle of Life, READY?
+f|Pinnacle of Life: let's not die at the first second
+Pinnacle of Life isn't a level, it's a trial
+Pinnacle of Life!!! a true demonlist legend
+
+[alias:xnervhell any]
+NervHell
+[lvl:xnervhell ru]
+h|NervHell, ГОТОВЫ?
+NervHell это не уровень, а испытание
+спокойно, это просто NervHell
+помним NervHell, уважаем NervHell
+h|ЛЕГЕНДАРНЫЙ NervHell, ПОЕХАЛИ
+NervHell!!! это же легенда демонлиста
+[lvl:xnervhell en]
+calm down, it's just NervHell
+NervHell looks scary
+f|NervHell is like an exam, only more painful
+f|NervHell: let's not die at the first second
+NervHell isn't a level, it's a trial
+NervHell!!! a true demonlist legend
+
+[alias:xblazeit any]
+Blazeit
+[lvl:xblazeit ru]
+помним Blazeit, уважаем Blazeit
+t|Blazeit это не для слабых нервов
+f|после Blazeit любой уровень покажется лёгким
+f|Blazeit: быстрее не получится, но мы верим
+h|Blazeit, давай, ты можешь
+Blazeit выглядит страшно
+[lvl:xblazeit en]
+Blazeit isn't a level, it's a trial
+calm down, it's just Blazeit
+Blazeit? good luck, you'll need it
+t|Blazeit isn't for weak nerves
+it's Blazeit, hang on
+Blazeit!!! a true demonlist legend
+
+[alias:xloopsoffury any]
+Loops of Fury
+[lvl:xloopsoffury ru]
+Loops of Fury, топовый демон
+s|блин, Loops of Fury, ну и жесть
+Loops of Fury, вот это уровень
+f|после Loops of Fury любой уровень покажется лёгким
+f|Loops of Fury это как экзамен, только больнее
+h|ЛЕГЕНДАРНЫЙ Loops of Fury, ПОЕХАЛИ
+[lvl:xloopsoffury en]
+f|after Loops of Fury every level will feel easy
+t|Loops of Fury isn't for weak nerves
+has anyone even beaten Loops of Fury?
+f|Loops of Fury is like an exam, only more painful
+Loops of Fury looks scary
+we remember Loops of Fury, we respect Loops of Fury
+
+[alias:xhazarddutypay any]
+Hazard Duty Pay
+[lvl:xhazarddutypay ru]
+Hazard Duty Pay выглядит страшно
+Hazard Duty Pay, топовый демон
+f|Hazard Duty Pay: давай не будем умирать на первой секунде
+Hazard Duty Pay это не уровень, а испытание
+Hazard Duty Pay, вот это уровень
+h|ЛЕГЕНДАРНЫЙ Hazard Duty Pay, ПОЕХАЛИ
+[lvl:xhazarddutypay en]
+f|Hazard Duty Pay is like an exam, only more painful
+Hazard Duty Pay? good luck, you'll need it
+f|Hazard Duty Pay: let's not die at the first second
+h|Hazard Duty Pay, READY?
+we remember Hazard Duty Pay, we respect Hazard Duty Pay
+it's Hazard Duty Pay, hang on
+
+[alias:xparoxysmofrage any]
+Paroxysm of Rage
+[lvl:xparoxysmofrage ru]
+Paroxysm of Rage это не уровень, а испытание
+кто-нибудь вообще проходил Paroxysm of Rage?
+помним Paroxysm of Rage, уважаем Paroxysm of Rage
+f|Paroxysm of Rage это как экзамен, только больнее
+спокойно, это просто Paroxysm of Rage
+f|после Paroxysm of Rage любой уровень покажется лёгким
+[lvl:xparoxysmofrage en]
+h|LEGENDARY Paroxysm of Rage, LET'S GO
+Paroxysm of Rage? good luck, you'll need it
+t|Paroxysm of Rage isn't for weak nerves
+Paroxysm of Rage!!! a true demonlist legend
+f|after Paroxysm of Rage every level will feel easy
+h|Paroxysm of Rage, READY?
+
+[alias:xjudgementknights any]
+Judgement Knights
+[lvl:xjudgementknights ru]
+s|блин, Judgement Knights, ну и жесть
+Judgement Knights? удачи, она понадобится
+кто-нибудь вообще проходил Judgement Knights?
+Judgement Knights это не уровень, а испытание
+h|ЛЕГЕНДАРНЫЙ Judgement Knights, ПОЕХАЛИ
+помним Judgement Knights, уважаем Judgement Knights
+[lvl:xjudgementknights en]
+t|Judgement Knights isn't for weak nerves
+s|damn, Judgement Knights, what a mess
+f|Judgement Knights is like an exam, only more painful
+f|Judgement Knights: can't be faster, but we believe
+h|Judgement Knights, come on, you can do it
+Judgement Knights isn't a level, it's a trial
+
+[alias:xesfera any]
+Esfera
+[lvl:xesfera ru]
+спокойно, это просто Esfera
+помним Esfera, уважаем Esfera
+f|после Esfera любой уровень покажется лёгким
+h|Esfera, давай, ты можешь
+Esfera? удачи, она понадобится
+f|Esfera и мои нервы давние враги
+[lvl:xesfera en]
+h|LEGENDARY Esfera, LET'S GO
+Esfera, a top demon
+Esfera isn't a level, it's a trial
+it's Esfera, hang on
+h|Esfera, come on, you can do it
+Esfera? good luck, you'll need it
+
+[alias:xscreammachine any]
+Scream Machine
+[lvl:xscreammachine ru]
+Scream Machine, вот это уровень
+h|ЛЕГЕНДАРНЫЙ Scream Machine, ПОЕХАЛИ
+h|Scream Machine, давай, ты можешь
+Scream Machine, топовый демон
+f|Scream Machine это как экзамен, только больнее
+f|после Scream Machine любой уровень покажется лёгким
+[lvl:xscreammachine en]
+it's Scream Machine, hang on
+Scream Machine!!! a true demonlist legend
+h|Scream Machine, come on, you can do it
+f|Scream Machine: can't be faster, but we believe
+Scream Machine looks scary
+f|Scream Machine: let's not die at the first second
+
+[alias:xglowy any]
+Glowy
+[lvl:xglowy ru]
+Glowy? удачи, она понадобится
+это Glowy, ну держись
+f|Glowy и мои нервы давние враги
+h|ЛЕГЕНДАРНЫЙ Glowy, ПОЕХАЛИ
+s|блин, Glowy, ну и жесть
+f|Glowy: быстрее не получится, но мы верим
+[lvl:xglowy en]
+Glowy isn't a level, it's a trial
+f|Glowy and my nerves are old enemies
+h|LEGENDARY Glowy, LET'S GO
+has anyone even beaten Glowy?
+Glowy, what a level
+t|Glowy isn't for weak nerves
+
+[alias:xcreeperforce any]
+Creeper Force
+[lvl:xcreeperforce ru]
+Creeper Force, топовый демон
+Creeper Force выглядит страшно
+t|Creeper Force это не для слабых нервов
+f|Creeper Force это как экзамен, только больнее
+f|Creeper Force: давай не будем умирать на первой секунде
+Creeper Force, вот это уровень
+[lvl:xcreeperforce en]
+f|Creeper Force and my nerves are old enemies
+Creeper Force, what a level
+f|Creeper Force is like an exam, only more painful
+t|Creeper Force isn't for weak nerves
+f|after Creeper Force every level will feel easy
+Creeper Force, a top demon
+
+[alias:xblackblizzard any]
+Black Blizzard
+[lvl:xblackblizzard ru]
+Black Blizzard это не уровень, а испытание
+это Black Blizzard, ну держись
+спокойно, это просто Black Blizzard
+Black Blizzard, вот это уровень
+h|Black Blizzard, давай, ты можешь
+кто-нибудь вообще проходил Black Blizzard?
+[lvl:xblackblizzard en]
+has anyone even beaten Black Blizzard?
+t|Black Blizzard isn't for weak nerves
+Black Blizzard, a top demon
+h|Black Blizzard, READY?
+f|Black Blizzard and my nerves are old enemies
+it's Black Blizzard, hang on
+
+[alias:xthehellnutz any]
+The Hell Nutz
+[lvl:xthehellnutz ru]
+The Hell Nutz, топовый демон
+это The Hell Nutz, ну держись
+s|блин, The Hell Nutz, ну и жесть
+кто-нибудь вообще проходил The Hell Nutz?
+f|после The Hell Nutz любой уровень покажется лёгким
+The Hell Nutz!!! это же легенда демонлиста
+[lvl:xthehellnutz en]
+The Hell Nutz, a top demon
+The Hell Nutz!!! a true demonlist legend
+calm down, it's just The Hell Nutz
+h|The Hell Nutz, READY?
+f|The Hell Nutz: can't be faster, but we believe
+f|The Hell Nutz and my nerves are old enemies
+
+[alias:xchaozimpact any]
+Chaoz Impact
+[lvl:xchaozimpact ru]
+спокойно, это просто Chaoz Impact
+f|Chaoz Impact: давай не будем умирать на первой секунде
+кто-нибудь вообще проходил Chaoz Impact?
+помним Chaoz Impact, уважаем Chaoz Impact
+h|Chaoz Impact, ГОТОВЫ?
+s|блин, Chaoz Impact, ну и жесть
+[lvl:xchaozimpact en]
+it's Chaoz Impact, hang on
+Chaoz Impact looks scary
+calm down, it's just Chaoz Impact
+s|damn, Chaoz Impact, what a mess
+t|Chaoz Impact isn't for weak nerves
+h|Chaoz Impact, come on, you can do it
+
+[alias:xjawbreaker any]
+Jawbreaker
+[lvl:xjawbreaker ru]
+Jawbreaker!!! это же легенда демонлиста
+кто-нибудь вообще проходил Jawbreaker?
+это Jawbreaker, ну держись
+Jawbreaker? удачи, она понадобится
+f|Jawbreaker: быстрее не получится, но мы верим
+Jawbreaker, топовый демон
+[lvl:xjawbreaker en]
+it's Jawbreaker, hang on
+f|Jawbreaker and my nerves are old enemies
+f|Jawbreaker is like an exam, only more painful
+Jawbreaker isn't a level, it's a trial
+Jawbreaker!!! a true demonlist legend
+s|damn, Jawbreaker, what a mess
+
+[alias:xdigitaldescent any]
+Digital Descent
+[lvl:xdigitaldescent ru]
+f|Digital Descent: давай не будем умирать на первой секунде
+спокойно, это просто Digital Descent
+Digital Descent? удачи, она понадобится
+h|ЛЕГЕНДАРНЫЙ Digital Descent, ПОЕХАЛИ
+s|блин, Digital Descent, ну и жесть
+f|Digital Descent: быстрее не получится, но мы верим
+[lvl:xdigitaldescent en]
+t|Digital Descent isn't for weak nerves
+Digital Descent!!! a true demonlist legend
+Digital Descent, a top demon
+f|Digital Descent: let's not die at the first second
+Digital Descent isn't a level, it's a trial
+Digital Descent looks scary
+
+[alias:xfrontlines any]
+Frontlines
+[lvl:xfrontlines ru]
+h|Frontlines, давай, у тебя получится
+f|Frontlines: я знаю этот уровень, я смотрел
+Frontlines, помню этот трек
+f|Frontlines: мои любимые шипы
+f|Frontlines и никаких проблем, как будто
+[lvl:xfrontlines en]
+f|Frontlines: I know this level, I've watched it
+Frontlines, interesting level
+Frontlines, I remember this track
+Frontlines, nostalgia
+Frontlines, a pretty level
+
+[alias:xspacepirates any]
+Space Pirates
+[lvl:xspacepirates ru]
+Space Pirates, интересный уровень
+Space Pirates, красивый уровень
+f|Space Pirates: мои любимые шипы
+Space Pirates, помню этот трек
+Space Pirates, вот это встреча
+[lvl:xspacepirates en]
+f|Space Pirates: my favorite spikes
+Space Pirates, let's see what happens
+today it's Space Pirates, interesting
+h|Space Pirates, let's go
+f|Space Pirates: I know this level, I've watched it
+
+[alias:xmonsterdanceoff any]
+Monster Dance Off
+[lvl:xmonsterdanceoff ru]
+Monster Dance Off, помню этот трек
+h|Monster Dance Off, поехали
+о, Monster Dance Off, давно не видели
+Monster Dance Off, вот это встреча
+Monster Dance Off, классика
+[lvl:xmonsterdanceoff en]
+h|Monster Dance Off, let's go
+Monster Dance Off, let's see what happens
+Monster Dance Off, I remember this track
+today it's Monster Dance Off, interesting
+f|Monster Dance Off: I know this level, I've watched it
+
+[alias:xthesevenseas any]
+The Seven Seas
+[lvl:xthesevenseas ru]
+h|The Seven Seas, поехали
+f|The Seven Seas: мои любимые шипы
+The Seven Seas, красивый уровень
+сегодня The Seven Seas, интересно
+о, The Seven Seas, давно не видели
+[lvl:xthesevenseas en]
+t|The Seven Seas? sure
+The Seven Seas, I remember this track
+The Seven Seas, what a meeting
+oh, The Seven Seas, long time no see
+f|The Seven Seas and no problems, supposedly
+
+[alias:xvikingarena any]
+Viking Arena
+[lvl:xvikingarena ru]
+Viking Arena, ностальгия
+f|Viking Arena и никаких проблем, как будто
+Viking Arena, красивый уровень
+о, Viking Arena, давно не видели
+Viking Arena, вот это встреча
+[lvl:xvikingarena en]
+Viking Arena, nostalgia
+t|Viking Arena? sure
+Viking Arena, interesting level
+Viking Arena, I remember this track
+h|Viking Arena, go on, you can do it
+
+[alias:xairbornerobots any]
+Airborne Robots
+[lvl:xairbornerobots ru]
+f|Airborne Robots: я знаю этот уровень, я смотрел
+Airborne Robots, ностальгия
+f|Airborne Robots и никаких проблем, как будто
+сегодня Airborne Robots, интересно
+Airborne Robots, красивый уровень
+[lvl:xairbornerobots en]
+Airborne Robots, a classic
+f|Airborne Robots and no problems, supposedly
+t|Airborne Robots? sure
+h|Airborne Robots, go on, you can do it
+h|Airborne Robots, let's go
+
+[alias:xricochetlove any]
+Ricochet Love
+[lvl:xricochetlove ru]
+h|Ricochet Love, поехали
+Ricochet Love, интересный уровень
+Ricochet Love, вот это встреча
+f|Ricochet Love и никаких проблем, как будто
+Ricochet Love, красивый уровень
+[lvl:xricochetlove en]
+Ricochet Love, a pretty level
+h|Ricochet Love, go on, you can do it
+today it's Ricochet Love, interesting
+t|Ricochet Love? sure
+f|Ricochet Love: I know this level, I've watched it
+
+[alias:xlaunchfactory any]
+Launch Factory
+[lvl:xlaunchfactory ru]
+h|Launch Factory, поехали
+Launch Factory, интересный уровень
+Launch Factory, классика
+f|Launch Factory: я знаю этот уровень, я смотрел
+Launch Factory, ну давай посмотрим
+[lvl:xlaunchfactory en]
+Launch Factory, a pretty level
+f|Launch Factory and no problems, supposedly
+Launch Factory, interesting level
+Launch Factory, nostalgia
+h|Launch Factory, go on, you can do it
+
+[alias:xmanix any]
+M A N I X
+[lvl:xmanix ru]
+M A N I X, ностальгия
+M A N I X, вот это встреча
+f|M A N I X и никаких проблем, как будто
+M A N I X, красивый уровень
+M A N I X, ну давай посмотрим
+[lvl:xmanix en]
+M A N I X, let's see what happens
+M A N I X, a pretty level
+t|M A N I X? sure
+f|M A N I X and no problems, supposedly
+h|M A N I X, go on, you can do it
+
+[alias:xbladeofjustice any]
+Blade of Justice
+[lvl:xbladeofjustice ru]
+t|Blade of Justice? ну-ну
+Blade of Justice, красивый уровень
+Blade of Justice, ностальгия
+f|Blade of Justice: мои любимые шипы
+Blade of Justice, ну давай посмотрим
+[lvl:xbladeofjustice en]
+Blade of Justice, what a meeting
+h|Blade of Justice, go on, you can do it
+t|Blade of Justice? sure
+Blade of Justice, a classic
+f|Blade of Justice: my favorite spikes
+
+[alias:xelement111rg any]
+Element 111 Rg
+[lvl:xelement111rg ru]
+о, Element 111 Rg, давно не видели
+h|Element 111 Rg, поехали
+f|Element 111 Rg и никаких проблем, как будто
+Element 111 Rg, помню этот трек
+f|Element 111 Rg: я знаю этот уровень, я смотрел
+[lvl:xelement111rg en]
+t|Element 111 Rg? sure
+Element 111 Rg, a pretty level
+oh, Element 111 Rg, long time no see
+f|Element 111 Rg and no problems, supposedly
+h|Element 111 Rg, go on, you can do it
+
+# ---- non-demon wiki levels (generated)
+[alias:yoceanofdreams any]
+Ocean Of Dreams
+[lvl:yoceanofdreams ru]
+h|Ocean Of Dreams выглядит шикарно
+f|Ocean Of Dreams: уровень, где шипы тоже красивые
+отличный выбор, Ocean Of Dreams
+f|Ocean Of Dreams: смотрим и не дышим
+это Ocean Of Dreams, очень атмосферный уровень
+f|я бы просто смотрел Ocean Of Dreams весь день
+[lvl:yoceanofdreams en]
+f|Ocean Of Dreams: we watch and don't breathe
+h|Ocean Of Dreams, go on, enjoy it
+h|Ocean Of Dreams looks gorgeous
+f|I could watch Ocean Of Dreams all day
+it's Ocean Of Dreams, a very atmospheric level
+the effects in Ocean Of Dreams are out of this world
+
+[alias:yhow any]
+HOW
+[lvl:yhow ru]
+эффекты в HOW просто космос
+h|HOW выглядит шикарно
+это HOW, очень атмосферный уровень
+отличный выбор, HOW
+HOW, какая красота
+f|HOW: уровень, где шипы тоже красивые
+[lvl:yhow en]
+HOW, what beauty
+HOW is more about visuals
+h|HOW looks gorgeous
+f|I could watch HOW all day
+f|HOW: a level where even the spikes are pretty
+it's HOW, a very atmospheric level
+
+[alias:ymezmerized any]
+Mezmerized
+[lvl:ymezmerized ru]
+h|Mezmerized, давай, наслаждаемся
+Mezmerized, какая красота
+эффекты в Mezmerized просто космос
+f|Mezmerized: уровень, где шипы тоже красивые
+Mezmerized — это больше про визуал
+h|Mezmerized выглядит шикарно
+[lvl:ymezmerized en]
+f|Mezmerized: we watch and don't breathe
+Mezmerized, what beauty
+h|Mezmerized looks gorgeous
+h|Mezmerized, go on, enjoy it
+great choice, Mezmerized
+it's Mezmerized, a very atmospheric level
+
+[alias:ydiscombobulate any]
+DISCOMBOBULATE
+[lvl:ydiscombobulate ru]
+f|DISCOMBOBULATE: смотрим и не дышим
+f|DISCOMBOBULATE: уровень, где шипы тоже красивые
+отличный выбор, DISCOMBOBULATE
+f|я бы просто смотрел DISCOMBOBULATE весь день
+h|DISCOMBOBULATE, давай, наслаждаемся
+h|DISCOMBOBULATE выглядит шикарно
+[lvl:ydiscombobulate en]
+DISCOMBOBULATE, what beauty
+the effects in DISCOMBOBULATE are out of this world
+h|DISCOMBOBULATE looks gorgeous
+f|I could watch DISCOMBOBULATE all day
+h|DISCOMBOBULATE, go on, enjoy it
+f|DISCOMBOBULATE: we watch and don't breathe
+
+[alias:yspacedynamix any]
+Space Dynamix
+[lvl:yspacedynamix ru]
+f|Space Dynamix: уровень, где шипы тоже красивые
+эффекты в Space Dynamix просто космос
+это Space Dynamix, очень атмосферный уровень
+h|Space Dynamix, давай, наслаждаемся
+отличный выбор, Space Dynamix
+h|Space Dynamix выглядит шикарно
+[lvl:yspacedynamix en]
+it's Space Dynamix, a very atmospheric level
+Space Dynamix, what beauty
+the effects in Space Dynamix are out of this world
+great choice, Space Dynamix
+f|Space Dynamix: a level where even the spikes are pretty
+f|Space Dynamix: we watch and don't breathe
+
+[alias:ysolardust any]
+Solar Dust
+[lvl:ysolardust ru]
+эффекты в Solar Dust просто космос
+это Solar Dust, очень атмосферный уровень
+Solar Dust — это больше про визуал
+Solar Dust, какая красота
+h|Solar Dust выглядит шикарно
+f|я бы просто смотрел Solar Dust весь день
+[lvl:ysolardust en]
+f|Solar Dust: we watch and don't breathe
+great choice, Solar Dust
+Solar Dust, what beauty
+f|Solar Dust: a level where even the spikes are pretty
+Solar Dust is more about visuals
+f|I could watch Solar Dust all day
+
+[alias:ysoaringthewind any]
+Soaring The Wind
+[lvl:ysoaringthewind ru]
+Soaring The Wind — это больше про визуал
+эффекты в Soaring The Wind просто космос
+f|Soaring The Wind: смотрим и не дышим
+отличный выбор, Soaring The Wind
+f|я бы просто смотрел Soaring The Wind весь день
+h|Soaring The Wind, давай, наслаждаемся
+[lvl:ysoaringthewind en]
+f|I could watch Soaring The Wind all day
+the effects in Soaring The Wind are out of this world
+it's Soaring The Wind, a very atmospheric level
+h|Soaring The Wind, go on, enjoy it
+Soaring The Wind, what beauty
+f|Soaring The Wind: we watch and don't breathe
+
+[alias:ytianxia any]
+Tianxia
+[lvl:ytianxia ru]
+эффекты в Tianxia просто космос
+h|Tianxia, давай, наслаждаемся
+f|Tianxia: смотрим и не дышим
+f|я бы просто смотрел Tianxia весь день
+Tianxia, какая красота
+Tianxia — это больше про визуал
+[lvl:ytianxia en]
+Tianxia, what beauty
+h|Tianxia looks gorgeous
+f|Tianxia: a level where even the spikes are pretty
+the effects in Tianxia are out of this world
+f|I could watch Tianxia all day
+it's Tianxia, a very atmospheric level
+
+[alias:yxolis any]
+Xolis
+[lvl:yxolis ru]
+f|Xolis: смотрим и не дышим
+h|Xolis выглядит шикарно
+отличный выбор, Xolis
+f|я бы просто смотрел Xolis весь день
+эффекты в Xolis просто космос
+f|Xolis: уровень, где шипы тоже красивые
+[lvl:yxolis en]
+Xolis is more about visuals
+the effects in Xolis are out of this world
+great choice, Xolis
+f|Xolis: we watch and don't breathe
+f|Xolis: a level where even the spikes are pretty
+Xolis, what beauty
+
+[alias:ydeepspace any]
+Deep Space
+[lvl:ydeepspace ru]
+это Deep Space, очень атмосферный уровень
+отличный выбор, Deep Space
+Deep Space, какая красота
+эффекты в Deep Space просто космос
+Deep Space — это больше про визуал
+f|Deep Space: смотрим и не дышим
+[lvl:ydeepspace en]
+great choice, Deep Space
+the effects in Deep Space are out of this world
+Deep Space, what beauty
+f|Deep Space: a level where even the spikes are pretty
+Deep Space is more about visuals
+f|Deep Space: we watch and don't breathe
+
+[alias:yfluorescent any]
+Fluorescent
+[lvl:yfluorescent ru]
+это Fluorescent, очень атмосферный уровень
+Fluorescent, какая красота
+f|я бы просто смотрел Fluorescent весь день
+Fluorescent — это больше про визуал
+h|Fluorescent, давай, наслаждаемся
+f|Fluorescent: смотрим и не дышим
+[lvl:yfluorescent en]
+the effects in Fluorescent are out of this world
+great choice, Fluorescent
+f|Fluorescent: a level where even the spikes are pretty
+h|Fluorescent looks gorgeous
+it's Fluorescent, a very atmospheric level
+Fluorescent is more about visuals
+
+[alias:yxxix any]
+XXIX
+[lvl:yxxix ru]
+XXIX, какая красота
+f|я бы просто смотрел XXIX весь день
+f|XXIX: уровень, где шипы тоже красивые
+это XXIX, очень атмосферный уровень
+f|XXIX: смотрим и не дышим
+эффекты в XXIX просто космос
+[lvl:yxxix en]
+great choice, XXIX
+h|XXIX looks gorgeous
+h|XXIX, go on, enjoy it
+XXIX is more about visuals
+f|XXIX: we watch and don't breathe
+the effects in XXIX are out of this world
+
+[alias:ywhat any]
+WHAT
+[lvl:ywhat ru]
+h|WHAT, давай, наслаждаемся
+это WHAT, очень атмосферный уровень
+f|WHAT: смотрим и не дышим
+WHAT — это больше про визуал
+f|WHAT: уровень, где шипы тоже красивые
+эффекты в WHAT просто космос
+[lvl:ywhat en]
+f|WHAT: we watch and don't breathe
+h|WHAT, go on, enjoy it
+great choice, WHAT
+f|I could watch WHAT all day
+h|WHAT looks gorgeous
+WHAT is more about visuals
+
+[alias:yterraform any]
+TerraForm
+[lvl:yterraform ru]
+отличный выбор, TerraForm
+эффекты в TerraForm просто космос
+TerraForm — это больше про визуал
+TerraForm, какая красота
+h|TerraForm выглядит шикарно
+f|я бы просто смотрел TerraForm весь день
+[lvl:yterraform en]
+TerraForm, what beauty
+f|TerraForm: a level where even the spikes are pretty
+it's TerraForm, a very atmospheric level
+the effects in TerraForm are out of this world
+f|I could watch TerraForm all day
+f|TerraForm: we watch and don't breathe
+
+[alias:yaerosol any]
+Aerosol
+[lvl:yaerosol ru]
+это Aerosol, очень атмосферный уровень
+Aerosol — это больше про визуал
+h|Aerosol выглядит шикарно
+h|Aerosol, давай, наслаждаемся
+отличный выбор, Aerosol
+эффекты в Aerosol просто космос
+[lvl:yaerosol en]
+the effects in Aerosol are out of this world
+h|Aerosol, go on, enjoy it
+f|Aerosol: we watch and don't breathe
+h|Aerosol looks gorgeous
+it's Aerosol, a very atmospheric level
+f|I could watch Aerosol all day
+
+[alias:yhernameis any]
+Her Name Is
+[lvl:yhernameis ru]
+отличный выбор, Her Name Is
+эффекты в Her Name Is просто космос
+это Her Name Is, очень атмосферный уровень
+f|Her Name Is: уровень, где шипы тоже красивые
+Her Name Is — это больше про визуал
+Her Name Is, какая красота
+[lvl:yhernameis en]
+the effects in Her Name Is are out of this world
+it's Her Name Is, a very atmospheric level
+Her Name Is is more about visuals
+f|Her Name Is: we watch and don't breathe
+great choice, Her Name Is
+Her Name Is, what beauty
+
+[alias:ystyxhelix any]
+Styx Helix
+[lvl:ystyxhelix ru]
+Styx Helix, какая красота
+h|Styx Helix, давай, наслаждаемся
+это Styx Helix, очень атмосферный уровень
+f|Styx Helix: уровень, где шипы тоже красивые
+h|Styx Helix выглядит шикарно
+f|я бы просто смотрел Styx Helix весь день
+[lvl:ystyxhelix en]
+h|Styx Helix, go on, enjoy it
+the effects in Styx Helix are out of this world
+f|I could watch Styx Helix all day
+f|Styx Helix: a level where even the spikes are pretty
+f|Styx Helix: we watch and don't breathe
+great choice, Styx Helix
+
+[alias:ysonanda any]
+Sonanda
+[lvl:ysonanda ru]
+f|Sonanda: уровень, где шипы тоже красивые
+h|Sonanda, давай, наслаждаемся
+Sonanda, какая красота
+h|Sonanda выглядит шикарно
+f|Sonanda: смотрим и не дышим
+отличный выбор, Sonanda
+[lvl:ysonanda en]
+it's Sonanda, a very atmospheric level
+Sonanda, what beauty
+f|Sonanda: a level where even the spikes are pretty
+great choice, Sonanda
+f|I could watch Sonanda all day
+h|Sonanda looks gorgeous
+
+[alias:yarcaneriver any]
+Arcane River
+[lvl:yarcaneriver ru]
+h|Arcane River выглядит шикарно
+эффекты в Arcane River просто космос
+это Arcane River, очень атмосферный уровень
+h|Arcane River, давай, наслаждаемся
+f|Arcane River: уровень, где шипы тоже красивые
+Arcane River, какая красота
+[lvl:yarcaneriver en]
+the effects in Arcane River are out of this world
+h|Arcane River looks gorgeous
+f|I could watch Arcane River all day
+f|Arcane River: a level where even the spikes are pretty
+Arcane River, what beauty
+great choice, Arcane River
+
+[alias:yvolcanicjourney any]
+Volcanic Journey
+[lvl:yvolcanicjourney ru]
+t|Volcanic Journey? ну давай, посмотрим
+Volcanic Journey, помним такое
+о, Volcanic Journey, интересно
+Volcanic Journey, ритм тут хороший
+f|Volcanic Journey: я это видел, там будет весело
+[lvl:yvolcanicjourney en]
+oh, Volcanic Journey, interesting
+f|Volcanic Journey and my palms
+Volcanic Journey, not a bad level
+Volcanic Journey, the rhythm is good here
+f|Volcanic Journey: I've seen this one, it'll be fun
+
+[alias:yazureskies any]
+Azure Skies
+[lvl:yazureskies ru]
+Azure Skies, помним такое
+Azure Skies, неплохой уровень
+f|Azure Skies и мои ладони
+f|Azure Skies: я это видел, там будет весело
+Azure Skies — норм уровень, поехали
+[lvl:yazureskies en]
+Azure Skies, not a bad level
+oh, Azure Skies, interesting
+Azure Skies, the rhythm is good here
+Azure Skies, I remember this one
+t|Azure Skies? sure, let's see
+
+[alias:yelectronicdimension any]
+Electronic Dimension
+[lvl:yelectronicdimension ru]
+о, Electronic Dimension, интересно
+Electronic Dimension — норм уровень, поехали
+f|Electronic Dimension и мои ладони
+t|Electronic Dimension? ну давай, посмотрим
+h|Electronic Dimension, давай, ты справишься
+[lvl:yelectronicdimension en]
+f|Electronic Dimension and my palms
+h|Electronic Dimension, let's go
+Electronic Dimension, the rhythm is good here
+f|Electronic Dimension: I've seen this one, it'll be fun
+Electronic Dimension is a decent level, let's go
+
+[alias:ynucleartheory any]
+Nuclear Theory
+[lvl:ynucleartheory ru]
+о, Nuclear Theory, интересно
+Nuclear Theory, ритм тут хороший
+Nuclear Theory, неплохой уровень
+h|Nuclear Theory, давай, ты справишься
+Nuclear Theory — норм уровень, поехали
+[lvl:ynucleartheory en]
+oh, Nuclear Theory, interesting
+h|Nuclear Theory, let's go
+Nuclear Theory, not a bad level
+Nuclear Theory, I remember this one
+t|Nuclear Theory? sure, let's see
+
+[alias:yorangerun any]
+Orange Run
+[lvl:yorangerun ru]
+о, Orange Run, интересно
+h|Orange Run, погнали
+Orange Run, ритм тут хороший
+h|Orange Run, давай, ты справишься
+Orange Run, неплохой уровень
+[lvl:yorangerun en]
+t|Orange Run? sure, let's see
+Orange Run is a decent level, let's go
+h|Orange Run, go on, you'll do it
+Orange Run, I remember this one
+Orange Run, the rhythm is good here
+
+[alias:ycolourtheworld any]
+Colour the World
+[lvl:ycolourtheworld ru]
+f|Colour the World: я это видел, там будет весело
+Colour the World, ритм тут хороший
+h|Colour the World, давай, ты справишься
+f|Colour the World и мои ладони
+h|Colour the World, погнали
+[lvl:ycolourtheworld en]
+h|Colour the World, let's go
+Colour the World, I remember this one
+f|Colour the World: I've seen this one, it'll be fun
+h|Colour the World, go on, you'll do it
+Colour the World, the rhythm is good here
+
+[alias:ygobeyond any]
+Go Beyond
+[lvl:ygobeyond ru]
+Go Beyond — норм уровень, поехали
+f|Go Beyond: я это видел, там будет весело
+f|Go Beyond и мои ладони
+h|Go Beyond, погнали
+о, Go Beyond, интересно
+[lvl:ygobeyond en]
+f|Go Beyond: I've seen this one, it'll be fun
+f|Go Beyond and my palms
+Go Beyond, I remember this one
+Go Beyond is a decent level, let's go
+h|Go Beyond, go on, you'll do it
+
+[alias:ysourcream any]
+SourCream
+[lvl:ysourcream ru]
+f|SourCream: я это видел, там будет весело
+h|SourCream, давай, ты справишься
+SourCream, ритм тут хороший
+SourCream, помним такое
+h|SourCream, погнали
+[lvl:ysourcream en]
+SourCream, not a bad level
+oh, SourCream, interesting
+SourCream is a decent level, let's go
+f|SourCream and my palms
+SourCream, the rhythm is good here
+
+[alias:ythemagmacaverns any]
+The Magma Caverns
+[lvl:ythemagmacaverns ru]
+о, The Magma Caverns, интересно
+h|The Magma Caverns, погнали
+The Magma Caverns, ритм тут хороший
+h|The Magma Caverns, давай, ты справишься
+The Magma Caverns, помним такое
+[lvl:ythemagmacaverns en]
+f|The Magma Caverns and my palms
+The Magma Caverns, I remember this one
+h|The Magma Caverns, let's go
+t|The Magma Caverns? sure, let's see
+h|The Magma Caverns, go on, you'll do it
+
+[alias:yapocalypticruins any]
+Apocalyptic Ruins
+[lvl:yapocalypticruins ru]
+Apocalyptic Ruins, помним такое
+h|Apocalyptic Ruins, погнали
+t|Apocalyptic Ruins? ну давай, посмотрим
+Apocalyptic Ruins, неплохой уровень
+f|Apocalyptic Ruins и мои ладони
+[lvl:yapocalypticruins en]
+Apocalyptic Ruins is a decent level, let's go
+Apocalyptic Ruins, not a bad level
+Apocalyptic Ruins, I remember this one
+h|Apocalyptic Ruins, let's go
+h|Apocalyptic Ruins, go on, you'll do it
+
+[alias:ysadmachine any]
+Sad Machine
+[lvl:ysadmachine ru]
+Sad Machine — норм уровень, поехали
+Sad Machine, неплохой уровень
+h|Sad Machine, давай, ты справишься
+f|Sad Machine: я это видел, там будет весело
+f|Sad Machine и мои ладони
+[lvl:ysadmachine en]
+f|Sad Machine: I've seen this one, it'll be fun
+Sad Machine, not a bad level
+Sad Machine is a decent level, let's go
+oh, Sad Machine, interesting
+f|Sad Machine and my palms
+
+[alias:yboombayah any]
+Boombayah
+[lvl:yboombayah ru]
+Boombayah, неплохой уровень
+о, Boombayah, интересно
+h|Boombayah, погнали
+Boombayah, помним такое
+t|Boombayah? ну давай, посмотрим
+[lvl:yboombayah en]
+Boombayah, the rhythm is good here
+t|Boombayah? sure, let's see
+oh, Boombayah, interesting
+Boombayah, I remember this one
+h|Boombayah, let's go
+
+[alias:ybonobono any]
+BonoBono
+[lvl:ybonobono ru]
+f|BonoBono: я это видел, там будет весело
+h|BonoBono, погнали
+BonoBono — норм уровень, поехали
+о, BonoBono, интересно
+t|BonoBono? ну давай, посмотрим
+[lvl:ybonobono en]
+BonoBono, not a bad level
+h|BonoBono, let's go
+BonoBono, I remember this one
+oh, BonoBono, interesting
+f|BonoBono and my palms
+
+[alias:yglitchygremlin any]
+Glitchy Gremlin
+[lvl:yglitchygremlin ru]
+Glitchy Gremlin — норм уровень, поехали
+t|Glitchy Gremlin? ну давай, посмотрим
+h|Glitchy Gremlin, давай, ты справишься
+f|Glitchy Gremlin: я это видел, там будет весело
+Glitchy Gremlin, ритм тут хороший
+[lvl:yglitchygremlin en]
+f|Glitchy Gremlin: I've seen this one, it'll be fun
+oh, Glitchy Gremlin, interesting
+f|Glitchy Gremlin and my palms
+t|Glitchy Gremlin? sure, let's see
+Glitchy Gremlin, I remember this one
+
+[alias:ygawnewiththestars any]
+Gawne with the stars
+[lvl:ygawnewiththestars ru]
+h|Gawne with the stars, давай, ты справишься
+h|Gawne with the stars, погнали
+Gawne with the stars, ритм тут хороший
+о, Gawne with the stars, интересно
+t|Gawne with the stars? ну давай, посмотрим
+[lvl:ygawnewiththestars en]
+Gawne with the stars, not a bad level
+f|Gawne with the stars and my palms
+t|Gawne with the stars? sure, let's see
+f|Gawne with the stars: I've seen this one, it'll be fun
+h|Gawne with the stars, go on, you'll do it
+
+[alias:ygrasmatta any]
+grasmatta
+[lvl:ygrasmatta ru]
+f|grasmatta: я это видел, там будет весело
+о, grasmatta, интересно
+grasmatta, ритм тут хороший
+h|grasmatta, погнали
+f|grasmatta и мои ладони
+[lvl:ygrasmatta en]
+f|grasmatta and my palms
+oh, grasmatta, interesting
+grasmatta is a decent level, let's go
+h|grasmatta, let's go
+h|grasmatta, go on, you'll do it
+
+[alias:ysaturnv any]
+Saturn V
+[lvl:ysaturnv ru]
+t|Saturn V? да ну, это же не жёсткий
+f|Saturn V и немного страданий
+Saturn V, это уже демон, держись
+f|Saturn V: лёгкий демон, но мои нервы не согласны
+Saturn V, поехали, я верю
+[lvl:ysaturnv en]
+Saturn V, it's a demon, hang on
+Saturn V sounds scary but looks fine
+f|Saturn V: an easy demon, but my nerves disagree
+t|Saturn V? come on, it's not a hard one
+Saturn V, let's go, I believe
+
+[alias:ymilkpartyredux any]
+Milk Party Redux
+[lvl:ymilkpartyredux ru]
+t|Milk Party Redux? да ну, это же не жёсткий
+Milk Party Redux звучит страшно, но выглядит нормально
+Milk Party Redux, это уже демон, держись
+h|Milk Party Redux, ну давай, ты сможешь
+f|Milk Party Redux и немного страданий
+[lvl:ymilkpartyredux en]
+Milk Party Redux, let's go, I believe
+Milk Party Redux, a good demon for a warm-up
+Milk Party Redux, it's a demon, hang on
+h|Milk Party Redux, go on, you can
+f|Milk Party Redux: an easy demon, but my nerves disagree
+
+[alias:yendorphinrush any]
+Endorphin Rush
+[lvl:yendorphinrush ru]
+f|Endorphin Rush: лёгкий демон, но мои нервы не согласны
+Endorphin Rush звучит страшно, но выглядит нормально
+h|Endorphin Rush, ну давай, ты сможешь
+t|Endorphin Rush? да ну, это же не жёсткий
+Endorphin Rush, поехали, я верю
+[lvl:yendorphinrush en]
+Endorphin Rush, a good demon for a warm-up
+t|Endorphin Rush? come on, it's not a hard one
+f|Endorphin Rush and a bit of suffering
+Endorphin Rush, it's a demon, hang on
+h|Endorphin Rush, go on, you can
+
+[alias:ybadland any]
+Badland
+[lvl:ybadland ru]
+Badland, хороший демон для разминки
+t|Badland? да ну, это же не жёсткий
+Badland, поехали, я верю
+f|Badland: лёгкий демон, но мои нервы не согласны
+h|Badland, ну давай, ты сможешь
+[lvl:ybadland en]
+t|Badland? come on, it's not a hard one
+f|Badland: an easy demon, but my nerves disagree
+f|Badland and a bit of suffering
+Badland sounds scary but looks fine
+h|Badland, go on, you can
+
+[alias:ydeserttemple any]
+Desert Temple
+[lvl:ydeserttemple ru]
+t|Desert Temple? да ну, это же не жёсткий
+Desert Temple, поехали, я верю
+h|Desert Temple, ну давай, ты сможешь
+Desert Temple, хороший демон для разминки
+f|Desert Temple: лёгкий демон, но мои нервы не согласны
+[lvl:ydeserttemple en]
+Desert Temple, a good demon for a warm-up
+h|Desert Temple, go on, you can
+Desert Temple sounds scary but looks fine
+t|Desert Temple? come on, it's not a hard one
+Desert Temple, it's a demon, hang on
+
+[alias:yforesttemple any]
+Forest Temple
+[lvl:yforesttemple ru]
+Forest Temple, это уже демон, держись
+t|Forest Temple? да ну, это же не жёсткий
+Forest Temple звучит страшно, но выглядит нормально
+Forest Temple, хороший демон для разминки
+Forest Temple, поехали, я верю
+[lvl:yforesttemple en]
+Forest Temple, let's go, I believe
+t|Forest Temple? come on, it's not a hard one
+Forest Temple, a good demon for a warm-up
+Forest Temple, it's a demon, hang on
+Forest Temple sounds scary but looks fine
+
+# ---- demonlist top 150 + GD Today list (generated)
+[alias:zgaggatrondra any]
+Gaggatrondra
+[lvl:zgaggatrondra ru]
+t|Gaggatrondra это не для слабых нервов
+помним Gaggatrondra, уважаем Gaggatrondra
+Gaggatrondra это не уровень, а испытание
+h|Gaggatrondra, ГОТОВЫ?
+s|блин, Gaggatrondra, ну и жесть
+f|Gaggatrondra: давай не будем умирать на первой секунде
+[lvl:zgaggatrondra en]
+Gaggatrondra looks scary
+s|damn, Gaggatrondra, what a mess
+h|LEGENDARY Gaggatrondra, LET'S GO
+t|Gaggatrondra isn't for weak nerves
+has anyone even beaten Gaggatrondra?
+f|Gaggatrondra is like an exam, only more painful
+
+[alias:ztheplunge any]
+The Plunge
+[lvl:ztheplunge ru]
+The Plunge!!! это же легенда демонлиста
+f|после The Plunge любой уровень покажется лёгким
+спокойно, это просто The Plunge
+помним The Plunge, уважаем The Plunge
+h|The Plunge, давай, ты можешь
+s|блин, The Plunge, ну и жесть
+[lvl:ztheplunge en]
+has anyone even beaten The Plunge?
+f|after The Plunge every level will feel easy
+The Plunge, a top demon
+we remember The Plunge, we respect The Plunge
+h|LEGENDARY The Plunge, LET'S GO
+h|The Plunge, READY?
+
+[alias:zbpatampaka any]
+BPATA MPAKA
+[lvl:zbpatampaka ru]
+BPATA MPAKA? удачи, она понадобится
+BPATA MPAKA, топовый демон
+BPATA MPAKA, вот это уровень
+s|блин, BPATA MPAKA, ну и жесть
+f|BPATA MPAKA: быстрее не получится, но мы верим
+f|BPATA MPAKA: давай не будем умирать на первой секунде
+[lvl:zbpatampaka en]
+calm down, it's just BPATA MPAKA
+BPATA MPAKA!!! a true demonlist legend
+it's BPATA MPAKA, hang on
+h|BPATA MPAKA, come on, you can do it
+f|BPATA MPAKA: can't be faster, but we believe
+f|BPATA MPAKA is like an exam, only more painful
+
+[alias:zcriticalheat any]
+Critical Heat
+[lvl:zcriticalheat ru]
+Critical Heat!!! это же легенда демонлиста
+Critical Heat? удачи, она понадобится
+t|Critical Heat это не для слабых нервов
+Critical Heat, вот это уровень
+f|Critical Heat это как экзамен, только больнее
+кто-нибудь вообще проходил Critical Heat?
+[lvl:zcriticalheat en]
+it's Critical Heat, hang on
+t|Critical Heat isn't for weak nerves
+Critical Heat, a top demon
+s|damn, Critical Heat, what a mess
+has anyone even beaten Critical Heat?
+f|Critical Heat: let's not die at the first second
+
+[alias:zta1lsd0ll any]
+ta1LSD0ll
+[lvl:zta1lsd0ll ru]
+ta1LSD0ll выглядит страшно
+f|после ta1LSD0ll любой уровень покажется лёгким
+h|ta1LSD0ll, давай, ты можешь
+f|ta1LSD0ll: быстрее не получится, но мы верим
+s|блин, ta1LSD0ll, ну и жесть
+f|ta1LSD0ll и мои нервы давние враги
+[lvl:zta1lsd0ll en]
+f|ta1LSD0ll is like an exam, only more painful
+ta1LSD0ll looks scary
+ta1LSD0ll, what a level
+it's ta1LSD0ll, hang on
+we remember ta1LSD0ll, we respect ta1LSD0ll
+h|LEGENDARY ta1LSD0ll, LET'S GO
+
+[alias:zskyshredder any]
+Sky Shredder
+[lvl:zskyshredder ru]
+спокойно, это просто Sky Shredder
+Sky Shredder? удачи, она понадобится
+h|ЛЕГЕНДАРНЫЙ Sky Shredder, ПОЕХАЛИ
+f|Sky Shredder это как экзамен, только больнее
+Sky Shredder, вот это уровень
+кто-нибудь вообще проходил Sky Shredder?
+[lvl:zskyshredder en]
+f|Sky Shredder is like an exam, only more painful
+f|Sky Shredder and my nerves are old enemies
+Sky Shredder!!! a true demonlist legend
+h|Sky Shredder, come on, you can do it
+t|Sky Shredder isn't for weak nerves
+calm down, it's just Sky Shredder
+
+[alias:zcalculatorcore any]
+Calculator Core
+[lvl:zcalculatorcore ru]
+s|блин, Calculator Core, ну и жесть
+Calculator Core!!! это же легенда демонлиста
+f|после Calculator Core любой уровень покажется лёгким
+h|Calculator Core, давай, ты можешь
+кто-нибудь вообще проходил Calculator Core?
+h|Calculator Core, ГОТОВЫ?
+[lvl:zcalculatorcore en]
+f|after Calculator Core every level will feel easy
+Calculator Core, what a level
+f|Calculator Core: let's not die at the first second
+f|Calculator Core: can't be faster, but we believe
+t|Calculator Core isn't for weak nerves
+Calculator Core isn't a level, it's a trial
+
+[alias:zguidelessgoobering any]
+Guideless Goobering
+[lvl:zguidelessgoobering ru]
+t|Guideless Goobering это не для слабых нервов
+спокойно, это просто Guideless Goobering
+Guideless Goobering, вот это уровень
+Guideless Goobering это не уровень, а испытание
+h|Guideless Goobering, ГОТОВЫ?
+f|Guideless Goobering: быстрее не получится, но мы верим
+[lvl:zguidelessgoobering en]
+f|Guideless Goobering: can't be faster, but we believe
+t|Guideless Goobering isn't for weak nerves
+h|Guideless Goobering, come on, you can do it
+Guideless Goobering isn't a level, it's a trial
+we remember Guideless Goobering, we respect Guideless Goobering
+h|LEGENDARY Guideless Goobering, LET'S GO
+
+[alias:zakashicrecords any]
+Akashic Records
+[lvl:zakashicrecords ru]
+t|Akashic Records это не для слабых нервов
+Akashic Records, топовый демон
+h|ЛЕГЕНДАРНЫЙ Akashic Records, ПОЕХАЛИ
+кто-нибудь вообще проходил Akashic Records?
+помним Akashic Records, уважаем Akashic Records
+Akashic Records? удачи, она понадобится
+[lvl:zakashicrecords en]
+t|Akashic Records isn't for weak nerves
+Akashic Records isn't a level, it's a trial
+Akashic Records!!! a true demonlist legend
+calm down, it's just Akashic Records
+s|damn, Akashic Records, what a mess
+f|Akashic Records and my nerves are old enemies
+
+[alias:zcorrodere any]
+CORRODERE
+[lvl:zcorrodere ru]
+f|CORRODERE это как экзамен, только больнее
+кто-нибудь вообще проходил CORRODERE?
+CORRODERE это не уровень, а испытание
+t|CORRODERE это не для слабых нервов
+h|CORRODERE, давай, ты можешь
+f|CORRODERE: давай не будем умирать на первой секунде
+[lvl:zcorrodere en]
+we remember CORRODERE, we respect CORRODERE
+s|damn, CORRODERE, what a mess
+CORRODERE, a top demon
+h|CORRODERE, READY?
+f|CORRODERE: let's not die at the first second
+f|after CORRODERE every level will feel easy
+
+[alias:zlaunchpadlabyrinth any]
+Launchpad Labyrinth
+[lvl:zlaunchpadlabyrinth ru]
+f|Launchpad Labyrinth и мои нервы давние враги
+h|Launchpad Labyrinth, ГОТОВЫ?
+Launchpad Labyrinth, топовый демон
+помним Launchpad Labyrinth, уважаем Launchpad Labyrinth
+кто-нибудь вообще проходил Launchpad Labyrinth?
+h|Launchpad Labyrinth, давай, ты можешь
+[lvl:zlaunchpadlabyrinth en]
+f|Launchpad Labyrinth is like an exam, only more painful
+h|Launchpad Labyrinth, come on, you can do it
+Launchpad Labyrinth, what a level
+it's Launchpad Labyrinth, hang on
+h|LEGENDARY Launchpad Labyrinth, LET'S GO
+calm down, it's just Launchpad Labyrinth
+
+[alias:zlucidnightmares any]
+Lucid Nightmares
+[lvl:zlucidnightmares ru]
+s|блин, Lucid Nightmares, ну и жесть
+Lucid Nightmares, топовый демон
+f|Lucid Nightmares и мои нервы давние враги
+это Lucid Nightmares, ну держись
+f|после Lucid Nightmares любой уровень покажется лёгким
+Lucid Nightmares!!! это же легенда демонлиста
+[lvl:zlucidnightmares en]
+Lucid Nightmares looks scary
+calm down, it's just Lucid Nightmares
+it's Lucid Nightmares, hang on
+Lucid Nightmares isn't a level, it's a trial
+we remember Lucid Nightmares, we respect Lucid Nightmares
+has anyone even beaten Lucid Nightmares?
+
+[alias:zshardscapes any]
+Shardscapes
+[lvl:zshardscapes ru]
+Shardscapes это не уровень, а испытание
+s|блин, Shardscapes, ну и жесть
+h|Shardscapes, ГОТОВЫ?
+это Shardscapes, ну держись
+f|Shardscapes и мои нервы давние враги
+h|Shardscapes, давай, ты можешь
+[lvl:zshardscapes en]
+Shardscapes!!! a true demonlist legend
+f|Shardscapes is like an exam, only more painful
+it's Shardscapes, hang on
+f|after Shardscapes every level will feel easy
+f|Shardscapes and my nerves are old enemies
+h|Shardscapes, READY?
+
+[alias:zsidesofmymind any]
+Sides Of My Mind
+[lvl:zsidesofmymind ru]
+Sides Of My Mind, вот это уровень
+кто-нибудь вообще проходил Sides Of My Mind?
+помним Sides Of My Mind, уважаем Sides Of My Mind
+f|Sides Of My Mind и мои нервы давние враги
+f|Sides Of My Mind это как экзамен, только больнее
+s|блин, Sides Of My Mind, ну и жесть
+[lvl:zsidesofmymind en]
+it's Sides Of My Mind, hang on
+f|after Sides Of My Mind every level will feel easy
+Sides Of My Mind isn't a level, it's a trial
+f|Sides Of My Mind: can't be faster, but we believe
+f|Sides Of My Mind is like an exam, only more painful
+Sides Of My Mind, a top demon
+
+[alias:zomegainterface any]
+Omega Interface
+[lvl:zomegainterface ru]
+t|Omega Interface это не для слабых нервов
+Omega Interface!!! это же легенда демонлиста
+Omega Interface? удачи, она понадобится
+это Omega Interface, ну держись
+h|Omega Interface, давай, ты можешь
+помним Omega Interface, уважаем Omega Interface
+[lvl:zomegainterface en]
+f|Omega Interface: can't be faster, but we believe
+h|Omega Interface, READY?
+it's Omega Interface, hang on
+Omega Interface isn't a level, it's a trial
+Omega Interface, what a level
+Omega Interface looks scary
+
+[alias:zaxiomasterism any]
+Axiom Asterism
+[lvl:zaxiomasterism ru]
+s|блин, Axiom Asterism, ну и жесть
+кто-нибудь вообще проходил Axiom Asterism?
+t|Axiom Asterism это не для слабых нервов
+f|Axiom Asterism: давай не будем умирать на первой секунде
+h|ЛЕГЕНДАРНЫЙ Axiom Asterism, ПОЕХАЛИ
+помним Axiom Asterism, уважаем Axiom Asterism
+[lvl:zaxiomasterism en]
+f|Axiom Asterism is like an exam, only more painful
+Axiom Asterism looks scary
+f|Axiom Asterism: let's not die at the first second
+Axiom Asterism, a top demon
+h|LEGENDARY Axiom Asterism, LET'S GO
+f|after Axiom Asterism every level will feel easy
+
+[alias:zmewhenmachinegang any]
+me when machine gang
+[lvl:zmewhenmachinegang ru]
+me when machine gang!!! это же легенда демонлиста
+f|me when machine gang это как экзамен, только больнее
+me when machine gang? удачи, она понадобится
+h|me when machine gang, давай, ты можешь
+me when machine gang это не уровень, а испытание
+s|блин, me when machine gang, ну и жесть
+[lvl:zmewhenmachinegang en]
+me when machine gang isn't a level, it's a trial
+t|me when machine gang isn't for weak nerves
+has anyone even beaten me when machine gang?
+f|me when machine gang and my nerves are old enemies
+me when machine gang, what a level
+calm down, it's just me when machine gang
+
+[alias:zsandsailor any]
+SAND SAILOR
+[lvl:zsandsailor ru]
+SAND SAILOR, топовый демон
+кто-нибудь вообще проходил SAND SAILOR?
+f|SAND SAILOR это как экзамен, только больнее
+это SAND SAILOR, ну держись
+h|SAND SAILOR, ГОТОВЫ?
+спокойно, это просто SAND SAILOR
+[lvl:zsandsailor en]
+h|SAND SAILOR, READY?
+h|LEGENDARY SAND SAILOR, LET'S GO
+f|SAND SAILOR: let's not die at the first second
+s|damn, SAND SAILOR, what a mess
+f|SAND SAILOR: can't be faster, but we believe
+f|SAND SAILOR and my nerves are old enemies
+
+[alias:zfarbiditheory any]
+FARBIDI THEORY
+[lvl:zfarbiditheory ru]
+f|после FARBIDI THEORY любой уровень покажется лёгким
+FARBIDI THEORY, топовый демон
+h|ЛЕГЕНДАРНЫЙ FARBIDI THEORY, ПОЕХАЛИ
+FARBIDI THEORY, вот это уровень
+h|FARBIDI THEORY, ГОТОВЫ?
+это FARBIDI THEORY, ну держись
+[lvl:zfarbiditheory en]
+f|after FARBIDI THEORY every level will feel easy
+h|LEGENDARY FARBIDI THEORY, LET'S GO
+f|FARBIDI THEORY: let's not die at the first second
+FARBIDI THEORY looks scary
+h|FARBIDI THEORY, come on, you can do it
+h|FARBIDI THEORY, READY?
+
+[alias:zdescentintoexile any]
+Descent Into Exile
+[lvl:zdescentintoexile ru]
+Descent Into Exile, вот это уровень
+Descent Into Exile выглядит страшно
+спокойно, это просто Descent Into Exile
+h|Descent Into Exile, давай, ты можешь
+f|после Descent Into Exile любой уровень покажется лёгким
+s|блин, Descent Into Exile, ну и жесть
+[lvl:zdescentintoexile en]
+we remember Descent Into Exile, we respect Descent Into Exile
+f|Descent Into Exile: can't be faster, but we believe
+h|Descent Into Exile, come on, you can do it
+f|Descent Into Exile: let's not die at the first second
+Descent Into Exile? good luck, you'll need it
+f|Descent Into Exile and my nerves are old enemies
+
+[alias:ztherupture any]
+The Rupture
+[lvl:ztherupture ru]
+f|после The Rupture любой уровень покажется лёгким
+The Rupture!!! это же легенда демонлиста
+The Rupture? удачи, она понадобится
+s|блин, The Rupture, ну и жесть
+f|The Rupture это как экзамен, только больнее
+f|The Rupture: давай не будем умирать на первой секунде
+[lvl:ztherupture en]
+f|The Rupture is like an exam, only more painful
+h|The Rupture, come on, you can do it
+has anyone even beaten The Rupture?
+The Rupture!!! a true demonlist legend
+The Rupture, a top demon
+The Rupture, what a level
+
+[alias:zscrubbabingoforce any]
+Scrubbabingo force
+[lvl:zscrubbabingoforce ru]
+помним Scrubbabingo force, уважаем Scrubbabingo force
+Scrubbabingo force, топовый демон
+кто-нибудь вообще проходил Scrubbabingo force?
+f|Scrubbabingo force и мои нервы давние враги
+f|Scrubbabingo force это как экзамен, только больнее
+спокойно, это просто Scrubbabingo force
+[lvl:zscrubbabingoforce en]
+we remember Scrubbabingo force, we respect Scrubbabingo force
+Scrubbabingo force? good luck, you'll need it
+has anyone even beaten Scrubbabingo force?
+f|Scrubbabingo force is like an exam, only more painful
+h|LEGENDARY Scrubbabingo force, LET'S GO
+t|Scrubbabingo force isn't for weak nerves
+
+[alias:zjupitermyfavourite any]
+Jupiter My Favourite
+[lvl:zjupitermyfavourite ru]
+s|блин, Jupiter My Favourite, ну и жесть
+кто-нибудь вообще проходил Jupiter My Favourite?
+h|Jupiter My Favourite, давай, ты можешь
+Jupiter My Favourite, топовый демон
+f|после Jupiter My Favourite любой уровень покажется лёгким
+f|Jupiter My Favourite: давай не будем умирать на первой секунде
+[lvl:zjupitermyfavourite en]
+s|damn, Jupiter My Favourite, what a mess
+calm down, it's just Jupiter My Favourite
+Jupiter My Favourite looks scary
+Jupiter My Favourite? good luck, you'll need it
+f|Jupiter My Favourite and my nerves are old enemies
+f|Jupiter My Favourite: can't be faster, but we believe
+
+[alias:ztheartoftheblade any]
+The Art of the Blade
+[lvl:ztheartoftheblade ru]
+s|блин, The Art of the Blade, ну и жесть
+f|после The Art of the Blade любой уровень покажется лёгким
+f|The Art of the Blade это как экзамен, только больнее
+h|The Art of the Blade, ГОТОВЫ?
+f|The Art of the Blade: давай не будем умирать на первой секунде
+помним The Art of the Blade, уважаем The Art of the Blade
+[lvl:ztheartoftheblade en]
+h|LEGENDARY The Art of the Blade, LET'S GO
+The Art of the Blade!!! a true demonlist legend
+t|The Art of the Blade isn't for weak nerves
+The Art of the Blade, what a level
+The Art of the Blade looks scary
+it's The Art of the Blade, hang on
+
+[alias:zsilentclub any]
+Silent Club
+[lvl:zsilentclub ru]
+f|Silent Club это как экзамен, только больнее
+это Silent Club, ну держись
+h|Silent Club, давай, ты можешь
+t|Silent Club это не для слабых нервов
+f|Silent Club: давай не будем умирать на первой секунде
+f|Silent Club и мои нервы давние враги
+[lvl:zsilentclub en]
+h|Silent Club, READY?
+f|Silent Club is like an exam, only more painful
+Silent Club? good luck, you'll need it
+f|Silent Club: can't be faster, but we believe
+t|Silent Club isn't for weak nerves
+calm down, it's just Silent Club
+
+[alias:zld50 any]
+LD50
+[lvl:zld50 ru]
+помним LD50, уважаем LD50
+LD50 выглядит страшно
+LD50, вот это уровень
+спокойно, это просто LD50
+LD50 это не уровень, а испытание
+это LD50, ну держись
+[lvl:zld50 en]
+h|LD50, come on, you can do it
+LD50!!! a true demonlist legend
+LD50, what a level
+h|LEGENDARY LD50, LET'S GO
+f|LD50 and my nerves are old enemies
+we remember LD50, we respect LD50
+
+[alias:znabilletgo any]
+Nabil Let Go
+[lvl:znabilletgo ru]
+это Nabil Let Go, ну держись
+h|ЛЕГЕНДАРНЫЙ Nabil Let Go, ПОЕХАЛИ
+Nabil Let Go выглядит страшно
+кто-нибудь вообще проходил Nabil Let Go?
+f|Nabil Let Go и мои нервы давние враги
+спокойно, это просто Nabil Let Go
+[lvl:znabilletgo en]
+f|Nabil Let Go is like an exam, only more painful
+t|Nabil Let Go isn't for weak nerves
+f|after Nabil Let Go every level will feel easy
+Nabil Let Go? good luck, you'll need it
+f|Nabil Let Go: let's not die at the first second
+Nabil Let Go looks scary
+
+[alias:zprotonlauncher any]
+PROTON LAUNCHER
+[lvl:zprotonlauncher ru]
+PROTON LAUNCHER? удачи, она понадобится
+f|PROTON LAUNCHER и мои нервы давние враги
+t|PROTON LAUNCHER это не для слабых нервов
+f|PROTON LAUNCHER это как экзамен, только больнее
+PROTON LAUNCHER это не уровень, а испытание
+PROTON LAUNCHER, топовый демон
+[lvl:zprotonlauncher en]
+PROTON LAUNCHER looks scary
+f|after PROTON LAUNCHER every level will feel easy
+PROTON LAUNCHER, a top demon
+calm down, it's just PROTON LAUNCHER
+h|LEGENDARY PROTON LAUNCHER, LET'S GO
+PROTON LAUNCHER!!! a true demonlist legend
+
+[alias:zjessepinkman any]
+Jesse Pinkman
+[lvl:zjessepinkman ru]
+h|Jesse Pinkman, давай, ты можешь
+h|ЛЕГЕНДАРНЫЙ Jesse Pinkman, ПОЕХАЛИ
+Jesse Pinkman, топовый демон
+f|Jesse Pinkman это как экзамен, только больнее
+Jesse Pinkman? удачи, она понадобится
+спокойно, это просто Jesse Pinkman
+[lvl:zjessepinkman en]
+Jesse Pinkman? good luck, you'll need it
+has anyone even beaten Jesse Pinkman?
+Jesse Pinkman!!! a true demonlist legend
+it's Jesse Pinkman, hang on
+f|Jesse Pinkman: can't be faster, but we believe
+h|LEGENDARY Jesse Pinkman, LET'S GO
+
+[alias:zsaulgoodman any]
+Saul Goodman
+[lvl:zsaulgoodman ru]
+Saul Goodman выглядит страшно
+Saul Goodman? удачи, она понадобится
+спокойно, это просто Saul Goodman
+Saul Goodman!!! это же легенда демонлиста
+f|Saul Goodman: давай не будем умирать на первой секунде
+h|Saul Goodman, давай, ты можешь
+[lvl:zsaulgoodman en]
+it's Saul Goodman, hang on
+Saul Goodman isn't a level, it's a trial
+we remember Saul Goodman, we respect Saul Goodman
+h|LEGENDARY Saul Goodman, LET'S GO
+Saul Goodman, a top demon
+f|after Saul Goodman every level will feel easy
+
+[alias:zwalterwhite any]
+Walter White
+[lvl:zwalterwhite ru]
+Walter White выглядит страшно
+помним Walter White, уважаем Walter White
+f|Walter White это как экзамен, только больнее
+кто-нибудь вообще проходил Walter White?
+h|ЛЕГЕНДАРНЫЙ Walter White, ПОЕХАЛИ
+h|Walter White, ГОТОВЫ?
+[lvl:zwalterwhite en]
+Walter White isn't a level, it's a trial
+Walter White? good luck, you'll need it
+Walter White!!! a true demonlist legend
+h|Walter White, come on, you can do it
+h|LEGENDARY Walter White, LET'S GO
+Walter White looks scary
+
+[alias:zykds1479ymdppr any]
+Ykds1479ymdppr
+[lvl:zykds1479ymdppr ru]
+Ykds1479ymdppr выглядит страшно
+это Ykds1479ymdppr, ну держись
+Ykds1479ymdppr, топовый демон
+s|блин, Ykds1479ymdppr, ну и жесть
+h|ЛЕГЕНДАРНЫЙ Ykds1479ymdppr, ПОЕХАЛИ
+кто-нибудь вообще проходил Ykds1479ymdppr?
+[lvl:zykds1479ymdppr en]
+Ykds1479ymdppr, what a level
+it's Ykds1479ymdppr, hang on
+f|Ykds1479ymdppr and my nerves are old enemies
+Ykds1479ymdppr isn't a level, it's a trial
+calm down, it's just Ykds1479ymdppr
+h|LEGENDARY Ykds1479ymdppr, LET'S GO
+
+[alias:zatomiccannonmkii any]
+Atomic Cannon Mk II
+[lvl:zatomiccannonmkii ru]
+h|Atomic Cannon Mk II, ГОТОВЫ?
+Atomic Cannon Mk II!!! это же легенда демонлиста
+h|Atomic Cannon Mk II, давай, ты можешь
+f|Atomic Cannon Mk II: давай не будем умирать на первой секунде
+t|Atomic Cannon Mk II это не для слабых нервов
+f|Atomic Cannon Mk II и мои нервы давние враги
+[lvl:zatomiccannonmkii en]
+f|Atomic Cannon Mk II: can't be faster, but we believe
+Atomic Cannon Mk II looks scary
+calm down, it's just Atomic Cannon Mk II
+f|Atomic Cannon Mk II and my nerves are old enemies
+f|Atomic Cannon Mk II: let's not die at the first second
+Atomic Cannon Mk II!!! a true demonlist legend
+
+[alias:zsaryneverclear any]
+SARY NEVER CLEAR
+[lvl:zsaryneverclear ru]
+t|SARY NEVER CLEAR это не для слабых нервов
+SARY NEVER CLEAR, топовый демон
+s|блин, SARY NEVER CLEAR, ну и жесть
+f|SARY NEVER CLEAR и мои нервы давние враги
+f|SARY NEVER CLEAR это как экзамен, только больнее
+h|SARY NEVER CLEAR, давай, ты можешь
+[lvl:zsaryneverclear en]
+SARY NEVER CLEAR, a top demon
+f|SARY NEVER CLEAR: can't be faster, but we believe
+has anyone even beaten SARY NEVER CLEAR?
+calm down, it's just SARY NEVER CLEAR
+f|SARY NEVER CLEAR and my nerves are old enemies
+SARY NEVER CLEAR looks scary
+
+[alias:zhardmachine any]
+Hard Machine
+[lvl:zhardmachine ru]
+Hard Machine выглядит страшно
+f|после Hard Machine любой уровень покажется лёгким
+h|ЛЕГЕНДАРНЫЙ Hard Machine, ПОЕХАЛИ
+помним Hard Machine, уважаем Hard Machine
+h|Hard Machine, давай, ты можешь
+t|Hard Machine это не для слабых нервов
+[lvl:zhardmachine en]
+has anyone even beaten Hard Machine?
+Hard Machine looks scary
+h|LEGENDARY Hard Machine, LET'S GO
+Hard Machine, a top demon
+calm down, it's just Hard Machine
+h|Hard Machine, READY?
+
+[alias:zeyesinthewater any]
+Eyes in the Water
+[lvl:zeyesinthewater ru]
+f|Eyes in the Water: давай не будем умирать на первой секунде
+t|Eyes in the Water это не для слабых нервов
+Eyes in the Water!!! это же легенда демонлиста
+спокойно, это просто Eyes in the Water
+s|блин, Eyes in the Water, ну и жесть
+кто-нибудь вообще проходил Eyes in the Water?
+[lvl:zeyesinthewater en]
+t|Eyes in the Water isn't for weak nerves
+Eyes in the Water? good luck, you'll need it
+Eyes in the Water!!! a true demonlist legend
+f|Eyes in the Water and my nerves are old enemies
+Eyes in the Water, a top demon
+f|Eyes in the Water: can't be faster, but we believe
+
+[alias:znaturaldisaster any]
+Natural Disaster
+[lvl:znaturaldisaster ru]
+f|после Natural Disaster любой уровень покажется лёгким
+f|Natural Disaster: давай не будем умирать на первой секунде
+f|Natural Disaster: быстрее не получится, но мы верим
+h|Natural Disaster, ГОТОВЫ?
+f|Natural Disaster это как экзамен, только больнее
+Natural Disaster это не уровень, а испытание
+[lvl:znaturaldisaster en]
+Natural Disaster? good luck, you'll need it
+calm down, it's just Natural Disaster
+Natural Disaster!!! a true demonlist legend
+Natural Disaster isn't a level, it's a trial
+t|Natural Disaster isn't for weak nerves
+h|Natural Disaster, READY?
+
+[alias:zcollapse any]
+Collapse
+[lvl:zcollapse ru]
+f|Collapse и мои нервы давние враги
+Collapse!!! это же легенда демонлиста
+f|Collapse это как экзамен, только больнее
+t|Collapse это не для слабых нервов
+h|ЛЕГЕНДАРНЫЙ Collapse, ПОЕХАЛИ
+Collapse? удачи, она понадобится
+[lvl:zcollapse en]
+f|Collapse: let's not die at the first second
+h|LEGENDARY Collapse, LET'S GO
+we remember Collapse, we respect Collapse
+Collapse looks scary
+has anyone even beaten Collapse?
+f|Collapse and my nerves are old enemies
+
+[alias:zdeathmoon any]
+Death Moon
+[lvl:zdeathmoon ru]
+f|Death Moon: давай не будем умирать на первой секунде
+h|Death Moon, ГОТОВЫ?
+Death Moon? удачи, она понадобится
+спокойно, это просто Death Moon
+h|Death Moon, давай, ты можешь
+f|Death Moon: быстрее не получится, но мы верим
+[lvl:zdeathmoon en]
+f|Death Moon is like an exam, only more painful
+t|Death Moon isn't for weak nerves
+calm down, it's just Death Moon
+f|Death Moon: let's not die at the first second
+it's Death Moon, hang on
+Death Moon!!! a true demonlist legend
+
+[alias:zwhitespace any]
+White Space
+[lvl:zwhitespace ru]
+помним White Space, уважаем White Space
+White Space это не уровень, а испытание
+White Space!!! это же легенда демонлиста
+White Space выглядит страшно
+f|White Space: быстрее не получится, но мы верим
+s|блин, White Space, ну и жесть
+[lvl:zwhitespace en]
+f|White Space: let's not die at the first second
+h|LEGENDARY White Space, LET'S GO
+calm down, it's just White Space
+White Space isn't a level, it's a trial
+h|White Space, READY?
+White Space, a top demon
+
+[alias:zragnarok any]
+Ragnarok
+[lvl:zragnarok ru]
+t|Ragnarok это не для слабых нервов
+кто-нибудь вообще проходил Ragnarok?
+помним Ragnarok, уважаем Ragnarok
+Ragnarok? удачи, она понадобится
+s|блин, Ragnarok, ну и жесть
+f|Ragnarok это как экзамен, только больнее
+[lvl:zragnarok en]
+Ragnarok looks scary
+f|after Ragnarok every level will feel easy
+f|Ragnarok and my nerves are old enemies
+t|Ragnarok isn't for weak nerves
+we remember Ragnarok, we respect Ragnarok
+s|damn, Ragnarok, what a mess
+
+[alias:zinsilico any]
+In Silico
+[lvl:zinsilico ru]
+h|In Silico, давай, ты знаешь этот уровень
+In Silico, помним и любим
+In Silico, вот это классика
+f|In Silico — это тот самый уровень из ностальгических видео
+f|In Silico: у каждого свой любимый уровень
+[lvl:zinsilico en]
+In Silico, a community legend
+f|In Silico is that level from every nostalgia video
+In Silico, what a classic
+h|In Silico, one of the best levels of all time
+In Silico, respect to this level
+
+[alias:zdecode any]
+DeCode
+[lvl:zdecode ru]
+t|DeCode? переоценён, наверное
+DeCode, вот это классика
+DeCode вошёл в историю игры
+DeCode, уважение этому уровню
+h|DeCode, один из лучших уровней всех времён
+[lvl:zdecode en]
+DeCode, remembered and loved
+f|DeCode: everyone has a favorite level
+h|DeCode, go on, you know this level
+h|DeCode, one of the best levels of all time
+DeCode, respect to this level
+
+[alias:zreanimation any]
+Reanimation
+[lvl:zreanimation ru]
+Reanimation, это легенда комьюнити
+Reanimation, уважение этому уровню
+Reanimation вошёл в историю игры
+Reanimation, вот это классика
+Reanimation, помним и любим
+[lvl:zreanimation en]
+Reanimation, remembered and loved
+Reanimation, what a classic
+Reanimation, respect to this level
+h|Reanimation, go on, you know this level
+t|Reanimation? overrated, maybe
+
+[alias:zfuturefunk any]
+Future Funk
+[lvl:zfuturefunk ru]
+f|Future Funk — это тот самый уровень из ностальгических видео
+Future Funk, вот это классика
+Future Funk, это легенда комьюнити
+Future Funk, уважение этому уровню
+f|Future Funk: у каждого свой любимый уровень
+[lvl:zfuturefunk en]
+f|Future Funk: everyone has a favorite level
+Future Funk, what a classic
+t|Future Funk? overrated, maybe
+Future Funk, remembered and loved
+Future Funk, respect to this level
+
+[alias:znhelv any]
+Nhelv
+[lvl:znhelv ru]
+h|Nhelv, давай, ты знаешь этот уровень
+Nhelv, вот это классика
+h|Nhelv, один из лучших уровней всех времён
+Nhelv, уважение этому уровню
+f|Nhelv: у каждого свой любимый уровень
+[lvl:znhelv en]
+h|Nhelv, one of the best levels of all time
+t|Nhelv? overrated, maybe
+Nhelv went down in the game's history
+f|Nhelv is that level from every nostalgia video
+Nhelv, remembered and loved
+
+[alias:zmastergame any]
+Mastergame
+[lvl:zmastergame ru]
+h|Mastergame, один из лучших уровней всех времён
+Mastergame, помним и любим
+t|Mastergame? переоценён, наверное
+h|Mastergame, давай, ты знаешь этот уровень
+Mastergame, это легенда комьюнити
+[lvl:zmastergame en]
+Mastergame went down in the game's history
+Mastergame, remembered and loved
+f|Mastergame: everyone has a favorite level
+h|Mastergame, one of the best levels of all time
+Mastergame, what a classic
+
+[alias:zdarkodyssey any]
+Dark Odyssey
+[lvl:zdarkodyssey ru]
+h|Dark Odyssey, один из лучших уровней всех времён
+Dark Odyssey вошёл в историю игры
+Dark Odyssey, помним и любим
+f|Dark Odyssey — это тот самый уровень из ностальгических видео
+Dark Odyssey, уважение этому уровню
+[lvl:zdarkodyssey en]
+f|Dark Odyssey: everyone has a favorite level
+Dark Odyssey, what a classic
+f|Dark Odyssey is that level from every nostalgia video
+h|Dark Odyssey, one of the best levels of all time
+Dark Odyssey, a community legend
+
+[alias:zemeraldrealm any]
+Emerald Realm
+[lvl:zemeraldrealm ru]
+t|Emerald Realm? переоценён, наверное
+f|Emerald Realm — это тот самый уровень из ностальгических видео
+Emerald Realm, уважение этому уровню
+Emerald Realm, это легенда комьюнити
+h|Emerald Realm, один из лучших уровней всех времён
+[lvl:zemeraldrealm en]
+f|Emerald Realm: everyone has a favorite level
+Emerald Realm went down in the game's history
+Emerald Realm, a community legend
+Emerald Realm, respect to this level
+t|Emerald Realm? overrated, maybe
+
+[alias:ztriplesix any]
+Triple Six
+[lvl:ztriplesix ru]
+h|Triple Six, давай, ты знаешь этот уровень
+Triple Six, это легенда комьюнити
+h|Triple Six, один из лучших уровней всех времён
+Triple Six, уважение этому уровню
+Triple Six вошёл в историю игры
+[lvl:ztriplesix en]
+f|Triple Six is that level from every nostalgia video
+Triple Six, a community legend
+Triple Six, remembered and loved
+Triple Six went down in the game's history
+t|Triple Six? overrated, maybe
+
+[alias:zpsychosis any]
+Psychosis
+[lvl:zpsychosis ru]
+Psychosis, вот это классика
+Psychosis, уважение этому уровню
+t|Psychosis? переоценён, наверное
+Psychosis, помним и любим
+f|Psychosis — это тот самый уровень из ностальгических видео
+[lvl:zpsychosis en]
+Psychosis, a community legend
+t|Psychosis? overrated, maybe
+f|Psychosis: everyone has a favorite level
+Psychosis, what a classic
+Psychosis, remembered and loved
+
+[alias:zthecloudsgiveway any]
+The Clouds Give Way
+[lvl:zthecloudsgiveway ru]
+The Clouds Give Way, вот это классика
+The Clouds Give Way, уважение этому уровню
+The Clouds Give Way, помним и любим
+f|The Clouds Give Way — это тот самый уровень из ностальгических видео
+h|The Clouds Give Way, один из лучших уровней всех времён
+[lvl:zthecloudsgiveway en]
+The Clouds Give Way, a community legend
+The Clouds Give Way, what a classic
+The Clouds Give Way, remembered and loved
+h|The Clouds Give Way, go on, you know this level
+The Clouds Give Way went down in the game's history
+
+[alias:zfreedom08 any]
+Freedom08
+[lvl:zfreedom08 ru]
+Freedom08, уважение этому уровню
+h|Freedom08, один из лучших уровней всех времён
+t|Freedom08? переоценён, наверное
+Freedom08, помним и любим
+f|Freedom08 — это тот самый уровень из ностальгических видео
+[lvl:zfreedom08 en]
+f|Freedom08: everyone has a favorite level
+Freedom08, a community legend
+Freedom08 went down in the game's history
+Freedom08, respect to this level
+t|Freedom08? overrated, maybe
+
+[alias:zthanatophobia any]
+Thanatophobia
+[lvl:zthanatophobia ru]
+t|Thanatophobia? переоценён, наверное
+Thanatophobia вошёл в историю игры
+Thanatophobia, помним и любим
+Thanatophobia, это легенда комьюнити
+Thanatophobia, вот это классика
+[lvl:zthanatophobia en]
+f|Thanatophobia: everyone has a favorite level
+Thanatophobia, remembered and loved
+Thanatophobia, respect to this level
+Thanatophobia, a community legend
+Thanatophobia went down in the game's history
+
+[alias:zniflheim any]
+Niflheim
+[lvl:zniflheim ru]
+f|Niflheim: у каждого свой любимый уровень
+Niflheim, уважение этому уровню
+Niflheim, помним и любим
+Niflheim вошёл в историю игры
+Niflheim, это легенда комьюнити
+[lvl:zniflheim en]
+f|Niflheim: everyone has a favorite level
+f|Niflheim is that level from every nostalgia video
+h|Niflheim, one of the best levels of all time
+t|Niflheim? overrated, maybe
+Niflheim, remembered and loved
+
+[alias:zrevolution any]
+Revolution
+[lvl:zrevolution ru]
+h|Revolution, один из лучших уровней всех времён
+Revolution, уважение этому уровню
+Revolution, помним и любим
+t|Revolution? переоценён, наверное
+h|Revolution, давай, ты знаешь этот уровень
+[lvl:zrevolution en]
+Revolution, remembered and loved
+f|Revolution is that level from every nostalgia video
+Revolution, a community legend
+Revolution, what a classic
+h|Revolution, one of the best levels of all time
+
+# ---- most-liked / historic levels (hand-written)
+[alias:wouterspace any]
+OuterSpace
+[lvl:wouterspace ru]
+OuterSpace, самый скачиваемый пользовательский уровень
+h|OuterSpace, легенда загрузок
+f|OuterSpace: его скачали, наверное, все
+OuterSpace, помним и любим
+у OuterSpace больше скачиваний, чем у многих игр людей
+[lvl:wouterspace en]
+OuterSpace, the most downloaded user level
+h|OuterSpace, the download legend
+f|OuterSpace: probably everyone downloaded it
+OuterSpace, remembered and loved
+OuterSpace has more downloads than most games
+
+[alias:wdemonpark any]
+Demon Park
+[lvl:wdemonpark ru]
+Demon Park, тот самый первый демон
+h|Demon Park, с него началась история демонов
+f|Demon Park: без него не было бы демонов
+Demon Park, это история игры
+t|Demon Park? сложновато по меркам 2013
+[lvl:wdemonpark en]
+Demon Park, the very first demon
+h|Demon Park, the history of demons started here
+f|Demon Park: no demons without it
+Demon Park, this is the game's history
+t|Demon Park? tough by 2013 standards
+
+[alias:wdemonmixed any]
+Demon Mixed
+[lvl:wdemonmixed ru]
+Demon Mixed, демон-микс
+h|Demon Mixed, давай, ты знаешь эти секции
+f|Demon Mixed: коллекция страданий
+Demon Mixed, классика старой школы
+[lvl:wdemonmixed en]
+Demon Mixed, demon mix
+h|Demon Mixed, go, you know these sections
+f|Demon Mixed: a collection of suffering
+Demon Mixed, old school classic
+
+[alias:wispywithmylittleeye any]
+iSpyWithMyLittleEye
+[lvl:wispywithmylittleeye ru]
+iSpyWithMyLittleEye, шедевр эффектов
+h|iSpy, ну давай, это красиво
+f|iSpy: все 999 групп, и я их все вижу
+iSpyWithMyLittleEye, самый лайкнутый лёгкий демон после The Nightmare
+красота и эффекты в iSpy
+[lvl:wispywithmylittleeye en]
+iSpyWithMyLittleEye, an effects masterpiece
+h|iSpy, go on, it's beautiful
+f|iSpy: all 999 groups and I see them all
+iSpyWithMyLittleEye, the second most liked easy demon after The Nightmare
+the beauty and effects of iSpy
+
+[alias:wdeathstep3 any]
+Deathstep III
+[lvl:wdeathstep3 ru]
+Deathstep III, это уже жёстко
+h|Deathstep III, держись
+f|Deathstep III: степ за степом и страдание
+[lvl:wdeathstep3 en]
+Deathstep III, this is rough
+h|Deathstep III, hang on
+f|Deathstep III: step by step and suffering
+
+[alias:winfernalarena any]
+Infernal Arena
+[lvl:winfernalarena ru]
+Infernal Arena, адская арена
+h|Infernal Arena, давай, ты справишься
+f|Infernal Arena: арена, где все умирают
+[lvl:winfernalarena en]
+Infernal Arena, the infernal arena
+h|Infernal Arena, you'll do it
+f|Infernal Arena: the arena where everyone dies
+
+[alias:wthroughtime any]
+Through Time
+[lvl:wthroughtime ru]
+Through Time, сквозь время
+h|Through Time, классика
+Through Time, ностальгия
+[lvl:wthroughtime en]
+Through Time, through time
+h|Through Time, classic
+Through Time, nostalgia
+
+[alias:wufomadness any]
+Ufo Madness
+[lvl:wufomadness ru]
+Ufo Madness, безумие НЛО
+h|Ufo Madness, тапай аккуратно
+f|Ufo Madness: нло, нло, нло
+[lvl:wufomadness en]
+Ufo Madness, UFO madness
+h|Ufo Madness, tap carefully
+f|Ufo Madness: ufo, ufo, ufo
+
+[alias:wtothegrave any]
+To the Grave
+[lvl:wtothegrave ru]
+To the Grave, до самой могилы
+f|To the Grave: название обещает всё
+To the Grave, это тот самый старый демон
+[lvl:wtothegrave en]
+To the Grave, to the very grave
+f|To the Grave: the name promises everything
+To the Grave, that old demon
+
+[alias:wextremepark any]
+Extreme Park
+[lvl:wextremepark ru]
+Extreme Park, экстремальный парк
+h|Extreme Park, ну давай
+f|Extreme Park: парк, где не гуляют
+[lvl:wextremepark en]
+Extreme Park, the extreme park
+h|Extreme Park, go on
+f|Extreme Park: a park where nobody strolls
+
+[alias:wapollo11 any]
+Apollo 11
+[lvl:wapollo11 ru]
+Apollo 11, полёт на луну
+h|Apollo 11, поехали
+f|Apollo 11: один маленький шаг для куба
+[lvl:wapollo11 en]
+Apollo 11, flight to the moon
+h|Apollo 11, let's go
+f|Apollo 11: one small step for a cube

@@ -15,7 +15,7 @@ Everything can be moved (drag and drop), resized and made transparent in the lay
 The overlay is always hidden in the level editor. Visual only: it works offline and changes nothing in the game.
 
 ### Your own phrases
-Edit `custom_phrases.txt` in the mod save folder (created on first launch) and restart the game.
+Edit `custom_phrases.txt` (you can also add your own levels there: see levels.txt for the format) in the mod save folder (created on first launch) and restart the game.
 The format is described at the top of that file.
 
 ### swearuk

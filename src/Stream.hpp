@@ -1,6 +1,7 @@
 #pragma once
 #include "Core.hpp"
 #include <optional>
+#include <deque>
 
 namespace fake {
 
@@ -56,9 +57,21 @@ public:
         best = platformer ? 0 : l->m_normalPercent.value();
         totalAttempts = l->m_attempts.value();
         computeTier(l);
+        ctx.lvl = l->m_levelName;
+        ctx.by = l->m_creatorName;
+        ctx.total = totalAttempts;
+        lvlKey = SB("level_db") ? Phrases::get().findLevel(l->m_levelName) : std::string();
+        lastClicks = clicks;
+        lastClickT = clock;
         syncCtx();
         say("level_start", cnt(rnd(6, 11)), 0.1f, 0.5f);
         say(diffEv(), cnt(rnd(3, 6)), 0.15f, 0.6f, 1.0f);
+        if (!lvlKey.empty()) say("lvl:" + lvlKey, cnt(rnd(6, 10)), 0.1f, 0.6f, 1.2f);
+        else if (SB("level_db") && !ctx.lvl.empty() && chance(0.6f)) say("lvl_unknown", cnt(rnd(2, 4)), 0.15f, 0.8f, 1.5f);
+        if (SB("milestones")) {
+            if (totalAttempts == 0) say("lvl_new", cnt(rnd(2, 4)), 0.2f, 0.8f, 2.5f);
+            else if (totalAttempts >= 300) say("lvl_veteran", cnt(rnd(2, 4)), 0.2f, 0.8f, 2.5f);
+        }
         tryDonate("level_start", 0.12f);
         heat = 0.3f;
         bpmKick = 8.f;
@@ -76,8 +89,10 @@ public:
         attempts++;
         streak++;
         shock += 1.f;
-        bpmKick += 10.f + pct * 0.35f;
+        bpmKick += 10.f + pct * 0.35f + 16.f * (tier / 6.f);
         percent = pct;
+        sessionDeaths++;
+        ctx.deaths = sessionDeaths;
         syncCtx();
 
         std::string ev;
@@ -114,6 +129,7 @@ public:
             best = pct;
             ctx.best = best;
             say("new_best", cnt(rnd(6, 12)), 0.08f, 0.4f, 0.5f);
+            if (SB("milestones") && streak >= 15) say("comeback", cnt(rnd(5, 9)), 0.08f, 0.4f, 1.2f);
             tryDonate("new_best", 0.30f);
             vBoost(0.08f);
             heat += 0.3f;
@@ -139,6 +155,13 @@ public:
             tryDonate("long_fail", 0.30f);
         }
         if (pct >= 95) vBoost(0.03f);
+
+        if (!lvlKey.empty() && pct >= 50 && chance(0.3f)) say("lvl:" + lvlKey, cnt(rnd(2, 4)), 0.2f, 0.8f, 1.8f);
+        if (SB("milestones")) {
+            static const int ms[] = {10, 25, 50, 100, 200, 300, 500, 1000, 2000};
+            for (int m : ms)
+                if (sessionDeaths == m) { say("milestone_deaths", cnt(rnd(4, 8)), 0.1f, 0.5f, 1.5f); break; }
+        }
     }
 
     void onComplete() {
@@ -149,6 +172,7 @@ public:
         chain("win");
         if (attempts == 0) say("win_first", cnt(rnd(6, 10)), 0.06f, 0.3f, 0.6f);
         if (attempts + totalAttempts >= 100 || attempts >= 50) say("win_many", cnt(rnd(8, 14)), 0.06f, 0.3f, 0.8f);
+        if (!lvlKey.empty()) say("lvl:" + lvlKey, cnt(rnd(4, 7)), 0.1f, 0.6f, 2.f);
         tryDonate(attempts >= 50 ? "win_many" : "win", 0.85f);
         if (chance(0.40f)) raid();
         bpmKick += 25.f;
@@ -192,12 +216,14 @@ public:
             snapValid = true;
             return;
         }
-        if (s.mode != prev.mode) cdSay(std::string("mode_") + modeNames[s.mode], rnd(2, 4));
-        if (s.mini != prev.mini) cdSay(s.mini ? "size_mini" : "size_big", rnd(1, 3));
-        if (s.flip != prev.flip) cdSay("gravity", rnd(1, 2), 1.5);
-        if (s.dual != prev.dual) cdSay(s.dual ? "dual_on" : "dual_off", rnd(2, 4));
-        if (s.speed > prev.speed + 0.01f) cdSay("speed_up", rnd(2, 4));
-        else if (s.speed < prev.speed - 0.01f) cdSay("speed_down", rnd(1, 3));
+        // portal reactions: 20% chance each, and never two portal reactions at once
+        bool portal = false;
+        if (s.mode != prev.mode) portal |= cdSay(std::string("mode_") + modeNames[s.mode], rnd(2, 4));
+        if (s.mini != prev.mini) portal |= cdSay(s.mini ? "size_mini" : "size_big", rnd(1, 3));
+        if (s.dual != prev.dual) portal |= cdSay(s.dual ? "dual_on" : "dual_off", rnd(2, 4));
+        if (s.speed > prev.speed + 0.01f) portal |= cdSay("speed_up", rnd(2, 4));
+        else if (s.speed < prev.speed - 0.01f) portal |= cdSay("speed_down", rnd(1, 3));
+        (void)portal;
         prev = s;
     }
 
@@ -263,6 +289,28 @@ public:
         heat = std::max(0.f, heat - dt * 0.25f);
         sinceDonate += dt;
 
+        if (SB("milestones")) {
+            static const int tm[] = {15, 30, 60, 90, 120, 180, 240, 360};
+            static const int cm[] = {500, 1000, 2500, 5000, 10000, 25000, 50000, 100000};
+            int mins = (int)(clock / 60.0);
+            if (timeMs < std::size(tm) && mins >= tm[timeMs]) {
+                ctx.mins = tm[timeMs++];
+                say("milestone_time", cnt(rnd(4, 8)), 0.1f, 0.6f);
+                tryDonate("random", 0.3f);
+            }
+            if (clickMs < std::size(cm) && clicks >= cm[clickMs]) {
+                ctx.clicks = cm[clickMs++];
+                say("milestone_clicks", cnt(rnd(3, 6)), 0.1f, 0.6f);
+            }
+        }
+        if (inLevel && SB("afk_comments")) {
+            if (clicks != lastClicks) { lastClicks = clicks; lastClickT = clock; }
+            else if (clock - lastClickT > 25.0 && clock - lastAfkT > 60.0) {
+                lastAfkT = clock;
+                say("afk", cnt(rnd(3, 6)), 0.2f, 1.f);
+            }
+        }
+
         if (pendingDon && (pendingDon->first -= dt) <= 0.f) {
             auto d = pendingDon->second;
             pendingDon.reset();
@@ -303,7 +351,11 @@ private:
     std::unordered_map<std::string, double> lastSay;
     Ctx ctx;
     Snap prev;
-    double clock = 0, lastDeathT = -10, lastCheckT = -10;
+    double clock = 0, lastDeathT = -10, lastCheckT = -10, lastPortalT = -10, lastClickT = 0, lastAfkT = 0;
+    std::string lvlKey;
+    std::deque<std::string> recent;
+    int sessionDeaths = 0, lastClicks = 0;
+    size_t timeMs = 0, clickMs = 0;
     float ambientT = 2.f, noiseT = 1.f, sinceDonate = 999.f, randDonateT = 300.f, raidT = 500.f;
     float heat = 0.f, bpmKick = 0.f, raidBoost = 0.f, vNow = 5000.f, vTargetPenalty = 0.f, bpmNoise = 0.f;
     int tier = 1, best = 0, attempts = 0, streak = 0, lastDeathPct = -10, sameCount = 0, totalAttempts = 0;
@@ -345,12 +397,15 @@ private:
         return true;
     }
 
-    void cdSay(std::string const& ev, int count, double gap = 1.0) {
+    bool cdSay(std::string const& ev, int count, double gap = 1.0, float prob = 0.2f) {
+        if (clock - lastPortalT < 1.2) return false;
         auto it = lastSay.find(ev);
-        if (it != lastSay.end() && clock - it->second < gap) return;
+        if (it != lastSay.end() && clock - it->second < gap) return false;
         lastSay[ev] = clock;
-        if (!chance(0.75f)) return;
+        if (!chance(prob)) return false;
+        lastPortalT = clock;
         say(ev, cnt(count), 0.1f, 0.5f);
+        return true;
     }
 
     void computeTier(GJGameLevel* l) {
@@ -440,8 +495,14 @@ private:
             m.mention = true;
         }
         auto& db = Phrases::get();
-        auto ph = db.pick(ev, lang, allowed());
-        std::string t = ph ? db.fill(ph->t, ctx, lang) : "...";
+        std::string t;
+        for (int g = 0; g < 8; g++) {  // avoid repeating recently shown messages
+            auto ph = db.pick(ev, lang, allowed());
+            t = ph ? db.fill(ph->t, ctx, lang) : "...";
+            if (std::find(recent.begin(), recent.end(), t) == recent.end()) break;
+        }
+        recent.push_back(t);
+        if (recent.size() > 80) recent.pop_front();
         if (chance(SI("chat_caps_chance") / 100.f)) t = upperUtf8(t);
         m.text = t;
         return m;
@@ -478,6 +539,7 @@ private:
         else if (r < 0.3f) ev = diffEv();
         else if (r < 0.55f) ev = percent < 30 ? "p_low" : (percent < 70 ? "p_mid" : "p_high");
         else ev = "idle_calm";
+        if (!lvlKey.empty() && chance(0.18f)) ev = "lvl:" + lvlKey;
         int n = intensity() > 0.7f ? rnd(2, 3) : 1;
         say(ev, cnt(n), 0.05f, 0.3f);
     }
@@ -497,7 +559,8 @@ private:
         float base = (float)SI("viewers_base");
         float progress = inLevel ? 0.85f + 0.5f * percent / 100.f : 0.75f;
         float penalty = 1.f - std::min(0.15f, streak * 0.005f) - vTargetPenalty;
-        float target = base * (1.f + 0.45f * tier) * progress * (1.f + raidBoost) * penalty;
+        float fame = lvlKey.empty() ? 1.f : 1.2f;  // everybody wants to watch a famous level
+        float target = base * (1.f + 0.45f * tier) * progress * (1.f + raidBoost) * penalty * fame;
         raidBoost *= std::exp(-dt * 0.04f);
         vTargetPenalty *= std::exp(-dt * 0.05f);
         noiseT -= dt;
@@ -508,15 +571,30 @@ private:
         vNow += (target - vNow) * std::min(1.f, dt * 0.5f);
         viewers = std::max(1, (int)vNow);
 
-        float bt = 72.f;
+        // heart rate: depends on difficulty, progress, fail streak, current gamemode / speed and the final stretch
+        float diffF = tier / 6.f;
+        float bt = 70.f + tier * 2.5f;
         if (inLevel) {
-            bt += percent * 0.42f + tier * 3.5f + std::min(streak, 40) * 0.6f;
-            if (best > 40 && percent > best - 5) bt += 12.f;
+            float prog = percent / 100.f;
+            bt += tier * 4.f;
+            bt += std::pow(prog, 1.2f) * (30.f + 70.f * diffF);
+            bt += std::min(streak, 40) * (0.35f + 0.4f * diffF);
+            if (percent >= 85) bt += (percent - 85) * (0.7f + 1.3f * diffF);
+            if (best > 20 && percent >= best - 6) bt += 6.f + 10.f * diffF;
+            if (snapValid) {
+                static const float modeT[8] = {0.f, 2.f, 3.f, 5.f, 8.f, 2.f, 4.f, 7.f};
+                bt += modeT[prev.mode] * (0.6f + diffF);
+                if (prev.dual) bt += 4.f + 6.f * diffF;
+                if (prev.mini) bt += 2.f;
+                bt += std::clamp((prev.speed - 0.9f) * 14.f, -3.f, 10.f);
+            }
+            if (practice) bt -= 10.f;
         }
         bt += bpmKick;
         bpmKick *= std::exp(-dt * 0.4f);
         bpmNoise = bpmNoise * 0.95f + rndf(-0.6f, 0.6f);
-        bpm += (bt - bpm) * std::min(1.f, dt * 2.5f);
+        bt += bpmNoise;
+        bpm += (bt - bpm) * std::min(1.f, dt * (bt > bpm ? 3.2f : 1.6f));
         bpm = std::clamp(bpm, (float)SI("pulse_min"), (float)SI("pulse_max"));
     }
 
@@ -549,7 +627,7 @@ private:
         else d.name = genNick();
         d.amount = amountStr();
         auto& db = Phrases::get();
-        d.text = db.fill(db.pickDonation(ev, lang), ctx, lang);
+        d.text = db.fill(db.pickDonation(ev, lang, allowed()), ctx, lang);
         if (chance(SI("chat_caps_chance") / 100.f * 0.5f)) d.text = upperUtf8(d.text);
         pendingDon = std::make_pair(rndf(0.6f, 2.2f), d);
     }

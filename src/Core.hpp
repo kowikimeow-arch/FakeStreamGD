@@ -1,4 +1,6 @@
 #pragma once
+#include <cctype>
+#include <iterator>
 #include <Geode/Geode.hpp>
 #include <algorithm>
 #include <cmath>
@@ -204,8 +206,8 @@ struct Phrase {
 };
 
 struct Ctx {
-    int percent = 0, attempts = 0, best = 0, raid = 0;
-    std::string ch;
+    int percent = 0, attempts = 0, best = 0, raid = 0, deaths = 0, mins = 0, clicks = 0, total = 0;
+    std::string ch, lvl, by;
 };
 
 class Phrases {
@@ -222,6 +224,10 @@ public:
         if (res.isOk()) parse(res.unwrap());
         else log::error("FakeStream: cannot read phrases.txt");
 
+        auto lv = utils::file::readString(Mod::get()->getResourcesDir() / "levels.txt");
+        if (lv.isOk()) parse(lv.unwrap());
+        else log::error("FakeStream: cannot read levels.txt");
+
         auto custom = Mod::get()->getSaveDir() / "custom_phrases.txt";
         auto r = utils::file::readString(custom);
         if (r.isOk()) parse(r.unwrap());
@@ -233,9 +239,29 @@ public:
         return tryPick(chat, "generic", lang, allowed);
     }
 
-    std::string pickDonation(std::string const& ev, std::string const& lang) const {
-        auto p = tryPick(don, ev, lang, "nhtfs");
-        if (!p) p = tryPick(don, "random", lang, "nhtfs");
+    static std::string normLevel(std::string const& s) {
+        std::string o;
+        for (unsigned char ch : s)
+            if (std::isalnum(ch)) o += (char)std::tolower(ch);
+        return o;
+    }
+
+    // level database lookup: exact alias first, then the longest alias contained in the name
+    std::string findLevel(std::string const& name) const {
+        auto n = normLevel(name);
+        if (n.size() < 3) return "";
+        auto it = aliases.find(n);
+        if (it != aliases.end()) return it->second;
+        std::string best;
+        size_t bl = 0;
+        for (auto& [a, k] : aliases)
+            if (a.size() >= 7 && a.size() > bl && n.find(a) != std::string::npos) { best = k; bl = a.size(); }
+        return best;
+    }
+
+    std::string pickDonation(std::string const& ev, std::string const& lang, std::string const& allowed) const {
+        auto p = tryPick(don, ev, lang, allowed);
+        if (!p) p = tryPick(don, "random", lang, allowed);
         return p ? p->t : "...";
     }
 
@@ -251,6 +277,12 @@ public:
             else if (key == "att") rep = std::to_string(c.attempts);
             else if (key == "best") rep = std::to_string(c.best);
             else if (key == "raid") rep = std::to_string(c.raid);
+            else if (key == "deaths") rep = std::to_string(c.deaths);
+            else if (key == "mins") rep = std::to_string(c.mins);
+            else if (key == "clicks") rep = std::to_string(c.clicks);
+            else if (key == "total") rep = std::to_string(c.total);
+            else if (key == "lvl") rep = c.lvl.empty() ? "this level" : c.lvl;
+            else if (key == "by") rep = c.by.empty() ? "someone" : c.by;
             else if (key == "ch") rep = c.ch.empty() ? "stream" : c.ch;
             else if (key == "n") rep = std::to_string(rnd(2, 99));
             else if (auto l = findList(key, lang)) rep = pickOf(*l);
@@ -263,6 +295,7 @@ private:
     using Map = std::unordered_map<std::string, std::vector<Phrase>>;
     Map chat, don;
     std::unordered_map<std::string, std::vector<std::string>> lists;
+    std::unordered_map<std::string, std::string> aliases;  // normalized level name -> key
     bool loaded = false;
 
     static std::string customTemplate() {
@@ -272,7 +305,8 @@ private:
                "#   h|text            category: n normal, h hype, t toxic, f funny, s swear (default n)\n"
                "#   [don:event lang]  donation texts\n"
                "#   [list:name any]   word lists used as {name}\n"
-               "# Placeholders: {p} percent, {att} attempts, {best} best %, {ch} channel, {n} number, {raid}\n"
+               "# Placeholders: {p} percent, {att} attempts, {best} best %, {ch} channel, {n} number, {raid}, {lvl} level name, {by} creator, {deaths} {mins} {clicks} {total}\n"
+               "# Known levels: [alias:key any] + one level name per line, then [lvl:key ru] / [lvl:key en] phrases\n"
                "# Events list: see phrases.txt inside the mod\n"
                "\n"
                "[generic en]\n"
@@ -303,7 +337,8 @@ private:
     void parse(std::string const& txt) {
         std::istringstream in(txt);
         std::string line, key;
-        int kind = 0;  // 1 chat, 2 don, 3 list
+        int kind = 0;  // 1 chat, 2 don, 3 list, 4 level alias
+        std::string aliasKey;
         while (std::getline(in, line)) {
             while (!line.empty() && (line.back() == '\r' || line.back() == ' ')) line.pop_back();
             if (line.empty() || line[0] == '#') continue;
@@ -318,11 +353,13 @@ private:
                 }
                 if (name.rfind("list:", 0) == 0) { kind = 3; name = name.substr(5); }
                 else if (name.rfind("don:", 0) == 0) { kind = 2; name = name.substr(4); }
+                else if (name.rfind("alias:", 0) == 0) { kind = 4; aliasKey = name.substr(6); name = "alias"; lang = "any"; }
                 else kind = 1;
                 key = name + "|" + lang;
                 continue;
             }
             if (key.empty()) continue;
+            if (kind == 4) { aliases[normLevel(line)] = aliasKey; continue; }
             Phrase p;
             p.t = line;
             if (line.size() > 2 && line[1] == '|' && std::strchr("nhtfs", line[0])) {

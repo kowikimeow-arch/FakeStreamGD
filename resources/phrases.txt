@@ -657,14 +657,6 @@ got tiny
 [size_big en]
 big again
 normal size
-[gravity ru]
-гравитация!
-вверх ногами
-{emote}
-[gravity en]
-gravity!
-upside down
-{emote}
 [dual ru]
 дуал!
 два куба?
@@ -1007,16 +999,6 @@ t|he'll die on this speed
 slower, thank god
 speed dropped, rest time
 we can breathe now
-[gravity ru]
-гравитация поменялась
-вверх ногами пошли
-f|где верх, где низ
-не путай стороны
-[gravity en]
-gravity flipped
-upside down time
-f|where's up, where's down
-don't mix the sides
 [practice_on ru]
 практика, правильное решение
 в практику идём, учим
@@ -1278,3 +1260,693 @@ Can you beat the level with no practice?
 Tell us something interesting
 You make my day better, thanks
 Just a donation for the content
+
+
+# ============================================================================
+# NEW EVENTS: unknown levels, milestones, comeback, afk
+# ============================================================================
+[lvl_unknown ru]
+{lvl}? никогда не слышал
+а что это за уровень, {lvl}
+{lvl} от {by}, интересно
+уровень от {by}, надо глянуть
+h|{lvl}, давай посмотрим что там
+f|{lvl}: я вообще не знаю что сейчас будет
+что за {lvl}, расскажи
+{by} умеет делать уровни
+t|очередной уровень {by}, ну-ну
+{lvl} выглядит прикольно
+[lvl_unknown en]
+{lvl}? never heard of it
+what level is {lvl}
+{lvl} by {by}, interesting
+a level by {by}, gotta check it
+h|{lvl}, let's see what's inside
+f|{lvl}: I have no idea what's coming
+what's {lvl}, tell us
+{by} knows how to build
+t|another level by {by}, sure
+{lvl} looks cool
+[lvl_new ru]
+первый раз на этом уровне, удачи
+новый уровень, интересно
+h|впервые на уровне, давай аккуратно
+f|первая попытка, сейчас всё будет красиво
+[lvl_new en]
+first time on this level, good luck
+new level, interesting
+h|first run, take it easy
+f|first attempt, this will be beautiful
+[lvl_veteran ru]
+{total} попыток уже было, ты сюда вернулся
+он вернулся на этот уровень, {total} попыток
+h|ветеран этого уровня, давай
+f|{total} попыток, уровень знает тебя по имени
+[lvl_veteran en]
+{total} attempts already, you're back
+back on this level, {total} attempts
+h|veteran of this level, go
+f|{total} attempts, the level knows you by name
+[milestone_deaths ru]
+{deaths} смертей за сессию, это достижение
+уже {deaths} раз умер, держись
+h|{deaths} попыток, не сдавайся
+f|поздравляю с {deaths}-й смертью
+{deaths} смертей, я всё считаю
+t|{deaths} раз, пора отдохнуть
+[milestone_deaths en]
+{deaths} deaths this session, achievement
+already died {deaths} times, hang on
+h|{deaths} attempts, don't give up
+f|congrats on death number {deaths}
+{deaths} deaths, I'm counting everything
+t|{deaths} times, time for a break
+[milestone_time ru]
+стрим идёт уже {mins} минут
+{mins} минут стрима, все ещё здесь
+h|{mins} минут, ты крутой
+f|{mins} минут страданий и счастья
+пора пить воду, прошло {mins} минут
+[milestone_time en]
+the stream has been going {mins} minutes
+{mins} minutes in, still here
+h|{mins} minutes, you're awesome
+f|{mins} minutes of pain and joy
+drink some water, it's been {mins} minutes
+[milestone_clicks ru]
+{clicks} кликов, пальцы живы?
+уже {clicks} кликов, ничего себе
+f|{clicks} кликов и ни одного отпуска для пальцев
+[milestone_clicks en]
+{clicks} clicks, are your fingers alive?
+already {clicks} clicks, wow
+f|{clicks} clicks and no vacation for the fingers
+[comeback ru]
+ВОТ ЭТО КАМБЭК
+после стольких попыток рекорд!
+h|ТЕРПЕНИЕ ПОБЕДИЛО, НОВЫЙ РЕКОРД
+f|сначала страдание, потом рекорд
+наконец-то получилось
+[comeback en]
+WHAT A COMEBACK
+a record after so many attempts!
+h|PATIENCE WINS, NEW RECORD
+f|first pain, then a record
+finally it worked
+[afk ru]
+ты там жив?
+стример, ты вообще тут?
+f|афк стример, кто-нибудь видел?
+эй, мы тут ждём
+t|опять афк
+[afk en]
+are you alive?
+streamer, are you even here?
+f|afk streamer, anyone seen him?
+hey, we're waiting
+t|afk again
+
+# ============================================================================
+# MORE PHRASES FOR EXISTING EVENTS
+# ============================================================================
+[death_early ru]
+ну это же только начало
+h|давай заново, всё хорошо
+f|разминка, просто разминка
+t|на первых секундах, серьёзно?
+пальцы ещё не проснулись
+ничего, бывает
+f|первый шип ударил по самолюбию
+s|блин, на первых секундах
+[death_early en]
+it's only the start
+h|try again, it's fine
+f|just a warm-up
+t|in the first seconds, seriously?
+fingers aren't awake yet
+it happens
+f|the first spike hit the pride
+s|damn, in the first seconds
+[death_low ru]
+ну ничего, дальше получится
+h|следующая попытка будет лучше
+f|смерть на {p}%: коллекционный экземпляр
+t|на {p}%? слабо
+бывает, давай ещё
+f|{p}% — очередная точка силы
+s|да блин, ну как
+[death_low en]
+it's okay, next time
+h|the next run will be better
+f|death at {p}%: a collector's item
+t|at {p}%? weak
+it happens, try again
+f|{p}% — another power spot
+s|damn it, how
+[death_50 ru]
+на половине, обидно
+h|уже {p}%, давай, давай
+f|{p}% и снова слив, классика
+t|{p}% и опять слив
+почти половина, держись
+s|блин, {p}%, как так
+[death_50 en]
+halfway, painful
+h|already {p}%, come on
+f|{p}% and another fail, classic
+t|{p}% and another fail
+almost half, hang on
+s|damn, {p}%, how
+[death_70 ru]
+{p}%, это очень близко
+h|ещё чуть-чуть, давай
+f|{p}% — это не слив, это стиль
+t|{p}% и опять слив, ну как так
+ох, {p}%
+почти дошёл
+s|да блядь, {p}%
+[death_70 en]
+{p}%, that was close
+h|just a bit more, come on
+f|{p}% isn't a fail, it's a style
+t|{p}% and another fail, how
+oh, {p}%
+almost made it
+s|oh fuck, {p}%
+[death_90 ru]
+ААААААААААААА
+{p}%, ПОЧЕМУ ТАК БЛИЗКО
+НЕЕЕЕЕЕЕЕЕЕТ
+h|ЭТО БЫЛО ТАК БЛИЗКО, ДАВАЙ ЕЩЁ
+f|{p}% — это новый рекорд страдания
+t|ну как можно сливать на {p}
+всё, моё сердце остановилось
+F
+s|да ну нахуй, {p}%
+[death_90 en]
+AAAAAAAAAA
+{p}%, WHY SO CLOSE
+NOOOOOOOOOO
+h|THAT WAS SO CLOSE, GO AGAIN
+f|{p}% is a new record of pain
+t|how can you die at {p}
+my heart just stopped
+F
+s|oh fuck no, {p}%
+[win ru]
+ПОБЕДА!!!
+ЗАКОНЧИЛ УРОВЕНЬ
+h|ЛЕГЕНДА, ЛЕГЕНДА, ЛЕГЕНДА
+f|наконец-то я могу спокойно спать
+f|пальцы: мы выжили
+ура, мы победили
+t|ну наконец-то
+s|ебать, это было круто
+[win en]
+VICTORY!!!
+LEVEL COMPLETE
+h|LEGEND, LEGEND, LEGEND
+f|finally I can sleep in peace
+f|fingers: we survived
+yay, we did it
+t|finally
+s|fuck, that was awesome
+[p_low ru]
+пока спокойно
+h|давай, всё идёт хорошо
+f|мирный отрезок, скоро всё изменится
+f|только не расслабляйся
+[p_low en]
+calm so far
+h|go on, all is well
+f|peaceful part, it'll change soon
+f|just don't relax
+[p_mid ru]
+середина, самое интересное
+h|ты уже далеко, давай
+f|сейчас будет что-то неприятное
+t|а дальше слив
+[p_mid en]
+middle part, the fun begins
+h|you're far already, go
+f|something nasty is coming
+t|and then he'll fail
+[p_high ru]
+ПОЧТИ ТАМ
+h|ЖМИ ЖМИ ЖМИ
+f|ПОЖАЛУЙСТА, ПОЖАЛУЙСТА, ПОЖАЛУЙСТА
+я не дышу
+t|сейчас будет слив
+s|блядь, не облажайся
+[p_high en]
+ALMOST THERE
+h|PUSH PUSH PUSH
+f|PLEASE PLEASE PLEASE
+I'm not breathing
+t|he's gonna fail
+s|fuck, don't mess it up
+[idle_calm ru]
+нормально идёт
+f|а хорошая музыка, кстати
+как у вас погода
+кто тут из России
+h|давай, ты справишься
+f|я чипсы принёс
+[idle_calm en]
+going fine
+f|good music, by the way
+how's the weather there
+who's here from where
+h|go on, you can do it
+f|I brought chips
+[menu ru]
+ну что, во что играем
+что-то сложное сегодня?
+давай уже уровень выбирать
+f|меню — это тоже контент
+[menu en]
+so what are we playing
+something hard today?
+pick a level already
+f|the menu is content too
+[diff_easy ru]
+лёгкий уровень, расслабляемся
+это же изи
+h|разминка перед жёстким
+f|я бы тоже прошёл
+[diff_easy en]
+easy level, relaxing
+this is easy
+h|warm-up before the hard stuff
+f|I could beat this too
+[diff_normal ru]
+нормальный уровень
+уже интереснее
+h|давай, уровень не сложный
+[diff_normal en]
+a normal level
+it gets more interesting
+h|go on, not that hard
+[diff_hard ru]
+вот это уже сложнее
+сложный уровень, держись
+h|давай, ты можешь
+f|мои нервы уже напряглись
+[diff_hard en]
+now this is harder
+a hard level, hang on
+h|go on, you can do it
+f|my nerves are already tense
+[diff_harder ru]
+очень сложно, держись
+harder — это уже не шутки
+h|давай, ты мастер
+[diff_harder en]
+very hard, hang on
+harder isn't a joke anymore
+h|go on, you're a master
+[diff_insane ru]
+инсейн, ну держись
+этот уровень сломает руки
+h|инсейн, давай давай
+f|инсейн: у меня уже потеют ладони
+[diff_insane en]
+insane, hold on
+this level will break hands
+h|insane, go go
+f|insane: my palms are sweating
+[diff_demon ru]
+ДЕМОН, ну всё
+это уже страшно
+h|демон, ты же сможешь
+f|демоны не смеются, демоны страдают
+t|демон? ну удачи
+[diff_demon en]
+DEMON, here we go
+this is scary
+h|demon, you can do it
+f|demons don't laugh, demons suffer
+t|a demon? good luck
+[diff_extreme ru]
+ЭКСТРИМ ДЕМОН
+это безумие
+h|экстрим, ну давай
+f|я не уверен что ты вернёшься
+t|шансов нет
+[diff_extreme en]
+EXTREME DEMON
+this is madness
+h|extreme, let's go
+f|I'm not sure you'll return
+t|no chance
+[raid ru]
+рейд! привет всем из {raid}
+добро пожаловать, рейдеры
+h|РЕЙД! ПРИВЕТ!
+f|рейд? я просто пришёл на хорошее зрелище
+всем привет с рейда
+[raid en]
+raid! hello all {raid}
+welcome, raiders
+h|RAID! HI!
+f|raid? I just came for the show
+hello everyone from the raid
+[donate_react ru]
+ДОНАТ!!!
+кто-то задонатил
+h|спасибо за донат
+f|богач пришёл
+о, деньги пошли
+[donate_react en]
+DONATION!!!
+someone donated
+h|thanks for the donation
+f|a rich one has arrived
+oh, money is coming
+[mention ru]
+@{ch} привет
+@{ch} ты как
+@{ch} давай, мы с тобой
+@{ch} не сдавайся
+[mention en]
+@{ch} hi
+@{ch} how are you
+@{ch} come on, we're with you
+@{ch} don't give up
+[generic ru]
+привет
+ого
+h|хорошо идёт
+f|интересно
+давай
+[generic en]
+hi
+wow
+h|going well
+f|interesting
+go on
+
+# ----- donations, more variants
+[don:random ru]
+Просто хотел поддержать
+Хочу увидеть уровень до конца
+Спасибо за стрим
+Привет из Казахстана
+Привет из Беларуси
+Передай привет другу
+[don:random en]
+Just wanted to support
+I want to see the level to the end
+Thanks for the stream
+Hi from Canada
+Hi from Germany
+Say hi to my friend
+[don:win ru]
+ВОТ ЭТО ПОБЕДА! Держи
+Поздравляю, ты лучший
+Ты просто легенда
+[don:win en]
+WHAT A VICTORY! Here you go
+Congrats, you're the best
+You're just a legend
+[don:death_90 ru]
+Не расстраивайся, это бывает
+Держи на мышку
+[don:death_90 en]
+Don't be sad, it happens
+Here's for a new mouse
+[don:new_best ru]
+Рекорд! Держи
+Ты бьёшь свои рекорды
+[don:new_best en]
+Record! Here you go
+You keep breaking your records
+
+
+# ============================================================================
+# BIG BATCH OF EVERYDAY CHAT (so it doesn't get repetitive)
+# ============================================================================
+[idle_calm ru]
+какая музыка в уровне, кстати
+кто-нибудь знает как называется трек
+звук норм, не громко
+у тебя классная иконка
+иконка огонь
+а какой у тебя рекорд на этом уровне
+сколько ты уже играешь
+давно стримишь?
+я только зашёл, что происходит
+что за уровень вообще
+этот уровень сложный?
+а это рейтинговый уровень?
+ты на клавиатуре или на телефоне
+у тебя какая мышка
+f|я тут просто посидеть пришёл
+f|чат, мы все умрём
+f|кто-то видел мой кофе
+f|мне кажется, куб на веб-камере живее чем я
+f|у меня тут чай остыл, пока я смотрел
+f|а у вас тоже ладони потеют
+f|скоро ужин, а я всё смотрю
+чат, как настроение
+привет всем кто смотрит ночью
+привет из школы, учитель не видит
+всем привет, кто тут новенький
+h|давай, мы в тебя верим
+h|классно играешь
+h|стример молодец
+h|отличная игра, продолжай
+h|ты нас радуешь, спасибо
+красиво идёшь
+плавно идёшь, молодец
+ритм ловишь хорошо
+нормальный стрим, остаюсь
+t|скучновато, честно говоря
+t|мог бы и быстрее
+мне нравится этот стрим
+ставлю лайк
+подписался, жду новых уровней
+кто из вас играет в гд
+я тоже играю, но хуже
+я такое не пройду никогда
+я бы уже сдался
+у меня бы руки отвалились
+как у тебя так получается
+а ты тренируешься каждый день
+я тоже хочу научиться
+посоветуй уровни для новичка
+скажи что-нибудь в микрофон
+f|а можно посмотреть на твою комнату
+f|у куба на камере хороший стул
+f|куб сидит как босс
+f|кубик за столом выглядит серьёзно
+f|в комнате у куба уютно
+привет, стример, как дела
+стример, ответь на вопрос
+а у тебя есть другие каналы
+кто следующий уровень выберет
+[idle_calm en]
+what's the song in this level
+does anyone know the track name
+sound is fine, not too loud
+love your icon
+nice icon
+what's your best on this level
+how long have you been playing
+been streaming long?
+just joined, what's happening
+what level is this
+is this level hard?
+is this a rated level?
+are you on keyboard or phone
+what mouse do you use
+f|I'm just here to sit
+f|chat, we're all gonna die
+f|has anyone seen my coffee
+f|the cube on the webcam looks more alive than me
+f|my tea got cold while watching
+f|are your palms sweating too
+f|dinner soon, but I keep watching
+chat, how's the mood
+hello to everyone watching at night
+hi from school, the teacher can't see
+hi everyone, anyone new here
+h|come on, we believe in you
+h|you're playing great
+h|streamer is awesome
+h|great game, keep going
+h|you make us happy, thanks
+smooth run so far
+nice rhythm
+you catch the rhythm well
+good stream, I'm staying
+t|a bit boring, honestly
+t|could be faster
+I like this stream
+liked the stream
+subscribed, waiting for more levels
+who here plays GD
+I play too, but worse
+I'll never beat this
+I'd have quit already
+my hands would've fallen off
+how do you do it
+do you practice every day
+I want to learn too
+recommend levels for beginners
+say something into the mic
+f|can we see your room
+f|the cube on camera has a nice chair
+f|the cube sits like a boss
+f|the cube at the desk looks serious
+f|the cube's room is cozy
+hi streamer, how are you
+streamer, answer my question
+do you have other channels
+who picks the next level
+[menu ru]
+какой уровень сегодня
+давай что-нибудь новое
+а что в избранном
+давай попробуем демона
+давай лёгкий уровень, отдохнём
+давай то, что в прошлый раз не получилось
+выбирай уровень уже
+f|меню мы все любим
+f|в меню безопасно, никто не умирает
+f|тут и посидеть можно
+h|давай, выбирай что-то крутое
+скучаем по уровням
+[menu en]
+what level today
+let's try something new
+what's in your favorites
+let's try a demon
+let's play something easy and relax
+let's try what failed last time
+pick a level already
+f|we all love the menu
+f|it's safe in the menu, nobody dies
+f|we can just sit here
+h|go on, pick something cool
+we miss levels
+[p_low ru]
+начало, пока спокойно
+f|разгон идёт
+h|ровно идёшь
+первые секунды самые простые
+f|я пока не волнуюсь
+ритм хороший
+пока всё норм
+не торопись
+f|пока что всё как обычно
+[p_low en]
+the start, calm so far
+f|warming up
+h|smooth so far
+first seconds are the easiest
+f|I'm not worried yet
+good rhythm
+all fine so far
+don't rush
+f|everything as usual so far
+[p_mid ru]
+середина уровня, не расслабляйся
+h|ты в потоке, молодец
+f|я уже перестал дышать
+здесь надо аккуратнее
+f|здесь у меня обычно трясутся руки
+дальше будет тяжелее
+t|скоро тут слив
+следи за ритмом
+[p_mid en]
+middle of the level, don't relax
+h|you're in the flow, nice
+f|I stopped breathing already
+careful here
+f|my hands usually shake here
+it gets harder later
+t|there will be a fail soon
+watch the rhythm
+[generic ru]
+о, интересно
+ну давай
+так так так
+хм
+ого, вот это да
+смотрим дальше
+f|ничего не понял, но очень интересно
+f|я просто здесь
+h|вперёд
+t|ну такое
+[generic en]
+oh, interesting
+come on
+so so so
+hm
+wow, look at that
+let's see what's next
+f|didn't get it, but it's very interesting
+f|I'm just here
+h|go
+t|meh
+[level_start ru]
+поехали
+ну что, начинаем
+сейчас посмотрим
+давай, давай, давай
+f|я готов, а ты
+h|удачи на этом уровне
+f|ну, с богом
+h|погнали
+первая попытка пошла
+[level_start en]
+let's go
+well, here we start
+let's see
+come on, come on
+f|I'm ready, are you
+h|good luck on this level
+f|well, good luck
+h|go go go
+first attempt is on
+[respawn ru]
+ну давай
+ещё раз
+ещё раз, ты можешь
+f|попытка номер {att}, я считаю
+h|не сдавайся
+вперёд снова
+[respawn en]
+come on
+once more
+once more, you can
+f|attempt number {att}, I'm counting
+h|don't give up
+go again
+[pause ru]
+пауза, давай подумаем
+f|пауза: самое безопасное место
+может, водички
+не торопись, отдохни
+[pause en]
+paused, let's think
+f|pause: the safest place
+maybe some water
+take your time, rest
+[checkpoint ru]
+сохранился, молодец
+чекпоинт, это правильно
+f|чекпоинт: лучший друг игрока
+[checkpoint en]
+saved, nice
+checkpoint, that's right
+f|checkpoint: the player's best friend
+[practice_on ru]
+практика, ну давай
+h|практика — это умно
+f|практика: режим «мне надо потренироваться»
+[practice_on en]
+practice, let's go
+h|practice is smart
+f|practice: the "I need training" mode
